@@ -1,0 +1,3 @@
+# Caption Draft
+
+Representative saved stacked tangential-shear profile for the harmonized DES Y3 mid-mass sextile-4 stack (`10.5–10.8__sextile4`; `4.8–6.4` kpc, `3,663,028` lenses). The shaded band marks the accepted saved plateau window (`5`-`30` arcmin) used to define the manuscript quantity `A_theta`. The horizontal line shows the saved plateau amplitude, `A_theta = -9.238949e-05`, and the darker band shows the saved `16`-`84` per cent interval from the checkpoint bootstrap. Profile points are the saved `gamma_t(theta)` values from the checkpoint JSON; per-bin uncertainty bars were not preserved in the saved downstream artifact. This panel is an illustration from preserved outputs only and does not involve any lensing rerun or restacking.

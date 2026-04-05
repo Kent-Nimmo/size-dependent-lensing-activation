@@ -1,0 +1,130 @@
+{
+  "input_file": "C:\\Users\\kent\\BeastFlow\\dark_matter_papers\\prediction_T3_lensing_Codex\\results\\kids_dr5_crossmatch_unique_matches.parquet",
+  "row_count": 315659,
+  "mass_columns_used": {
+    "kids": "kids_LOG_MSTAR",
+    "dr5": "dr5_LOG_MSTAR_BEST"
+  },
+  "size_columns_used": {
+    "kids": "kids_R_G_KPC",
+    "dr5": "dr5_R_G_KPC"
+  },
+  "mass_bins": [
+    [
+      10.2,
+      10.5,
+      "10.2-10.5"
+    ],
+    [
+      10.5,
+      10.8,
+      "10.5-10.8"
+    ],
+    [
+      10.8,
+      11.1,
+      "10.8-11.1"
+    ]
+  ],
+  "size_thresholds_kpc": [
+    6.5,
+    5.5
+  ],
+  "mass_calibration": {
+    "n_matched": 315659.0,
+    "mean_mass_delta_dex": 0.12096117912050663,
+    "median_mass_delta_dex": 0.11050000000000004,
+    "std_mass_delta_dex": 0.17408899101137004,
+    "mad_mass_delta_dex": 0.10810000000000031,
+    "iqr_mass_delta_dex": 0.22020000000000017,
+    "pearson_r": 0.7277825762711707,
+    "pearson_p": 0.0,
+    "spearman_rho": 0.7459308709857622,
+    "spearman_p": 0.0,
+    "mass_bin_switch_count": 151192.0,
+    "mass_bin_switch_fraction": 0.47897256216360057,
+    "dr5_out_of_range_count": 19801.0,
+    "dr5_out_of_range_fraction": 0.0627290842333024
+  },
+  "size_calibration": {
+    "mean_size_delta_kpc": 0.8048788286486526,
+    "median_size_delta_kpc": 0.7456402499456951,
+    "std_size_delta_kpc": 1.140271676371106,
+    "mad_size_delta_kpc": 0.3475955447318091,
+    "iqr_size_delta_kpc": 0.6981322767134537,
+    "size_switch_fraction_6p5": 0.15322864230071057,
+    "size_switch_fraction_5p5": 0.2224172287183321
+  },
+  "joint_summary_6p5": [
+    {
+      "joint_category": "neither",
+      "n": 141353,
+      "fraction": 0.4478028505444166
+    },
+    {
+      "joint_category": "size_only",
+      "n": 23114,
+      "fraction": 0.0732245872919828
+    },
+    {
+      "joint_category": "mass_only",
+      "n": 125938,
+      "fraction": 0.3989685071548728
+    },
+    {
+      "joint_category": "both",
+      "n": 25254,
+      "fraction": 0.08000405500872777
+    }
+  ],
+  "joint_summary_5p5": [
+    {
+      "joint_category": "neither",
+      "n": 135640,
+      "fraction": 0.4297042061211624
+    },
+    {
+      "joint_category": "size_only",
+      "n": 28827,
+      "fraction": 0.09132323171523701
+    },
+    {
+      "joint_category": "mass_only",
+      "n": 109811,
+      "fraction": 0.34787856516050547
+    },
+    {
+      "joint_category": "both",
+      "n": 41381,
+      "fraction": 0.13109399700309513
+    }
+  ],
+  "column_choice_sanity_check": {
+    "paper_side_dr5_mass": {
+      "dr5_mass_column": "dr5_mass_log10",
+      "mean_mass_delta_dex": 0.12096117912050663,
+      "median_mass_delta_dex": 0.11050000000000004,
+      "mass_bin_switch_fraction": 0.47897256216360057,
+      "dr5_out_of_range_fraction": 0.0627290842333024,
+      "joint_both_fraction_6p5": 0.08000405500872777,
+      "joint_size_only_fraction_6p5": 0.0732245872919828,
+      "joint_mass_only_fraction_6p5": 0.3989685071548728,
+      "joint_both_fraction_5p5": 0.13109399700309513,
+      "joint_size_only_fraction_5p5": 0.09132323171523701,
+      "joint_mass_only_fraction_5p5": 0.34787856516050547
+    },
+    "legacy_crossmatch_dr5_mass": {
+      "dr5_mass_column": "dr5_mass_log10_legacy",
+      "mean_mass_delta_dex": 0.10721746758369,
+      "median_mass_delta_dex": 0.09949999999999903,
+      "mass_bin_switch_fraction": 0.4679480071849686,
+      "dr5_out_of_range_fraction": 0.0676204385111782,
+      "joint_both_fraction_6p5": 0.07900931068019604,
+      "joint_size_only_fraction_6p5": 0.07421933162051454,
+      "joint_mass_only_fraction_6p5": 0.38893869650477253,
+      "joint_both_fraction_5p5": 0.12889858993407444,
+      "joint_size_only_fraction_5p5": 0.0935186387842577,
+      "joint_mass_only_fraction_5p5": 0.33904941725089416
+    }
+  }
+}

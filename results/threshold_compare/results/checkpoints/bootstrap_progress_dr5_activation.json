@@ -1,0 +1,5012 @@
+{
+  "sample": "dr5",
+  "generated_from_family": "activation",
+  "completed_replicates": 500,
+  "family_wins": {
+    "activation": 333,
+    "quadratic": 119,
+    "piecewise": 48
+  },
+  "detail_rows": [
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 1,
+      "winner_family": "activation",
+      "winner_aic": -44.41795494557198,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -28.983757323470194,
+      "delta_aic_to_runner_up": 15.434197622101784
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 2,
+      "winner_family": "piecewise",
+      "winner_aic": -37.41653086662894,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -22.68560057856626,
+      "delta_aic_to_runner_up": 14.73093028806268
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 3,
+      "winner_family": "activation",
+      "winner_aic": -2.8566043260452076,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.7921534711423845,
+      "delta_aic_to_runner_up": 0.0644508549028231
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 4,
+      "winner_family": "activation",
+      "winner_aic": -13.062005899676862,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -7.669928151512625,
+      "delta_aic_to_runner_up": 5.392077748164237
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 5,
+      "winner_family": "activation",
+      "winner_aic": -28.97888510150691,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -28.688540260790475,
+      "delta_aic_to_runner_up": 0.2903448407164362
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 6,
+      "winner_family": "activation",
+      "winner_aic": 4.459359507368774,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 6.459674783952741,
+      "delta_aic_to_runner_up": 2.000315276583967
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 7,
+      "winner_family": "activation",
+      "winner_aic": -45.32064570213576,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -22.305768921967882,
+      "delta_aic_to_runner_up": 23.014876780167874
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 8,
+      "winner_family": "activation",
+      "winner_aic": -7.851708537061157,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -1.7963717756784625,
+      "delta_aic_to_runner_up": 6.055336761382694
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 9,
+      "winner_family": "activation",
+      "winner_aic": -17.76024152107763,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -16.346388348521565,
+      "delta_aic_to_runner_up": 1.4138531725560668
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 10,
+      "winner_family": "piecewise",
+      "winner_aic": -8.419799345294813,
+      "runner_up_family": "activation",
+      "runner_up_aic": -7.421373244624476,
+      "delta_aic_to_runner_up": 0.9984261006703363
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 11,
+      "winner_family": "activation",
+      "winner_aic": -27.979520343194395,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.183350998671457,
+      "delta_aic_to_runner_up": 9.796169344522937
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 12,
+      "winner_family": "quadratic",
+      "winner_aic": 3.581436779340704,
+      "runner_up_family": "activation",
+      "runner_up_aic": 10.458297861041881,
+      "delta_aic_to_runner_up": 6.876861081701177
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 13,
+      "winner_family": "quadratic",
+      "winner_aic": -7.096230379490628,
+      "runner_up_family": "activation",
+      "runner_up_aic": -5.6368707966869955,
+      "delta_aic_to_runner_up": 1.459359582803632
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 14,
+      "winner_family": "activation",
+      "winner_aic": -5.90765089085658,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -1.1686650040013333,
+      "delta_aic_to_runner_up": 4.738985886855247
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 15,
+      "winner_family": "activation",
+      "winner_aic": -19.98391559094226,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -18.133085751172594,
+      "delta_aic_to_runner_up": 1.8508298397696663
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 16,
+      "winner_family": "quadratic",
+      "winner_aic": -1.3867096377096786,
+      "runner_up_family": "activation",
+      "runner_up_aic": 1.4855742631809825,
+      "delta_aic_to_runner_up": 2.872283900890661
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 17,
+      "winner_family": "activation",
+      "winner_aic": -6.8154630862592995,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.3938271981197836,
+      "delta_aic_to_runner_up": 3.421635888139516
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 18,
+      "winner_family": "activation",
+      "winner_aic": -7.229806948569255,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.55564547167247,
+      "delta_aic_to_runner_up": 1.674161476896785
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 19,
+      "winner_family": "piecewise",
+      "winner_aic": 0.5577388915396817,
+      "runner_up_family": "activation",
+      "runner_up_aic": 0.6971601938824854,
+      "delta_aic_to_runner_up": 0.1394213023428037
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 20,
+      "winner_family": "quadratic",
+      "winner_aic": -8.840432289365737,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 3.099512555101006,
+      "delta_aic_to_runner_up": 11.939944844466742
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 21,
+      "winner_family": "activation",
+      "winner_aic": -11.214337606693089,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.134024476047539,
+      "delta_aic_to_runner_up": 5.08031313064555
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 22,
+      "winner_family": "activation",
+      "winner_aic": -19.410708952074884,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -14.366275682560321,
+      "delta_aic_to_runner_up": 5.044433269514563
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 23,
+      "winner_family": "quadratic",
+      "winner_aic": 6.044146450978424,
+      "runner_up_family": "activation",
+      "runner_up_aic": 9.934478396906123,
+      "delta_aic_to_runner_up": 3.8903319459276986
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 24,
+      "winner_family": "activation",
+      "winner_aic": -17.692784264978776,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -16.421855639429857,
+      "delta_aic_to_runner_up": 1.270928625548919
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 25,
+      "winner_family": "quadratic",
+      "winner_aic": 3.997151096306423,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 8.324808084235713,
+      "delta_aic_to_runner_up": 4.32765698792929
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 26,
+      "winner_family": "quadratic",
+      "winner_aic": -2.4678332054256167,
+      "runner_up_family": "activation",
+      "runner_up_aic": 11.991863057532935,
+      "delta_aic_to_runner_up": 14.459696262958552
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 27,
+      "winner_family": "quadratic",
+      "winner_aic": 0.9300835938348264,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.676390658339539,
+      "delta_aic_to_runner_up": 4.7463070645047125
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 28,
+      "winner_family": "quadratic",
+      "winner_aic": -7.9091636381188195,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.55141467509749,
+      "delta_aic_to_runner_up": 13.46057831321631
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 29,
+      "winner_family": "quadratic",
+      "winner_aic": 0.2087292381201138,
+      "runner_up_family": "activation",
+      "runner_up_aic": 12.613480113364975,
+      "delta_aic_to_runner_up": 12.404750875244861
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 30,
+      "winner_family": "activation",
+      "winner_aic": -8.250965000155553,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.629425009494756,
+      "delta_aic_to_runner_up": 3.6215399906607963
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 31,
+      "winner_family": "piecewise",
+      "winner_aic": -24.703749404604714,
+      "runner_up_family": "activation",
+      "runner_up_aic": -23.79628260125348,
+      "delta_aic_to_runner_up": 0.9074668033512339
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 32,
+      "winner_family": "activation",
+      "winner_aic": -15.989744439976484,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.244894775139858,
+      "delta_aic_to_runner_up": 4.744849664836625
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 33,
+      "winner_family": "piecewise",
+      "winner_aic": -3.318323944593182,
+      "runner_up_family": "activation",
+      "runner_up_aic": -2.1753468671307132,
+      "delta_aic_to_runner_up": 1.1429770774624686
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 34,
+      "winner_family": "piecewise",
+      "winner_aic": -5.915389524290752,
+      "runner_up_family": "activation",
+      "runner_up_aic": -4.4299366538945755,
+      "delta_aic_to_runner_up": 1.485452870396177
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 35,
+      "winner_family": "activation",
+      "winner_aic": -16.977049087326726,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -16.29543290836137,
+      "delta_aic_to_runner_up": 0.6816161789653563
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 36,
+      "winner_family": "activation",
+      "winner_aic": -19.816160251366583,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -17.571457228446086,
+      "delta_aic_to_runner_up": 2.244703022920497
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 37,
+      "winner_family": "activation",
+      "winner_aic": -15.386753891551152,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -7.324573859087209,
+      "delta_aic_to_runner_up": 8.062180032463942
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 38,
+      "winner_family": "activation",
+      "winner_aic": -9.6739085214279,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -7.666774891911086,
+      "delta_aic_to_runner_up": 2.007133629516815
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 39,
+      "winner_family": "quadratic",
+      "winner_aic": 0.8791965407159417,
+      "runner_up_family": "activation",
+      "runner_up_aic": 3.425698704400329,
+      "delta_aic_to_runner_up": 2.546502163684387
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 40,
+      "winner_family": "activation",
+      "winner_aic": -1.8856767348538988,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -1.6322367336445183,
+      "delta_aic_to_runner_up": 0.2534400012093805
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 41,
+      "winner_family": "quadratic",
+      "winner_aic": -2.1936098975345004,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.493624216674268,
+      "delta_aic_to_runner_up": 7.687234114208769
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 42,
+      "winner_family": "activation",
+      "winner_aic": 2.062109383401493,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 4.975804288274242,
+      "delta_aic_to_runner_up": 2.9136949048727487
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 43,
+      "winner_family": "quadratic",
+      "winner_aic": -9.713421415703124,
+      "runner_up_family": "activation",
+      "runner_up_aic": -1.0399883086123332,
+      "delta_aic_to_runner_up": 8.67343310709079
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 44,
+      "winner_family": "quadratic",
+      "winner_aic": -5.6527238549530345,
+      "runner_up_family": "activation",
+      "runner_up_aic": 0.6272317943436647,
+      "delta_aic_to_runner_up": 6.279955649296699
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 45,
+      "winner_family": "activation",
+      "winner_aic": 2.505838836903349,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 3.9028485346429225,
+      "delta_aic_to_runner_up": 1.3970096977395734
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 46,
+      "winner_family": "activation",
+      "winner_aic": -22.38023805637684,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.800480425050402,
+      "delta_aic_to_runner_up": 2.579757631326437
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 47,
+      "winner_family": "activation",
+      "winner_aic": -12.39374101949128,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.036072224303258,
+      "delta_aic_to_runner_up": 6.357668795188022
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 48,
+      "winner_family": "activation",
+      "winner_aic": 4.389633648127322,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 7.180613224901565,
+      "delta_aic_to_runner_up": 2.7909795767742427
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 49,
+      "winner_family": "activation",
+      "winner_aic": 0.43464409416344196,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 1.8727737361203758,
+      "delta_aic_to_runner_up": 1.4381296419569338
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 50,
+      "winner_family": "activation",
+      "winner_aic": -36.54289713841878,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -29.476848902113524,
+      "delta_aic_to_runner_up": 7.066048236305257
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 51,
+      "winner_family": "activation",
+      "winner_aic": -14.97309404951202,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.720207076537562,
+      "delta_aic_to_runner_up": 2.2528869729744585
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 52,
+      "winner_family": "activation",
+      "winner_aic": -12.290324519769595,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.102356087873517,
+      "delta_aic_to_runner_up": 1.1879684318960777
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 53,
+      "winner_family": "activation",
+      "winner_aic": -5.538862595223495,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -1.909376978256823,
+      "delta_aic_to_runner_up": 3.6294856169666723
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 54,
+      "winner_family": "activation",
+      "winner_aic": -20.33831533186911,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.292809175934924,
+      "delta_aic_to_runner_up": 9.045506155934188
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 55,
+      "winner_family": "quadratic",
+      "winner_aic": -4.258308542151575,
+      "runner_up_family": "activation",
+      "runner_up_aic": 2.6118596054820884,
+      "delta_aic_to_runner_up": 6.870168147633663
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 56,
+      "winner_family": "quadratic",
+      "winner_aic": -11.200964742521553,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 2.415577345700381,
+      "delta_aic_to_runner_up": 13.616542088221934
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 57,
+      "winner_family": "activation",
+      "winner_aic": -17.166584818357165,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.253759007690913,
+      "delta_aic_to_runner_up": 5.912825810666252
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 58,
+      "winner_family": "quadratic",
+      "winner_aic": 3.5178617197738014,
+      "runner_up_family": "activation",
+      "runner_up_aic": 7.502980546183943,
+      "delta_aic_to_runner_up": 3.985118826410142
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 59,
+      "winner_family": "quadratic",
+      "winner_aic": 5.336170853255174,
+      "runner_up_family": "activation",
+      "runner_up_aic": 9.103883644720145,
+      "delta_aic_to_runner_up": 3.7677127914649713
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 60,
+      "winner_family": "activation",
+      "winner_aic": -40.92142956379645,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -23.380384168886643,
+      "delta_aic_to_runner_up": 17.54104539490981
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 61,
+      "winner_family": "activation",
+      "winner_aic": -5.363853258892245,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -1.1940211187818832,
+      "delta_aic_to_runner_up": 4.169832140110362
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 62,
+      "winner_family": "quadratic",
+      "winner_aic": -15.70541594554011,
+      "runner_up_family": "activation",
+      "runner_up_aic": -11.18729703674683,
+      "delta_aic_to_runner_up": 4.51811890879328
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 63,
+      "winner_family": "activation",
+      "winner_aic": -20.02537707663644,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.680863354946425,
+      "delta_aic_to_runner_up": 0.3445137216900136
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 64,
+      "winner_family": "activation",
+      "winner_aic": -16.38097664194438,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.079910329737917,
+      "delta_aic_to_runner_up": 5.301066312206462
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 65,
+      "winner_family": "activation",
+      "winner_aic": -5.278210373480121,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.943330125065774,
+      "delta_aic_to_runner_up": 2.334880248414347
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 66,
+      "winner_family": "activation",
+      "winner_aic": -10.042991098632974,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.8123216884413083,
+      "delta_aic_to_runner_up": 6.230669410191666
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 67,
+      "winner_family": "quadratic",
+      "winner_aic": -4.708439182478312,
+      "runner_up_family": "activation",
+      "runner_up_aic": 4.831845770171464,
+      "delta_aic_to_runner_up": 9.540284952649776
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 68,
+      "winner_family": "activation",
+      "winner_aic": -11.905586397637503,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.1354638900217076,
+      "delta_aic_to_runner_up": 5.770122507615795
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 69,
+      "winner_family": "activation",
+      "winner_aic": -33.91428027878985,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -22.526075006666723,
+      "delta_aic_to_runner_up": 11.38820527212313
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 70,
+      "winner_family": "activation",
+      "winner_aic": -14.66336460628792,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.611828738543402,
+      "delta_aic_to_runner_up": 2.0515358677445192
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 71,
+      "winner_family": "activation",
+      "winner_aic": -15.87695798482239,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.636371062525537,
+      "delta_aic_to_runner_up": 4.240586922296853
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 72,
+      "winner_family": "activation",
+      "winner_aic": -30.08331403318089,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.6376968938347,
+      "delta_aic_to_runner_up": 10.44561713934619
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 73,
+      "winner_family": "quadratic",
+      "winner_aic": 4.150150097899342,
+      "runner_up_family": "activation",
+      "runner_up_aic": 11.607806256838089,
+      "delta_aic_to_runner_up": 7.457656158938747
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 74,
+      "winner_family": "piecewise",
+      "winner_aic": -13.242423634155976,
+      "runner_up_family": "activation",
+      "runner_up_aic": -12.393800550079185,
+      "delta_aic_to_runner_up": 0.8486230840767917
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 75,
+      "winner_family": "activation",
+      "winner_aic": -22.539850495737106,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.83214904850447,
+      "delta_aic_to_runner_up": 2.707701447232637
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 76,
+      "winner_family": "activation",
+      "winner_aic": -5.8252549518551575,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.154840070453286,
+      "delta_aic_to_runner_up": 3.6704148814018716
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 77,
+      "winner_family": "activation",
+      "winner_aic": -38.022851803144526,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -28.216997302231718,
+      "delta_aic_to_runner_up": 9.805854500912808
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 78,
+      "winner_family": "quadratic",
+      "winner_aic": 4.679510120626269,
+      "runner_up_family": "activation",
+      "runner_up_aic": 8.22257458469277,
+      "delta_aic_to_runner_up": 3.543064464066502
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 79,
+      "winner_family": "piecewise",
+      "winner_aic": 3.961682184278633,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.004553673037398,
+      "delta_aic_to_runner_up": 1.042871488758765
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 80,
+      "winner_family": "activation",
+      "winner_aic": -10.897080143068024,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.46939776872015,
+      "delta_aic_to_runner_up": 1.4276823743478744
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 81,
+      "winner_family": "activation",
+      "winner_aic": -25.61149142277378,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -17.94413080774877,
+      "delta_aic_to_runner_up": 7.667360615025011
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 82,
+      "winner_family": "activation",
+      "winner_aic": -0.8123509025607376,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 1.6994739755263382,
+      "delta_aic_to_runner_up": 2.5118248780870758
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 83,
+      "winner_family": "activation",
+      "winner_aic": -16.820415077362398,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.72703973837481,
+      "delta_aic_to_runner_up": 4.093375338987588
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 84,
+      "winner_family": "activation",
+      "winner_aic": -12.862823617125716,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.494798376609925,
+      "delta_aic_to_runner_up": 2.3680252405157916
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 85,
+      "winner_family": "activation",
+      "winner_aic": -26.527966177712017,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.659420346112157,
+      "delta_aic_to_runner_up": 7.86854583159986
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 86,
+      "winner_family": "activation",
+      "winner_aic": -6.113580295579027,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.318494189847939,
+      "delta_aic_to_runner_up": 1.7950861057310874
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 87,
+      "winner_family": "activation",
+      "winner_aic": -49.75122284731249,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -23.01401943025133,
+      "delta_aic_to_runner_up": 26.73720341706116
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 88,
+      "winner_family": "piecewise",
+      "winner_aic": -20.444569053509447,
+      "runner_up_family": "activation",
+      "runner_up_aic": -15.428681405796603,
+      "delta_aic_to_runner_up": 5.0158876477128445
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 89,
+      "winner_family": "piecewise",
+      "winner_aic": -13.000549486874792,
+      "runner_up_family": "activation",
+      "runner_up_aic": -8.710249669373063,
+      "delta_aic_to_runner_up": 4.2902998175017295
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 90,
+      "winner_family": "activation",
+      "winner_aic": -30.784884465520406,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.437889979887174,
+      "delta_aic_to_runner_up": 12.346994485633232
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 91,
+      "winner_family": "piecewise",
+      "winner_aic": -30.141259687717735,
+      "runner_up_family": "activation",
+      "runner_up_aic": -26.497271360639303,
+      "delta_aic_to_runner_up": 3.643988327078432
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 92,
+      "winner_family": "quadratic",
+      "winner_aic": -4.036772054789029,
+      "runner_up_family": "activation",
+      "runner_up_aic": -3.678695192204607,
+      "delta_aic_to_runner_up": 0.3580768625844222
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 93,
+      "winner_family": "activation",
+      "winner_aic": -15.26413310078621,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.201884191929953,
+      "delta_aic_to_runner_up": 3.062248908856258
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 94,
+      "winner_family": "activation",
+      "winner_aic": -17.510616830232806,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.707366408849257,
+      "delta_aic_to_runner_up": 6.803250421383549
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 95,
+      "winner_family": "quadratic",
+      "winner_aic": -15.206880256001348,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.049455651157324,
+      "delta_aic_to_runner_up": 20.25633590715867
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 96,
+      "winner_family": "activation",
+      "winner_aic": -8.951046814275976,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.9607227113882075,
+      "delta_aic_to_runner_up": 3.9903241028877687
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 97,
+      "winner_family": "activation",
+      "winner_aic": -1.4341915322727026,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 1.9792472366592904,
+      "delta_aic_to_runner_up": 3.413438768931993
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 98,
+      "winner_family": "activation",
+      "winner_aic": 0.8201438761558464,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": 2.2112889331411765,
+      "delta_aic_to_runner_up": 1.39114505698533
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 99,
+      "winner_family": "activation",
+      "winner_aic": -8.906153691253984,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.7931253275253916,
+      "delta_aic_to_runner_up": 5.113028363728592
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 100,
+      "winner_family": "activation",
+      "winner_aic": -14.94370899331463,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.131674710538391,
+      "delta_aic_to_runner_up": 2.8120342827762386
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 101,
+      "winner_family": "activation",
+      "winner_aic": -12.093414556748229,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -6.860140866361515,
+      "delta_aic_to_runner_up": 5.233273690386714
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 102,
+      "winner_family": "activation",
+      "winner_aic": 9.48790271833653,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 11.281078932338794,
+      "delta_aic_to_runner_up": 1.7931762140022638
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 103,
+      "winner_family": "activation",
+      "winner_aic": 3.707126082357439,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 4.5738902438876305,
+      "delta_aic_to_runner_up": 0.8667641615301918
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 104,
+      "winner_family": "activation",
+      "winner_aic": -22.163328958510334,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.051411977476192,
+      "delta_aic_to_runner_up": 10.111916981034142
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 105,
+      "winner_family": "activation",
+      "winner_aic": 2.436634075904781,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 4.6997619191433415,
+      "delta_aic_to_runner_up": 2.2631278432385606
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 106,
+      "winner_family": "activation",
+      "winner_aic": -11.828198524336898,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.320318949605902,
+      "delta_aic_to_runner_up": 5.507879574730996
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 107,
+      "winner_family": "activation",
+      "winner_aic": -10.843151474772018,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.666654657011669,
+      "delta_aic_to_runner_up": 6.1764968177603485
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 108,
+      "winner_family": "activation",
+      "winner_aic": -19.5888295362574,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.165258065099444,
+      "delta_aic_to_runner_up": 7.423571471157956
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 109,
+      "winner_family": "quadratic",
+      "winner_aic": 0.5577505256203601,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.0302901407204335,
+      "delta_aic_to_runner_up": 4.472539615100073
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 110,
+      "winner_family": "activation",
+      "winner_aic": -27.477941174956698,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -16.485386606890373,
+      "delta_aic_to_runner_up": 10.992554568066325
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 111,
+      "winner_family": "activation",
+      "winner_aic": -24.68987092655047,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -14.8168655941395,
+      "delta_aic_to_runner_up": 9.873005332410969
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 112,
+      "winner_family": "activation",
+      "winner_aic": -13.75875942987609,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.109968799527447,
+      "delta_aic_to_runner_up": 4.648790630348643
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 113,
+      "winner_family": "activation",
+      "winner_aic": -18.436029812484954,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.842834748622938,
+      "delta_aic_to_runner_up": 6.593195063862016
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 114,
+      "winner_family": "activation",
+      "winner_aic": -12.277480122487518,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.306179227987116,
+      "delta_aic_to_runner_up": 6.971300894500402
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 115,
+      "winner_family": "activation",
+      "winner_aic": -35.020015517516896,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -20.304930032750356,
+      "delta_aic_to_runner_up": 14.71508548476654
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 116,
+      "winner_family": "activation",
+      "winner_aic": -14.107788274165557,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.62393764394643,
+      "delta_aic_to_runner_up": 4.483850630219127
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 117,
+      "winner_family": "activation",
+      "winner_aic": -50.25131985718251,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -28.12339120827712,
+      "delta_aic_to_runner_up": 22.12792864890539
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 118,
+      "winner_family": "activation",
+      "winner_aic": -62.09638895139422,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -31.586437023584487,
+      "delta_aic_to_runner_up": 30.50995192780973
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 119,
+      "winner_family": "activation",
+      "winner_aic": -7.85429239592127,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.188986857037378,
+      "delta_aic_to_runner_up": 5.665305538883892
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 120,
+      "winner_family": "activation",
+      "winner_aic": -13.974186709024941,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.327578699041954,
+      "delta_aic_to_runner_up": 2.6466080099829874
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 121,
+      "winner_family": "activation",
+      "winner_aic": -0.8078925207562371,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 1.9416147198056493,
+      "delta_aic_to_runner_up": 2.7495072405618863
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 122,
+      "winner_family": "activation",
+      "winner_aic": -39.71922556304477,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -25.391648206786392,
+      "delta_aic_to_runner_up": 14.32757735625838
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 123,
+      "winner_family": "activation",
+      "winner_aic": -25.88044356889229,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -20.80640578211279,
+      "delta_aic_to_runner_up": 5.074037786779499
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 124,
+      "winner_family": "quadratic",
+      "winner_aic": -10.528050181824014,
+      "runner_up_family": "activation",
+      "runner_up_aic": -4.388760615390623,
+      "delta_aic_to_runner_up": 6.139289566433391
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 125,
+      "winner_family": "activation",
+      "winner_aic": -12.57877760104747,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -8.290621032066959,
+      "delta_aic_to_runner_up": 4.2881565689805115
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 126,
+      "winner_family": "activation",
+      "winner_aic": -2.7436287652725895,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 0.6229856222580317,
+      "delta_aic_to_runner_up": 3.366614387530621
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 127,
+      "winner_family": "piecewise",
+      "winner_aic": 1.1754442183107727,
+      "runner_up_family": "activation",
+      "runner_up_aic": 1.343115319369499,
+      "delta_aic_to_runner_up": 0.16767110105872618
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 128,
+      "winner_family": "activation",
+      "winner_aic": -33.1441468158353,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -29.430317564860253,
+      "delta_aic_to_runner_up": 3.7138292509750457
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 129,
+      "winner_family": "activation",
+      "winner_aic": -7.623594098295953,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -7.202681984260636,
+      "delta_aic_to_runner_up": 0.4209121140353176
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 130,
+      "winner_family": "activation",
+      "winner_aic": 6.1381818581074405,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 8.126521055516932,
+      "delta_aic_to_runner_up": 1.9883391974094913
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 131,
+      "winner_family": "piecewise",
+      "winner_aic": -11.75024409823985,
+      "runner_up_family": "activation",
+      "runner_up_aic": -8.71264185399411,
+      "delta_aic_to_runner_up": 3.0376022442457398
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 132,
+      "winner_family": "activation",
+      "winner_aic": -45.26977292228515,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -34.82161485271548,
+      "delta_aic_to_runner_up": 10.448158069569672
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 133,
+      "winner_family": "activation",
+      "winner_aic": -16.52530577388287,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.726425471831348,
+      "delta_aic_to_runner_up": 3.798880302051522
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 134,
+      "winner_family": "activation",
+      "winner_aic": -15.382227809348905,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.92068449472707,
+      "delta_aic_to_runner_up": 2.461543314621835
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 135,
+      "winner_family": "quadratic",
+      "winner_aic": -3.409813090537355,
+      "runner_up_family": "activation",
+      "runner_up_aic": -2.937046288617676,
+      "delta_aic_to_runner_up": 0.4727668019196791
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 136,
+      "winner_family": "activation",
+      "winner_aic": -2.3625613262528944,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -1.089523843049065,
+      "delta_aic_to_runner_up": 1.2730374832038294
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 137,
+      "winner_family": "quadratic",
+      "winner_aic": 2.9030994446493743,
+      "runner_up_family": "activation",
+      "runner_up_aic": 11.710952127836972,
+      "delta_aic_to_runner_up": 8.807852683187598
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 138,
+      "winner_family": "activation",
+      "winner_aic": -5.2542224381893625,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.6726605299369446,
+      "delta_aic_to_runner_up": 1.581561908252418
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 139,
+      "winner_family": "activation",
+      "winner_aic": 9.472230110918549,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 10.739870252405067,
+      "delta_aic_to_runner_up": 1.2676401414865186
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 140,
+      "winner_family": "quadratic",
+      "winner_aic": 0.03704137412586306,
+      "runner_up_family": "activation",
+      "runner_up_aic": 0.752359109930552,
+      "delta_aic_to_runner_up": 0.7153177358046889
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 141,
+      "winner_family": "piecewise",
+      "winner_aic": -12.0692438903206,
+      "runner_up_family": "activation",
+      "runner_up_aic": -11.938750066644609,
+      "delta_aic_to_runner_up": 0.13049382367599094
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 142,
+      "winner_family": "activation",
+      "winner_aic": -10.101920073076904,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -8.51907305636449,
+      "delta_aic_to_runner_up": 1.5828470167124138
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 143,
+      "winner_family": "activation",
+      "winner_aic": -8.554796231357063,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -7.226808945534682,
+      "delta_aic_to_runner_up": 1.3279872858223811
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 144,
+      "winner_family": "activation",
+      "winner_aic": -17.78956606048989,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -17.734554344250633,
+      "delta_aic_to_runner_up": 0.055011716239256714
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 145,
+      "winner_family": "activation",
+      "winner_aic": -18.649658833875797,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.910827075480693,
+      "delta_aic_to_runner_up": 5.738831758395104
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 146,
+      "winner_family": "activation",
+      "winner_aic": -0.734148323981124,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": 0.5280050104027154,
+      "delta_aic_to_runner_up": 1.2621533343838394
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 147,
+      "winner_family": "quadratic",
+      "winner_aic": -10.19107062952694,
+      "runner_up_family": "activation",
+      "runner_up_aic": -5.797498092106579,
+      "delta_aic_to_runner_up": 4.393572537420361
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 148,
+      "winner_family": "activation",
+      "winner_aic": -24.062507489656383,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -15.763133528520974,
+      "delta_aic_to_runner_up": 8.299373961135409
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 149,
+      "winner_family": "activation",
+      "winner_aic": -13.758402777941175,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.294401381729006,
+      "delta_aic_to_runner_up": 3.4640013962121685
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 150,
+      "winner_family": "activation",
+      "winner_aic": 3.0877331433899187,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 5.5027543662185,
+      "delta_aic_to_runner_up": 2.4150212228285817
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 151,
+      "winner_family": "activation",
+      "winner_aic": -15.249822982980888,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.039075407389422,
+      "delta_aic_to_runner_up": 4.210747575591466
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 152,
+      "winner_family": "quadratic",
+      "winner_aic": -0.062357349497592196,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.3411131253556405,
+      "delta_aic_to_runner_up": 5.403470474853233
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 153,
+      "winner_family": "activation",
+      "winner_aic": -26.76696276245999,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -22.600516026189297,
+      "delta_aic_to_runner_up": 4.166446736270693
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 154,
+      "winner_family": "activation",
+      "winner_aic": -20.665354975877307,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.773501839861318,
+      "delta_aic_to_runner_up": 8.891853136015989
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 155,
+      "winner_family": "quadratic",
+      "winner_aic": -19.409253000390663,
+      "runner_up_family": "activation",
+      "runner_up_aic": -3.86868825978377,
+      "delta_aic_to_runner_up": 15.540564740606893
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 156,
+      "winner_family": "activation",
+      "winner_aic": -17.038146008563004,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -8.955987457082387,
+      "delta_aic_to_runner_up": 8.082158551480617
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 157,
+      "winner_family": "activation",
+      "winner_aic": 5.430985253296084,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 6.526707993786562,
+      "delta_aic_to_runner_up": 1.0957227404904781
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 158,
+      "winner_family": "activation",
+      "winner_aic": -4.740510845543703,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -0.6009924671397471,
+      "delta_aic_to_runner_up": 4.139518378403956
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 159,
+      "winner_family": "activation",
+      "winner_aic": -17.27996542698226,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.209568213239645,
+      "delta_aic_to_runner_up": 7.070397213742613
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 160,
+      "winner_family": "piecewise",
+      "winner_aic": 0.17234505117331622,
+      "runner_up_family": "activation",
+      "runner_up_aic": 1.8056040661329895,
+      "delta_aic_to_runner_up": 1.6332590149596733
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 161,
+      "winner_family": "quadratic",
+      "winner_aic": 3.595728063677525,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.78130989829725,
+      "delta_aic_to_runner_up": 2.1855818346197253
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 162,
+      "winner_family": "activation",
+      "winner_aic": -6.280453116313559,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.1262946761116375,
+      "delta_aic_to_runner_up": 0.15415844020192182
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 163,
+      "winner_family": "activation",
+      "winner_aic": 0.1477738455583335,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 3.012673050616563,
+      "delta_aic_to_runner_up": 2.8648992050582294
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 164,
+      "winner_family": "piecewise",
+      "winner_aic": -11.38482602038787,
+      "runner_up_family": "activation",
+      "runner_up_aic": -6.2691049015067755,
+      "delta_aic_to_runner_up": 5.115721118881094
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 165,
+      "winner_family": "quadratic",
+      "winner_aic": 4.141886905518383,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 12.631273520193396,
+      "delta_aic_to_runner_up": 8.489386614675013
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 166,
+      "winner_family": "piecewise",
+      "winner_aic": 5.415044334483577,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.694251759689578,
+      "delta_aic_to_runner_up": 0.2792074252060015
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 167,
+      "winner_family": "activation",
+      "winner_aic": -22.38057542824646,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.49855989396698,
+      "delta_aic_to_runner_up": 9.882015534279478
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 168,
+      "winner_family": "activation",
+      "winner_aic": -31.60891394020431,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.530751907595686,
+      "delta_aic_to_runner_up": 12.078162032608624
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 169,
+      "winner_family": "activation",
+      "winner_aic": -4.985727787213122,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -1.2211736498152455,
+      "delta_aic_to_runner_up": 3.7645541373978766
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 170,
+      "winner_family": "quadratic",
+      "winner_aic": 10.387705720778829,
+      "runner_up_family": "activation",
+      "runner_up_aic": 12.840808777254253,
+      "delta_aic_to_runner_up": 2.453103056475424
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 171,
+      "winner_family": "piecewise",
+      "winner_aic": -31.293040731676953,
+      "runner_up_family": "activation",
+      "runner_up_aic": -26.31214375187335,
+      "delta_aic_to_runner_up": 4.980896979803603
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 172,
+      "winner_family": "activation",
+      "winner_aic": -3.9760939701992832,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -0.6373151500771748,
+      "delta_aic_to_runner_up": 3.3387788201221085
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 173,
+      "winner_family": "quadratic",
+      "winner_aic": 6.054611002657852,
+      "runner_up_family": "activation",
+      "runner_up_aic": 14.131375792823725,
+      "delta_aic_to_runner_up": 8.076764790165873
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 174,
+      "winner_family": "activation",
+      "winner_aic": -24.863496937158573,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -22.47513200146342,
+      "delta_aic_to_runner_up": 2.388364935695151
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 175,
+      "winner_family": "quadratic",
+      "winner_aic": -11.78326606949695,
+      "runner_up_family": "activation",
+      "runner_up_aic": -9.590268909756169,
+      "delta_aic_to_runner_up": 2.1929971597407807
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 176,
+      "winner_family": "activation",
+      "winner_aic": 2.010121743864108,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 4.51675028184167,
+      "delta_aic_to_runner_up": 2.506628537977562
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 177,
+      "winner_family": "activation",
+      "winner_aic": -20.399860331274667,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -13.428654838888999,
+      "delta_aic_to_runner_up": 6.971205492385668
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 178,
+      "winner_family": "quadratic",
+      "winner_aic": -9.438280189617174,
+      "runner_up_family": "activation",
+      "runner_up_aic": -4.507200226234495,
+      "delta_aic_to_runner_up": 4.931079963382679
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 179,
+      "winner_family": "quadratic",
+      "winner_aic": 4.134052392343044,
+      "runner_up_family": "activation",
+      "runner_up_aic": 13.454973719569082,
+      "delta_aic_to_runner_up": 9.320921327226038
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 180,
+      "winner_family": "quadratic",
+      "winner_aic": -3.65924225675381,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.424854770112498,
+      "delta_aic_to_runner_up": 9.084097026866308
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 181,
+      "winner_family": "piecewise",
+      "winner_aic": -3.663941729104433,
+      "runner_up_family": "activation",
+      "runner_up_aic": -2.4414610801624335,
+      "delta_aic_to_runner_up": 1.2224806489419997
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 182,
+      "winner_family": "activation",
+      "winner_aic": -0.3824617711100551,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 2.4660789305844286,
+      "delta_aic_to_runner_up": 2.8485407016944837
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 183,
+      "winner_family": "activation",
+      "winner_aic": -13.930335322510413,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.176035497552295,
+      "delta_aic_to_runner_up": 3.7542998249581174
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 184,
+      "winner_family": "activation",
+      "winner_aic": -13.239339537050665,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.6690948493602,
+      "delta_aic_to_runner_up": 3.570244687690465
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 185,
+      "winner_family": "activation",
+      "winner_aic": -10.97851828765489,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -7.289611828325533,
+      "delta_aic_to_runner_up": 3.688906459329356
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 186,
+      "winner_family": "activation",
+      "winner_aic": 3.1303005689863035,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 5.026052055306176,
+      "delta_aic_to_runner_up": 1.8957514863198721
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 187,
+      "winner_family": "quadratic",
+      "winner_aic": -8.442917078103726,
+      "runner_up_family": "activation",
+      "runner_up_aic": -3.140502678906106,
+      "delta_aic_to_runner_up": 5.30241439919762
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 188,
+      "winner_family": "activation",
+      "winner_aic": -2.2277110176037453,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 0.17642408900451656,
+      "delta_aic_to_runner_up": 2.404135106608262
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 189,
+      "winner_family": "activation",
+      "winner_aic": -10.97216070768722,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -10.625441111025484,
+      "delta_aic_to_runner_up": 0.34671959666173535
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 190,
+      "winner_family": "activation",
+      "winner_aic": -14.212945972483155,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.785049920970188,
+      "delta_aic_to_runner_up": 1.4278960515129668
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 191,
+      "winner_family": "activation",
+      "winner_aic": -31.402488587227992,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -21.217539700664005,
+      "delta_aic_to_runner_up": 10.184948886563987
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 192,
+      "winner_family": "activation",
+      "winner_aic": -16.731370639708935,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -13.426122418128578,
+      "delta_aic_to_runner_up": 3.3052482215803565
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 193,
+      "winner_family": "activation",
+      "winner_aic": 0.11282461364022112,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 2.165686659497954,
+      "delta_aic_to_runner_up": 2.052862045857733
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 194,
+      "winner_family": "piecewise",
+      "winner_aic": 0.3515311317282652,
+      "runner_up_family": "activation",
+      "runner_up_aic": 0.8215809459995107,
+      "delta_aic_to_runner_up": 0.4700498142712455
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 195,
+      "winner_family": "activation",
+      "winner_aic": -30.03571503472797,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -25.978192019385,
+      "delta_aic_to_runner_up": 4.057523015342973
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 196,
+      "winner_family": "quadratic",
+      "winner_aic": 6.0094800185466415,
+      "runner_up_family": "activation",
+      "runner_up_aic": 14.109295710465606,
+      "delta_aic_to_runner_up": 8.099815691918964
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 197,
+      "winner_family": "activation",
+      "winner_aic": -23.646216602381223,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -14.780092558089557,
+      "delta_aic_to_runner_up": 8.866124044291666
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 198,
+      "winner_family": "activation",
+      "winner_aic": -10.657693913407584,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.804746780202105,
+      "delta_aic_to_runner_up": 3.852947133205479
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 199,
+      "winner_family": "activation",
+      "winner_aic": -14.339102718108997,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -8.751291468639387,
+      "delta_aic_to_runner_up": 5.58781124946961
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 200,
+      "winner_family": "quadratic",
+      "winner_aic": -0.5525011712515955,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 10.831240452991146,
+      "delta_aic_to_runner_up": 11.383741624242742
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 201,
+      "winner_family": "activation",
+      "winner_aic": -34.38757901093585,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.06177314389477,
+      "delta_aic_to_runner_up": 15.325805867041083
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 202,
+      "winner_family": "activation",
+      "winner_aic": -2.738327450172118,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 0.3464497841832319,
+      "delta_aic_to_runner_up": 3.08477723435535
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 203,
+      "winner_family": "activation",
+      "winner_aic": -17.176926938143836,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -13.403805948495304,
+      "delta_aic_to_runner_up": 3.7731209896485325
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 204,
+      "winner_family": "activation",
+      "winner_aic": -7.797315062690178,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.4212856964489475,
+      "delta_aic_to_runner_up": 1.3760293662412302
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 205,
+      "winner_family": "activation",
+      "winner_aic": -14.693468855701568,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.91845345964882,
+      "delta_aic_to_runner_up": 8.775015396052748
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 206,
+      "winner_family": "activation",
+      "winner_aic": -11.750780987277036,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -8.648152548488042,
+      "delta_aic_to_runner_up": 3.1026284387889937
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 207,
+      "winner_family": "activation",
+      "winner_aic": -26.468242941586738,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.265938247206932,
+      "delta_aic_to_runner_up": 8.202304694379805
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 208,
+      "winner_family": "activation",
+      "winner_aic": 9.973356919046113,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 12.124135154618237,
+      "delta_aic_to_runner_up": 2.1507782355721243
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 209,
+      "winner_family": "piecewise",
+      "winner_aic": -14.665228747119599,
+      "runner_up_family": "activation",
+      "runner_up_aic": -11.863423741144139,
+      "delta_aic_to_runner_up": 2.80180500597546
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 210,
+      "winner_family": "quadratic",
+      "winner_aic": -2.413010111518304,
+      "runner_up_family": "activation",
+      "runner_up_aic": -0.9954715373288145,
+      "delta_aic_to_runner_up": 1.4175385741894893
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 211,
+      "winner_family": "activation",
+      "winner_aic": -24.23316179970498,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.325359424281885,
+      "delta_aic_to_runner_up": 4.9078023754230955
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 212,
+      "winner_family": "activation",
+      "winner_aic": -27.013365125937916,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -21.89607225696482,
+      "delta_aic_to_runner_up": 5.117292868973095
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 213,
+      "winner_family": "quadratic",
+      "winner_aic": -5.559939534245494,
+      "runner_up_family": "activation",
+      "runner_up_aic": 0.14959048436638156,
+      "delta_aic_to_runner_up": 5.709530018611876
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 214,
+      "winner_family": "activation",
+      "winner_aic": -19.783890212372853,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -15.74132885373244,
+      "delta_aic_to_runner_up": 4.0425613586404125
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 215,
+      "winner_family": "piecewise",
+      "winner_aic": -23.73903320656396,
+      "runner_up_family": "activation",
+      "runner_up_aic": -17.81903088339667,
+      "delta_aic_to_runner_up": 5.920002323167289
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 216,
+      "winner_family": "activation",
+      "winner_aic": -12.076576987312741,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.841082327494057,
+      "delta_aic_to_runner_up": 2.2354946598186842
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 217,
+      "winner_family": "activation",
+      "winner_aic": -19.511532130912947,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.509194948887291,
+      "delta_aic_to_runner_up": 9.002337182025656
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 218,
+      "winner_family": "piecewise",
+      "winner_aic": -16.384063295636537,
+      "runner_up_family": "activation",
+      "runner_up_aic": -15.514556102220062,
+      "delta_aic_to_runner_up": 0.8695071934164744
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 219,
+      "winner_family": "activation",
+      "winner_aic": -12.65044836856551,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.050594101619115,
+      "delta_aic_to_runner_up": 3.5998542669463944
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 220,
+      "winner_family": "quadratic",
+      "winner_aic": -0.9365745955713365,
+      "runner_up_family": "activation",
+      "runner_up_aic": 9.427676724373288,
+      "delta_aic_to_runner_up": 10.364251319944625
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 221,
+      "winner_family": "activation",
+      "winner_aic": -0.16885931537419197,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 3.268786086624674,
+      "delta_aic_to_runner_up": 3.437645401998866
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 222,
+      "winner_family": "activation",
+      "winner_aic": -14.138530378544019,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.234276689067645,
+      "delta_aic_to_runner_up": 4.9042536894763735
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 223,
+      "winner_family": "piecewise",
+      "winner_aic": 13.258581642755928,
+      "runner_up_family": "activation",
+      "runner_up_aic": 13.507392910806828,
+      "delta_aic_to_runner_up": 0.24881126805090048
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 224,
+      "winner_family": "activation",
+      "winner_aic": -16.026452271182784,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -8.981416236806616,
+      "delta_aic_to_runner_up": 7.045036034376167
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 225,
+      "winner_family": "activation",
+      "winner_aic": 2.877238742960234,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": 4.2976018210019475,
+      "delta_aic_to_runner_up": 1.4203630780417136
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 226,
+      "winner_family": "activation",
+      "winner_aic": -28.69961515837099,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -17.05173791521961,
+      "delta_aic_to_runner_up": 11.647877243151378
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 227,
+      "winner_family": "activation",
+      "winner_aic": 1.258238444641826,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 3.30838279610904,
+      "delta_aic_to_runner_up": 2.050144351467214
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 228,
+      "winner_family": "activation",
+      "winner_aic": -17.060972028664786,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.721605260456478,
+      "delta_aic_to_runner_up": 4.339366768208308
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 229,
+      "winner_family": "quadratic",
+      "winner_aic": -5.1720340039833985,
+      "runner_up_family": "activation",
+      "runner_up_aic": 4.682487757366289,
+      "delta_aic_to_runner_up": 9.854521761349687
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 230,
+      "winner_family": "activation",
+      "winner_aic": -11.161974406965946,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.6385160074065936,
+      "delta_aic_to_runner_up": 7.5234583995593525
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 231,
+      "winner_family": "quadratic",
+      "winner_aic": -13.188347104838613,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 1.7234844324073002,
+      "delta_aic_to_runner_up": 14.911831537245913
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 232,
+      "winner_family": "quadratic",
+      "winner_aic": 2.8354172444591423,
+      "runner_up_family": "activation",
+      "runner_up_aic": 13.654242514752411,
+      "delta_aic_to_runner_up": 10.818825270293269
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 233,
+      "winner_family": "activation",
+      "winner_aic": -30.591042960445236,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -21.824982634034747,
+      "delta_aic_to_runner_up": 8.76606032641049
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 234,
+      "winner_family": "activation",
+      "winner_aic": -2.4013308711499377,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.076809358465514,
+      "delta_aic_to_runner_up": 0.32452151268442364
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 235,
+      "winner_family": "activation",
+      "winner_aic": -5.369542963867971,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.0501548687245226,
+      "delta_aic_to_runner_up": 2.3193880951434487
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 236,
+      "winner_family": "quadratic",
+      "winner_aic": -10.915586465815544,
+      "runner_up_family": "activation",
+      "runner_up_aic": -0.5416769774703702,
+      "delta_aic_to_runner_up": 10.373909488345173
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 237,
+      "winner_family": "activation",
+      "winner_aic": -23.904433515170055,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.593487033941507,
+      "delta_aic_to_runner_up": 5.310946481228548
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 238,
+      "winner_family": "activation",
+      "winner_aic": -25.396874032857404,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -16.125553430209052,
+      "delta_aic_to_runner_up": 9.271320602648352
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 239,
+      "winner_family": "quadratic",
+      "winner_aic": -8.903765226532613,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 6.331888022689432,
+      "delta_aic_to_runner_up": 15.235653249222045
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 240,
+      "winner_family": "piecewise",
+      "winner_aic": 6.493995445145922,
+      "runner_up_family": "activation",
+      "runner_up_aic": 6.736481744167971,
+      "delta_aic_to_runner_up": 0.24248629902204932
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 241,
+      "winner_family": "activation",
+      "winner_aic": -1.883465134624263,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 0.7612786924566812,
+      "delta_aic_to_runner_up": 2.6447438270809442
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 242,
+      "winner_family": "activation",
+      "winner_aic": -10.092172270425909,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.248902050513102,
+      "delta_aic_to_runner_up": 4.843270219912807
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 243,
+      "winner_family": "activation",
+      "winner_aic": -11.645542207560638,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.419900517853456,
+      "delta_aic_to_runner_up": 5.225641689707182
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 244,
+      "winner_family": "quadratic",
+      "winner_aic": -21.594553368776516,
+      "runner_up_family": "activation",
+      "runner_up_aic": -19.397884816959447,
+      "delta_aic_to_runner_up": 2.196668551817069
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 245,
+      "winner_family": "activation",
+      "winner_aic": 7.039056812497684,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": 7.602148344960263,
+      "delta_aic_to_runner_up": 0.5630915324625789
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 246,
+      "winner_family": "quadratic",
+      "winner_aic": -6.5030184247522484,
+      "runner_up_family": "activation",
+      "runner_up_aic": -0.9082543189871721,
+      "delta_aic_to_runner_up": 5.594764105765076
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 247,
+      "winner_family": "quadratic",
+      "winner_aic": -11.050699398529883,
+      "runner_up_family": "activation",
+      "runner_up_aic": -7.577495446643695,
+      "delta_aic_to_runner_up": 3.4732039518861875
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 248,
+      "winner_family": "activation",
+      "winner_aic": -0.9645575822374504,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 2.9846625499791593,
+      "delta_aic_to_runner_up": 3.9492201322166096
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 249,
+      "winner_family": "quadratic",
+      "winner_aic": -7.2405754112333085,
+      "runner_up_family": "activation",
+      "runner_up_aic": -2.266727302857735,
+      "delta_aic_to_runner_up": 4.973848108375574
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 250,
+      "winner_family": "quadratic",
+      "winner_aic": -23.000980409455856,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.706001889576676,
+      "delta_aic_to_runner_up": 4.29497851987918
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 251,
+      "winner_family": "activation",
+      "winner_aic": -26.744515535143066,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.235233301642296,
+      "delta_aic_to_runner_up": 7.50928223350077
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 252,
+      "winner_family": "quadratic",
+      "winner_aic": -4.412212225023694,
+      "runner_up_family": "activation",
+      "runner_up_aic": 2.9733182353407734,
+      "delta_aic_to_runner_up": 7.385530460364468
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 253,
+      "winner_family": "activation",
+      "winner_aic": 7.278172318421925,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 9.284426812534686,
+      "delta_aic_to_runner_up": 2.0062544941127616
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 254,
+      "winner_family": "quadratic",
+      "winner_aic": -6.737121074546295,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.161262014141233,
+      "delta_aic_to_runner_up": 0.5758590604050617
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 255,
+      "winner_family": "activation",
+      "winner_aic": 0.2702686059896884,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 4.73177534679381,
+      "delta_aic_to_runner_up": 4.461506740804122
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 256,
+      "winner_family": "piecewise",
+      "winner_aic": -8.831984200337406,
+      "runner_up_family": "activation",
+      "runner_up_aic": -6.910149031884842,
+      "delta_aic_to_runner_up": 1.9218351684525636
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 257,
+      "winner_family": "activation",
+      "winner_aic": -17.203992838110295,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -14.524949534138472,
+      "delta_aic_to_runner_up": 2.6790433039718238
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 258,
+      "winner_family": "activation",
+      "winner_aic": -4.100087555093651,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -0.5155223962890148,
+      "delta_aic_to_runner_up": 3.5845651588046366
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 259,
+      "winner_family": "quadratic",
+      "winner_aic": -27.83691127040538,
+      "runner_up_family": "activation",
+      "runner_up_aic": -11.574424620261972,
+      "delta_aic_to_runner_up": 16.26248665014341
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 260,
+      "winner_family": "quadratic",
+      "winner_aic": 3.088413272736007,
+      "runner_up_family": "activation",
+      "runner_up_aic": 10.933535874666362,
+      "delta_aic_to_runner_up": 7.845122601930354
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 261,
+      "winner_family": "activation",
+      "winner_aic": -16.662987098489282,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.478349643596488,
+      "delta_aic_to_runner_up": 4.184637454892794
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 262,
+      "winner_family": "activation",
+      "winner_aic": -16.94670459700545,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -14.320456204910997,
+      "delta_aic_to_runner_up": 2.6262483920944533
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 263,
+      "winner_family": "piecewise",
+      "winner_aic": -8.678426757609063,
+      "runner_up_family": "activation",
+      "runner_up_aic": -8.41390951333879,
+      "delta_aic_to_runner_up": 0.264517244270273
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 264,
+      "winner_family": "quadratic",
+      "winner_aic": -14.538457534089666,
+      "runner_up_family": "activation",
+      "runner_up_aic": -1.5139224652309125,
+      "delta_aic_to_runner_up": 13.024535068858754
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 265,
+      "winner_family": "quadratic",
+      "winner_aic": 8.156664520244286,
+      "runner_up_family": "activation",
+      "runner_up_aic": 14.675729123675533,
+      "delta_aic_to_runner_up": 6.5190646034312465
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 266,
+      "winner_family": "activation",
+      "winner_aic": -28.25258502982072,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.119649866039005,
+      "delta_aic_to_runner_up": 10.132935163781717
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 267,
+      "winner_family": "activation",
+      "winner_aic": 6.325261215004186,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 8.24538957349913,
+      "delta_aic_to_runner_up": 1.920128358494944
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 268,
+      "winner_family": "activation",
+      "winner_aic": -19.459906681393633,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -15.902138157154042,
+      "delta_aic_to_runner_up": 3.5577685242395916
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 269,
+      "winner_family": "activation",
+      "winner_aic": -15.530586169148627,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -13.338785572456793,
+      "delta_aic_to_runner_up": 2.1918005966918344
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 270,
+      "winner_family": "piecewise",
+      "winner_aic": 6.509556162752666,
+      "runner_up_family": "activation",
+      "runner_up_aic": 6.662000681233584,
+      "delta_aic_to_runner_up": 0.15244451848091778
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 271,
+      "winner_family": "activation",
+      "winner_aic": -7.420578693810768,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.539164084793857,
+      "delta_aic_to_runner_up": 3.881414609016911
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 272,
+      "winner_family": "quadratic",
+      "winner_aic": -1.4897824719755839,
+      "runner_up_family": "activation",
+      "runner_up_aic": -0.14319337683546607,
+      "delta_aic_to_runner_up": 1.3465890951401178
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 273,
+      "winner_family": "activation",
+      "winner_aic": -16.484516852397846,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.712840601406164,
+      "delta_aic_to_runner_up": 5.771676250991682
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 274,
+      "winner_family": "piecewise",
+      "winner_aic": -50.63475373573176,
+      "runner_up_family": "activation",
+      "runner_up_aic": -25.046434442735034,
+      "delta_aic_to_runner_up": 25.58831929299673
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 275,
+      "winner_family": "piecewise",
+      "winner_aic": -16.938104646294995,
+      "runner_up_family": "activation",
+      "runner_up_aic": -16.24379518007268,
+      "delta_aic_to_runner_up": 0.6943094662223146
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 276,
+      "winner_family": "activation",
+      "winner_aic": -24.204686594035117,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -14.656708266570575,
+      "delta_aic_to_runner_up": 9.547978327464541
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 277,
+      "winner_family": "activation",
+      "winner_aic": -15.982599901274696,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -8.54117853019476,
+      "delta_aic_to_runner_up": 7.441421371079937
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 278,
+      "winner_family": "quadratic",
+      "winner_aic": 2.7051593772098137,
+      "runner_up_family": "activation",
+      "runner_up_aic": 8.070730532317732,
+      "delta_aic_to_runner_up": 5.365571155107919
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 279,
+      "winner_family": "activation",
+      "winner_aic": -22.757283436467716,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -14.507877284216178,
+      "delta_aic_to_runner_up": 8.249406152251538
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 280,
+      "winner_family": "activation",
+      "winner_aic": -8.19216302196796,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -7.815450576537376,
+      "delta_aic_to_runner_up": 0.37671244543058435
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 281,
+      "winner_family": "activation",
+      "winner_aic": -31.034338845218215,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -26.21852476264636,
+      "delta_aic_to_runner_up": 4.815814082571855
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 282,
+      "winner_family": "activation",
+      "winner_aic": -6.829594683386198,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.7365546618149423,
+      "delta_aic_to_runner_up": 4.093040021571255
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 283,
+      "winner_family": "activation",
+      "winner_aic": -22.292067264478582,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -15.326594741828586,
+      "delta_aic_to_runner_up": 6.965472522649996
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 284,
+      "winner_family": "quadratic",
+      "winner_aic": -14.52881102349167,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.201956458506707,
+      "delta_aic_to_runner_up": 5.326854564984963
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 285,
+      "winner_family": "activation",
+      "winner_aic": -47.14694182193452,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -24.057361960334106,
+      "delta_aic_to_runner_up": 23.089579861600413
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 286,
+      "winner_family": "piecewise",
+      "winner_aic": -20.918748371484348,
+      "runner_up_family": "activation",
+      "runner_up_aic": -19.03558742099922,
+      "delta_aic_to_runner_up": 1.8831609504851272
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 287,
+      "winner_family": "activation",
+      "winner_aic": -17.62706671162558,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.420960684080985,
+      "delta_aic_to_runner_up": 7.206106027544596
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 288,
+      "winner_family": "activation",
+      "winner_aic": -16.55392837316215,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -14.150326715322677,
+      "delta_aic_to_runner_up": 2.4036016578394737
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 289,
+      "winner_family": "quadratic",
+      "winner_aic": -2.622140059413141,
+      "runner_up_family": "activation",
+      "runner_up_aic": 6.655144110207738,
+      "delta_aic_to_runner_up": 9.277284169620879
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 290,
+      "winner_family": "quadratic",
+      "winner_aic": -1.6870884343704375,
+      "runner_up_family": "activation",
+      "runner_up_aic": 10.717740148875873,
+      "delta_aic_to_runner_up": 12.40482858324631
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 291,
+      "winner_family": "activation",
+      "winner_aic": -10.195186700998324,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.337251435208234,
+      "delta_aic_to_runner_up": 5.85793526579009
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 292,
+      "winner_family": "activation",
+      "winner_aic": -9.634674562362328,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.555818367877702,
+      "delta_aic_to_runner_up": 4.078856194484626
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 293,
+      "winner_family": "activation",
+      "winner_aic": -19.053900156962044,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.021868743734785,
+      "delta_aic_to_runner_up": 8.032031413227259
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 294,
+      "winner_family": "activation",
+      "winner_aic": -1.5298523461682372,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 1.94887981592408,
+      "delta_aic_to_runner_up": 3.4787321620923173
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 295,
+      "winner_family": "activation",
+      "winner_aic": -14.382973217365802,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -7.405342346372468,
+      "delta_aic_to_runner_up": 6.977630870993334
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 296,
+      "winner_family": "quadratic",
+      "winner_aic": -25.540331715930222,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.349478765024088,
+      "delta_aic_to_runner_up": 13.190852950906134
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 297,
+      "winner_family": "activation",
+      "winner_aic": -32.90379894180233,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.46229829956129,
+      "delta_aic_to_runner_up": 14.441500642241039
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 298,
+      "winner_family": "activation",
+      "winner_aic": -2.945842153427293,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 0.0374606961206112,
+      "delta_aic_to_runner_up": 2.983302849547904
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 299,
+      "winner_family": "activation",
+      "winner_aic": -13.665524391657616,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.828628949459954,
+      "delta_aic_to_runner_up": 2.8368954421976618
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 300,
+      "winner_family": "quadratic",
+      "winner_aic": 3.9315950166321976,
+      "runner_up_family": "activation",
+      "runner_up_aic": 12.615848753253605,
+      "delta_aic_to_runner_up": 8.684253736621407
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 301,
+      "winner_family": "activation",
+      "winner_aic": -22.382327731427196,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -20.633598878503477,
+      "delta_aic_to_runner_up": 1.748728852923719
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 302,
+      "winner_family": "activation",
+      "winner_aic": -6.356347709065858,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.4179432083941315,
+      "delta_aic_to_runner_up": 1.9384045006717265
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 303,
+      "winner_family": "activation",
+      "winner_aic": -6.979970195384126,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.1680561587026475,
+      "delta_aic_to_runner_up": 2.811914036681479
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 304,
+      "winner_family": "activation",
+      "winner_aic": 1.2781426228795247,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 3.350092596111679,
+      "delta_aic_to_runner_up": 2.0719499732321545
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 305,
+      "winner_family": "piecewise",
+      "winner_aic": -24.78003764556349,
+      "runner_up_family": "activation",
+      "runner_up_aic": -21.639458751549775,
+      "delta_aic_to_runner_up": 3.1405788940137143
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 306,
+      "winner_family": "activation",
+      "winner_aic": -24.604744277053207,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -15.200727272106782,
+      "delta_aic_to_runner_up": 9.404017004946425
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 307,
+      "winner_family": "activation",
+      "winner_aic": -16.07351957926575,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -14.492980106402001,
+      "delta_aic_to_runner_up": 1.580539472863748
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 308,
+      "winner_family": "activation",
+      "winner_aic": -35.86349974479238,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.465564905587513,
+      "delta_aic_to_runner_up": 17.397934839204865
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 309,
+      "winner_family": "piecewise",
+      "winner_aic": -14.520782177139864,
+      "runner_up_family": "activation",
+      "runner_up_aic": -13.282394019820163,
+      "delta_aic_to_runner_up": 1.2383881573197009
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 310,
+      "winner_family": "activation",
+      "winner_aic": -1.3402097278186424,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -0.2414507103874186,
+      "delta_aic_to_runner_up": 1.0987590174312238
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 311,
+      "winner_family": "quadratic",
+      "winner_aic": -0.8747876996633721,
+      "runner_up_family": "activation",
+      "runner_up_aic": 4.452246526329798,
+      "delta_aic_to_runner_up": 5.32703422599317
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 312,
+      "winner_family": "activation",
+      "winner_aic": -17.940634088607624,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -13.302219539410284,
+      "delta_aic_to_runner_up": 4.638414549197339
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 313,
+      "winner_family": "quadratic",
+      "winner_aic": -10.375094931465828,
+      "runner_up_family": "activation",
+      "runner_up_aic": -8.877357282185024,
+      "delta_aic_to_runner_up": 1.497737649280804
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 314,
+      "winner_family": "activation",
+      "winner_aic": -18.30689066276092,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.101818695629447,
+      "delta_aic_to_runner_up": 8.205071967131474
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 315,
+      "winner_family": "quadratic",
+      "winner_aic": -21.91441772530748,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 3.5241255583169675,
+      "delta_aic_to_runner_up": 25.438543283624448
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 316,
+      "winner_family": "activation",
+      "winner_aic": -14.446049482413741,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.244277272693147,
+      "delta_aic_to_runner_up": 4.201772209720595
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 317,
+      "winner_family": "activation",
+      "winner_aic": -1.8115030945625996,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -0.2223582139725977,
+      "delta_aic_to_runner_up": 1.589144880590002
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 318,
+      "winner_family": "quadratic",
+      "winner_aic": -19.915747095970033,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.367178553758208,
+      "delta_aic_to_runner_up": 0.5485685422118252
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 319,
+      "winner_family": "activation",
+      "winner_aic": -14.362334487011431,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.107074834816565,
+      "delta_aic_to_runner_up": 5.255259652194866
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 320,
+      "winner_family": "activation",
+      "winner_aic": -12.1766768991417,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.551030414541465,
+      "delta_aic_to_runner_up": 2.625646484600235
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 321,
+      "winner_family": "quadratic",
+      "winner_aic": -13.920238048852347,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 5.459248151362983,
+      "delta_aic_to_runner_up": 19.379486200215332
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 322,
+      "winner_family": "activation",
+      "winner_aic": -23.951568746019802,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -21.545346693034602,
+      "delta_aic_to_runner_up": 2.4062220529852
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 323,
+      "winner_family": "piecewise",
+      "winner_aic": -12.018447150606324,
+      "runner_up_family": "activation",
+      "runner_up_aic": -10.522750284591694,
+      "delta_aic_to_runner_up": 1.4956968660146295
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 324,
+      "winner_family": "activation",
+      "winner_aic": -21.927895677950595,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.520768232470903,
+      "delta_aic_to_runner_up": 9.407127445479691
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 325,
+      "winner_family": "quadratic",
+      "winner_aic": 10.080861022195982,
+      "runner_up_family": "activation",
+      "runner_up_aic": 14.941767506534385,
+      "delta_aic_to_runner_up": 4.860906484338402
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 326,
+      "winner_family": "activation",
+      "winner_aic": -12.240018959793943,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.285646907388887,
+      "delta_aic_to_runner_up": 5.954372052405056
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 327,
+      "winner_family": "quadratic",
+      "winner_aic": 3.128276089392621,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.231225376159021,
+      "delta_aic_to_runner_up": 2.1029492867663997
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 328,
+      "winner_family": "quadratic",
+      "winner_aic": -6.5698053907992495,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.9696255438733665,
+      "delta_aic_to_runner_up": 12.539430934672616
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 329,
+      "winner_family": "activation",
+      "winner_aic": -3.165237676249337,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -0.46924115347596285,
+      "delta_aic_to_runner_up": 2.695996522773374
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 330,
+      "winner_family": "activation",
+      "winner_aic": -3.860409244771695,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 0.5091850955798627,
+      "delta_aic_to_runner_up": 4.369594340351558
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 331,
+      "winner_family": "activation",
+      "winner_aic": -16.2236376556244,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -15.696228938197315,
+      "delta_aic_to_runner_up": 0.5274087174270861
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 332,
+      "winner_family": "activation",
+      "winner_aic": -19.647803919852933,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.79097002056298,
+      "delta_aic_to_runner_up": 7.856833899289953
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 333,
+      "winner_family": "activation",
+      "winner_aic": -4.48329825733455,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -0.7278160885514815,
+      "delta_aic_to_runner_up": 3.755482168783068
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 334,
+      "winner_family": "activation",
+      "winner_aic": -17.257342657168437,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.119994457330431,
+      "delta_aic_to_runner_up": 6.137348199838005
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 335,
+      "winner_family": "quadratic",
+      "winner_aic": -0.6796821215735811,
+      "runner_up_family": "activation",
+      "runner_up_aic": 11.373725681846826,
+      "delta_aic_to_runner_up": 12.053407803420408
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 336,
+      "winner_family": "activation",
+      "winner_aic": 2.5777719096007523,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 4.477290843281255,
+      "delta_aic_to_runner_up": 1.8995189336805023
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 337,
+      "winner_family": "activation",
+      "winner_aic": -38.52091106927143,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -20.770176614225562,
+      "delta_aic_to_runner_up": 17.750734455045865
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 338,
+      "winner_family": "piecewise",
+      "winner_aic": -1.5180014740505534,
+      "runner_up_family": "activation",
+      "runner_up_aic": -1.4677614832700243,
+      "delta_aic_to_runner_up": 0.0502399907805291
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 339,
+      "winner_family": "activation",
+      "winner_aic": -28.699997386810857,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.582958718234103,
+      "delta_aic_to_runner_up": 10.117038668576754
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 340,
+      "winner_family": "quadratic",
+      "winner_aic": -7.65882437843878,
+      "runner_up_family": "activation",
+      "runner_up_aic": 2.2536159810139953,
+      "delta_aic_to_runner_up": 9.912440359452775
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 341,
+      "winner_family": "activation",
+      "winner_aic": -2.0650036306036874,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 1.1841128148330995,
+      "delta_aic_to_runner_up": 3.249116445436787
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 342,
+      "winner_family": "activation",
+      "winner_aic": -23.122075949860132,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -15.484316594482124,
+      "delta_aic_to_runner_up": 7.637759355378009
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 343,
+      "winner_family": "activation",
+      "winner_aic": 2.2420007786179745,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 3.1640534727090994,
+      "delta_aic_to_runner_up": 0.9220526940911249
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 344,
+      "winner_family": "activation",
+      "winner_aic": -32.03637136404957,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -22.108297215937625,
+      "delta_aic_to_runner_up": 9.928074148111946
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 345,
+      "winner_family": "activation",
+      "winner_aic": -24.898403763678658,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -13.716845941890309,
+      "delta_aic_to_runner_up": 11.18155782178835
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 346,
+      "winner_family": "activation",
+      "winner_aic": 1.576352571558541,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 3.6118628838030453,
+      "delta_aic_to_runner_up": 2.0355103122445044
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 347,
+      "winner_family": "activation",
+      "winner_aic": 3.65609841373289,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": 3.889128355368614,
+      "delta_aic_to_runner_up": 0.2330299416357242
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 348,
+      "winner_family": "quadratic",
+      "winner_aic": -8.068269894741576,
+      "runner_up_family": "activation",
+      "runner_up_aic": -3.347764763151879,
+      "delta_aic_to_runner_up": 4.720505131589697
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 349,
+      "winner_family": "activation",
+      "winner_aic": -16.92562452851532,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -8.566976094912523,
+      "delta_aic_to_runner_up": 8.358648433602799
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 350,
+      "winner_family": "piecewise",
+      "winner_aic": -28.756247806109265,
+      "runner_up_family": "activation",
+      "runner_up_aic": -15.934507607888655,
+      "delta_aic_to_runner_up": 12.82174019822061
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 351,
+      "winner_family": "piecewise",
+      "winner_aic": -13.985576580801443,
+      "runner_up_family": "activation",
+      "runner_up_aic": -13.513097346472634,
+      "delta_aic_to_runner_up": 0.4724792343288087
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 352,
+      "winner_family": "piecewise",
+      "winner_aic": -26.28320961661283,
+      "runner_up_family": "activation",
+      "runner_up_aic": -22.96459461014593,
+      "delta_aic_to_runner_up": 3.3186150064668993
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 353,
+      "winner_family": "activation",
+      "winner_aic": -36.717819440950834,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.729076102517475,
+      "delta_aic_to_runner_up": 16.98874333843336
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 354,
+      "winner_family": "activation",
+      "winner_aic": -22.886261833787046,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -15.816572338845234,
+      "delta_aic_to_runner_up": 7.069689494941812
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 355,
+      "winner_family": "activation",
+      "winner_aic": -31.557567453410115,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -29.09116630079319,
+      "delta_aic_to_runner_up": 2.4664011526169247
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 356,
+      "winner_family": "activation",
+      "winner_aic": -29.211210826734572,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -15.708023668741752,
+      "delta_aic_to_runner_up": 13.50318715799282
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 357,
+      "winner_family": "quadratic",
+      "winner_aic": -4.75538580082835,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 6.988251283951879,
+      "delta_aic_to_runner_up": 11.743637084780229
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 358,
+      "winner_family": "activation",
+      "winner_aic": -38.109345711300556,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -20.351390703706343,
+      "delta_aic_to_runner_up": 17.757955007594212
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 359,
+      "winner_family": "activation",
+      "winner_aic": -26.832731816581862,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -14.671779299288225,
+      "delta_aic_to_runner_up": 12.160952517293637
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 360,
+      "winner_family": "activation",
+      "winner_aic": -20.007356396499063,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -15.045204149093308,
+      "delta_aic_to_runner_up": 4.962152247405754
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 361,
+      "winner_family": "quadratic",
+      "winner_aic": -4.3959612040894385,
+      "runner_up_family": "activation",
+      "runner_up_aic": 4.264550019157028,
+      "delta_aic_to_runner_up": 8.660511223246466
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 362,
+      "winner_family": "activation",
+      "winner_aic": -43.610137489803854,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -29.698179281680687,
+      "delta_aic_to_runner_up": 13.911958208123167
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 363,
+      "winner_family": "quadratic",
+      "winner_aic": 4.913559810148271,
+      "runner_up_family": "activation",
+      "runner_up_aic": 11.73995667201325,
+      "delta_aic_to_runner_up": 6.826396861864978
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 364,
+      "winner_family": "activation",
+      "winner_aic": 2.613393749056982,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 5.45581134092623,
+      "delta_aic_to_runner_up": 2.842417591869248
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 365,
+      "winner_family": "quadratic",
+      "winner_aic": 2.2026400430575688,
+      "runner_up_family": "activation",
+      "runner_up_aic": 7.05889722321885,
+      "delta_aic_to_runner_up": 4.856257180161281
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 366,
+      "winner_family": "activation",
+      "winner_aic": -27.94145296513684,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -20.53532364971811,
+      "delta_aic_to_runner_up": 7.406129315418731
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 367,
+      "winner_family": "activation",
+      "winner_aic": -6.180611638488973,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.713845762982984,
+      "delta_aic_to_runner_up": 0.46676587550598825
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 368,
+      "winner_family": "activation",
+      "winner_aic": -17.902098499737598,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.388432766743257,
+      "delta_aic_to_runner_up": 6.51366573299434
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 369,
+      "winner_family": "quadratic",
+      "winner_aic": -13.09245694857789,
+      "runner_up_family": "activation",
+      "runner_up_aic": 6.3900309816926875,
+      "delta_aic_to_runner_up": 19.48248793027058
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 370,
+      "winner_family": "piecewise",
+      "winner_aic": -20.315052739031415,
+      "runner_up_family": "activation",
+      "runner_up_aic": -14.85270379132006,
+      "delta_aic_to_runner_up": 5.462348947711355
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 371,
+      "winner_family": "quadratic",
+      "winner_aic": -7.4747687274945065,
+      "runner_up_family": "activation",
+      "runner_up_aic": -2.6280194843928797,
+      "delta_aic_to_runner_up": 4.846749243101627
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 372,
+      "winner_family": "activation",
+      "winner_aic": -26.565183164663786,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.870344538449025,
+      "delta_aic_to_runner_up": 7.694838626214761
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 373,
+      "winner_family": "activation",
+      "winner_aic": -19.004685212048194,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -17.518850035179263,
+      "delta_aic_to_runner_up": 1.4858351768689317
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 374,
+      "winner_family": "piecewise",
+      "winner_aic": -3.530914194059605,
+      "runner_up_family": "activation",
+      "runner_up_aic": -3.509903769741566,
+      "delta_aic_to_runner_up": 0.0210104243180389
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 375,
+      "winner_family": "activation",
+      "winner_aic": -10.140498070349377,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.876265676979518,
+      "delta_aic_to_runner_up": 6.264232393369859
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 376,
+      "winner_family": "activation",
+      "winner_aic": -7.892792743901062,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.832121933441542,
+      "delta_aic_to_runner_up": 2.06067081045952
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 377,
+      "winner_family": "activation",
+      "winner_aic": -40.21355104145827,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -30.99659296635405,
+      "delta_aic_to_runner_up": 9.216958075104216
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 378,
+      "winner_family": "activation",
+      "winner_aic": 11.021962539161194,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 13.028616960107762,
+      "delta_aic_to_runner_up": 2.0066544209465675
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 379,
+      "winner_family": "activation",
+      "winner_aic": -13.798150528255245,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -10.015315255139615,
+      "delta_aic_to_runner_up": 3.78283527311563
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 380,
+      "winner_family": "activation",
+      "winner_aic": -20.293393016998778,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.205789583427247,
+      "delta_aic_to_runner_up": 8.08760343357153
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 381,
+      "winner_family": "activation",
+      "winner_aic": -3.3601953700982783,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 0.56733596002978,
+      "delta_aic_to_runner_up": 3.9275313301280583
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 382,
+      "winner_family": "activation",
+      "winner_aic": 0.8390553719126288,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 2.9350098346492324,
+      "delta_aic_to_runner_up": 2.0959544627366036
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 383,
+      "winner_family": "quadratic",
+      "winner_aic": 3.600286979465496,
+      "runner_up_family": "activation",
+      "runner_up_aic": 7.979164962886081,
+      "delta_aic_to_runner_up": 4.378877983420585
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 384,
+      "winner_family": "activation",
+      "winner_aic": -6.332952029076296,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -1.711313611179996,
+      "delta_aic_to_runner_up": 4.6216384178963
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 385,
+      "winner_family": "quadratic",
+      "winner_aic": -2.8864702097143997,
+      "runner_up_family": "activation",
+      "runner_up_aic": 6.0589862141993684,
+      "delta_aic_to_runner_up": 8.945456423913768
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 386,
+      "winner_family": "activation",
+      "winner_aic": -8.49216151484028,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.529138015482914,
+      "delta_aic_to_runner_up": 2.963023499357366
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 387,
+      "winner_family": "activation",
+      "winner_aic": -21.875932327857306,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.005930711060895,
+      "delta_aic_to_runner_up": 9.870001616796412
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 388,
+      "winner_family": "activation",
+      "winner_aic": -3.168768282440208,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -1.791588890662947,
+      "delta_aic_to_runner_up": 1.3771793917772612
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 389,
+      "winner_family": "piecewise",
+      "winner_aic": -16.780447926876526,
+      "runner_up_family": "activation",
+      "runner_up_aic": -12.953809803728621,
+      "delta_aic_to_runner_up": 3.826638123147905
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 390,
+      "winner_family": "activation",
+      "winner_aic": -30.230578552863264,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -15.60997514046192,
+      "delta_aic_to_runner_up": 14.620603412401344
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 391,
+      "winner_family": "quadratic",
+      "winner_aic": -0.06577604616557053,
+      "runner_up_family": "activation",
+      "runner_up_aic": 4.697218650933106,
+      "delta_aic_to_runner_up": 4.7629946970986765
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 392,
+      "winner_family": "quadratic",
+      "winner_aic": 6.065357188648234,
+      "runner_up_family": "activation",
+      "runner_up_aic": 7.802925104400522,
+      "delta_aic_to_runner_up": 1.7375679157522885
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 393,
+      "winner_family": "activation",
+      "winner_aic": -7.4632428581607755,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.162316013425169,
+      "delta_aic_to_runner_up": 3.3009268447356064
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 394,
+      "winner_family": "quadratic",
+      "winner_aic": -11.047923191802724,
+      "runner_up_family": "activation",
+      "runner_up_aic": 1.8256235763423447,
+      "delta_aic_to_runner_up": 12.873546768145069
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 395,
+      "winner_family": "activation",
+      "winner_aic": 6.047415518185746,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 9.049666071027236,
+      "delta_aic_to_runner_up": 3.00225055284149
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 396,
+      "winner_family": "piecewise",
+      "winner_aic": -11.983768969786162,
+      "runner_up_family": "activation",
+      "runner_up_aic": -11.53179938659315,
+      "delta_aic_to_runner_up": 0.45196958319301217
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 397,
+      "winner_family": "activation",
+      "winner_aic": -8.571479228653264,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.9610244924103206,
+      "delta_aic_to_runner_up": 4.610454736242943
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 398,
+      "winner_family": "activation",
+      "winner_aic": -32.5675390376848,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.90668328237321,
+      "delta_aic_to_runner_up": 12.660855755311594
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 399,
+      "winner_family": "activation",
+      "winner_aic": -53.044426199797,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -30.653969302831264,
+      "delta_aic_to_runner_up": 22.390456896965738
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 400,
+      "winner_family": "piecewise",
+      "winner_aic": -24.751787018628455,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -18.998353427139563,
+      "delta_aic_to_runner_up": 5.753433591488893
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 401,
+      "winner_family": "activation",
+      "winner_aic": -10.111935916236202,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.352081858339794,
+      "delta_aic_to_runner_up": 3.7598540578964084
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 402,
+      "winner_family": "quadratic",
+      "winner_aic": 4.089863410093896,
+      "runner_up_family": "activation",
+      "runner_up_aic": 12.840990936060585,
+      "delta_aic_to_runner_up": 8.75112752596669
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 403,
+      "winner_family": "activation",
+      "winner_aic": -20.14847203260375,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.934213621795543,
+      "delta_aic_to_runner_up": 9.214258410808206
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 404,
+      "winner_family": "activation",
+      "winner_aic": -0.8497922576410737,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": 1.7519679783819662,
+      "delta_aic_to_runner_up": 2.60176023602304
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 405,
+      "winner_family": "quadratic",
+      "winner_aic": -31.693536422012933,
+      "runner_up_family": "activation",
+      "runner_up_aic": -25.007997832131757,
+      "delta_aic_to_runner_up": 6.685538589881176
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 406,
+      "winner_family": "quadratic",
+      "winner_aic": -0.04202270581226486,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 11.206478085938365,
+      "delta_aic_to_runner_up": 11.24850079175063
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 407,
+      "winner_family": "activation",
+      "winner_aic": -10.069044774527661,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -7.2270614362111125,
+      "delta_aic_to_runner_up": 2.841983338316549
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 408,
+      "winner_family": "activation",
+      "winner_aic": 3.418349864678948,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": 3.4816020826251535,
+      "delta_aic_to_runner_up": 0.06325221794620539
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 409,
+      "winner_family": "activation",
+      "winner_aic": -7.366528667949417,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.408402524006547,
+      "delta_aic_to_runner_up": 4.95812614394287
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 410,
+      "winner_family": "activation",
+      "winner_aic": -6.214094669417211,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.904110366951048,
+      "delta_aic_to_runner_up": 1.3099843024661624
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 411,
+      "winner_family": "activation",
+      "winner_aic": -20.517950871896772,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -14.95561434885704,
+      "delta_aic_to_runner_up": 5.562336523039733
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 412,
+      "winner_family": "quadratic",
+      "winner_aic": 7.185210661125986,
+      "runner_up_family": "activation",
+      "runner_up_aic": 13.915340739205947,
+      "delta_aic_to_runner_up": 6.730130078079961
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 413,
+      "winner_family": "quadratic",
+      "winner_aic": -17.553922641966864,
+      "runner_up_family": "activation",
+      "runner_up_aic": -16.198962996354965,
+      "delta_aic_to_runner_up": 1.354959645611899
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 414,
+      "winner_family": "activation",
+      "winner_aic": -14.750461713070763,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.346416810129757,
+      "delta_aic_to_runner_up": 4.404044902941006
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 415,
+      "winner_family": "activation",
+      "winner_aic": -9.609021897436296,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.7603226565852665,
+      "delta_aic_to_runner_up": 2.8486992408510297
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 416,
+      "winner_family": "activation",
+      "winner_aic": -24.182473393210003,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -17.949724362499637,
+      "delta_aic_to_runner_up": 6.232749030710366
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 417,
+      "winner_family": "activation",
+      "winner_aic": -10.813602341692352,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.11726102790578,
+      "delta_aic_to_runner_up": 4.696341313786572
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 418,
+      "winner_family": "quadratic",
+      "winner_aic": -26.068017871101368,
+      "runner_up_family": "activation",
+      "runner_up_aic": -16.00323169297296,
+      "delta_aic_to_runner_up": 10.064786178128408
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 419,
+      "winner_family": "activation",
+      "winner_aic": -5.3629327712059975,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 0.4950259498908842,
+      "delta_aic_to_runner_up": 5.857958721096882
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 420,
+      "winner_family": "activation",
+      "winner_aic": -16.136704281725123,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.33357418296902,
+      "delta_aic_to_runner_up": 5.803130098756103
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 421,
+      "winner_family": "quadratic",
+      "winner_aic": -32.54538132731692,
+      "runner_up_family": "activation",
+      "runner_up_aic": -11.888898247669992,
+      "delta_aic_to_runner_up": 20.656483079646925
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 422,
+      "winner_family": "activation",
+      "winner_aic": 10.704472890666231,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 11.656143288735201,
+      "delta_aic_to_runner_up": 0.9516703980689698
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 423,
+      "winner_family": "quadratic",
+      "winner_aic": 2.3948609224169104,
+      "runner_up_family": "activation",
+      "runner_up_aic": 6.751061002412376,
+      "delta_aic_to_runner_up": 4.356200079995466
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 424,
+      "winner_family": "piecewise",
+      "winner_aic": -21.16852224947575,
+      "runner_up_family": "activation",
+      "runner_up_aic": -19.52276240890749,
+      "delta_aic_to_runner_up": 1.6457598405682603
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 425,
+      "winner_family": "activation",
+      "winner_aic": 6.55879060215624,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 7.378664753755009,
+      "delta_aic_to_runner_up": 0.8198741515987695
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 426,
+      "winner_family": "activation",
+      "winner_aic": -12.203214475556283,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.648043546408349,
+      "delta_aic_to_runner_up": 6.555170929147934
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 427,
+      "winner_family": "activation",
+      "winner_aic": -5.340396859565743,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -0.1767783783159551,
+      "delta_aic_to_runner_up": 5.163618481249788
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 428,
+      "winner_family": "activation",
+      "winner_aic": -8.291221570577125,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.6685477684092866,
+      "delta_aic_to_runner_up": 5.622673802167839
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 429,
+      "winner_family": "activation",
+      "winner_aic": -21.27189340384865,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -12.099697375672086,
+      "delta_aic_to_runner_up": 9.172196028176565
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 430,
+      "winner_family": "quadratic",
+      "winner_aic": -13.075221807241483,
+      "runner_up_family": "activation",
+      "runner_up_aic": -12.9452252539661,
+      "delta_aic_to_runner_up": 0.12999655327538306
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 431,
+      "winner_family": "quadratic",
+      "winner_aic": 0.5784956892860222,
+      "runner_up_family": "activation",
+      "runner_up_aic": 11.815479798266638,
+      "delta_aic_to_runner_up": 11.236984108980616
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 432,
+      "winner_family": "quadratic",
+      "winner_aic": 1.2103236805610287,
+      "runner_up_family": "activation",
+      "runner_up_aic": 11.40193237782304,
+      "delta_aic_to_runner_up": 10.191608697262012
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 433,
+      "winner_family": "activation",
+      "winner_aic": -16.450761864068085,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -11.677056975312773,
+      "delta_aic_to_runner_up": 4.7737048887553115
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 434,
+      "winner_family": "piecewise",
+      "winner_aic": -1.5213968987195727,
+      "runner_up_family": "activation",
+      "runner_up_aic": -1.48955463785871,
+      "delta_aic_to_runner_up": 0.03184226086086284
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 435,
+      "winner_family": "activation",
+      "winner_aic": -46.71756644226042,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -26.433612758666925,
+      "delta_aic_to_runner_up": 20.283953683593495
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 436,
+      "winner_family": "quadratic",
+      "winner_aic": -1.2018824790401972,
+      "runner_up_family": "activation",
+      "runner_up_aic": 4.461117016938511,
+      "delta_aic_to_runner_up": 5.662999495978708
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 437,
+      "winner_family": "activation",
+      "winner_aic": -35.10137729253748,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -27.432935603927483,
+      "delta_aic_to_runner_up": 7.668441688609995
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 438,
+      "winner_family": "quadratic",
+      "winner_aic": -1.4126199137997197,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.445064270975475,
+      "delta_aic_to_runner_up": 6.857684184775195
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 439,
+      "winner_family": "quadratic",
+      "winner_aic": -10.255104900493095,
+      "runner_up_family": "activation",
+      "runner_up_aic": 5.464435590692606,
+      "delta_aic_to_runner_up": 15.7195404911857
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 440,
+      "winner_family": "quadratic",
+      "winner_aic": -6.415060148884262,
+      "runner_up_family": "activation",
+      "runner_up_aic": -5.870478856840684,
+      "delta_aic_to_runner_up": 0.5445812920435777
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 441,
+      "winner_family": "activation",
+      "winner_aic": -26.176741514227338,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.968716540862253,
+      "delta_aic_to_runner_up": 6.2080249733650845
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 442,
+      "winner_family": "activation",
+      "winner_aic": -4.350904671267767,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -0.5287802385969336,
+      "delta_aic_to_runner_up": 3.822124432670833
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 443,
+      "winner_family": "activation",
+      "winner_aic": -25.663327188820013,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -18.604013212275426,
+      "delta_aic_to_runner_up": 7.059313976544587
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 444,
+      "winner_family": "activation",
+      "winner_aic": -16.998883627289956,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -16.706901876065032,
+      "delta_aic_to_runner_up": 0.29198175122492387
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 445,
+      "winner_family": "activation",
+      "winner_aic": -22.90641242831491,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -20.803061801487722,
+      "delta_aic_to_runner_up": 2.1033506268271864
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 446,
+      "winner_family": "activation",
+      "winner_aic": -42.49006935606499,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -26.933518263844128,
+      "delta_aic_to_runner_up": 15.556551092220865
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 447,
+      "winner_family": "quadratic",
+      "winner_aic": 10.124082659145913,
+      "runner_up_family": "activation",
+      "runner_up_aic": 14.75723095306624,
+      "delta_aic_to_runner_up": 4.633148293920328
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 448,
+      "winner_family": "activation",
+      "winner_aic": -20.199642397843718,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -12.677215566145634,
+      "delta_aic_to_runner_up": 7.522426831698084
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 449,
+      "winner_family": "activation",
+      "winner_aic": -5.138201082437995,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.1976019075104,
+      "delta_aic_to_runner_up": 1.9405991749275948
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 450,
+      "winner_family": "activation",
+      "winner_aic": 8.156856268550653,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 9.153789918703907,
+      "delta_aic_to_runner_up": 0.9969336501532542
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 451,
+      "winner_family": "activation",
+      "winner_aic": -11.184733636150181,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.699559717604437,
+      "delta_aic_to_runner_up": 5.485173918545744
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 452,
+      "winner_family": "activation",
+      "winner_aic": 10.61194572875181,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 11.899537637424299,
+      "delta_aic_to_runner_up": 1.2875919086724892
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 453,
+      "winner_family": "quadratic",
+      "winner_aic": 1.5297252608775764,
+      "runner_up_family": "activation",
+      "runner_up_aic": 8.855088652066206,
+      "delta_aic_to_runner_up": 7.325363391188629
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 454,
+      "winner_family": "activation",
+      "winner_aic": -8.68424572203396,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.554504226187465,
+      "delta_aic_to_runner_up": 5.1297414958464955
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 455,
+      "winner_family": "activation",
+      "winner_aic": -7.136077810925684,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -1.7062197381979054,
+      "delta_aic_to_runner_up": 5.429858072727779
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 456,
+      "winner_family": "activation",
+      "winner_aic": -3.295635681137803,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.250837975870354,
+      "delta_aic_to_runner_up": 1.0447977052674489
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 457,
+      "winner_family": "quadratic",
+      "winner_aic": 4.3066235651875004,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 13.247348212857897,
+      "delta_aic_to_runner_up": 8.940724647670397
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 458,
+      "winner_family": "activation",
+      "winner_aic": -7.024932015419285,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.96239304753999,
+      "delta_aic_to_runner_up": 2.062538967879295
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 459,
+      "winner_family": "activation",
+      "winner_aic": 8.43398868434851,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 9.955506931438297,
+      "delta_aic_to_runner_up": 1.5215182470897872
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 460,
+      "winner_family": "piecewise",
+      "winner_aic": -10.187999891259011,
+      "runner_up_family": "activation",
+      "runner_up_aic": -9.994246813273385,
+      "delta_aic_to_runner_up": 0.19375307798562602
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 461,
+      "winner_family": "activation",
+      "winner_aic": -8.514609486822838,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -7.299580799663659,
+      "delta_aic_to_runner_up": 1.2150286871591796
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 462,
+      "winner_family": "activation",
+      "winner_aic": 6.343768386942271,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 8.181777730532374,
+      "delta_aic_to_runner_up": 1.8380093435901035
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 463,
+      "winner_family": "quadratic",
+      "winner_aic": 6.973099052591619,
+      "runner_up_family": "activation",
+      "runner_up_aic": 12.377160044801784,
+      "delta_aic_to_runner_up": 5.404060992210164
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 464,
+      "winner_family": "piecewise",
+      "winner_aic": 2.7864219228920764,
+      "runner_up_family": "activation",
+      "runner_up_aic": 4.274621315508455,
+      "delta_aic_to_runner_up": 1.4881993926163783
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 465,
+      "winner_family": "quadratic",
+      "winner_aic": -3.2518815359482574,
+      "runner_up_family": "activation",
+      "runner_up_aic": 3.038817268696624,
+      "delta_aic_to_runner_up": 6.290698804644881
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 466,
+      "winner_family": "activation",
+      "winner_aic": -13.576187045181015,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -13.373829962391927,
+      "delta_aic_to_runner_up": 0.2023570827890886
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 467,
+      "winner_family": "activation",
+      "winner_aic": -21.513723792300368,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -13.629316712933441,
+      "delta_aic_to_runner_up": 7.884407079366927
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 468,
+      "winner_family": "activation",
+      "winner_aic": -52.2967140671893,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -24.42484415779063,
+      "delta_aic_to_runner_up": 27.87186990939867
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 469,
+      "winner_family": "quadratic",
+      "winner_aic": -4.93198442595806,
+      "runner_up_family": "activation",
+      "runner_up_aic": 1.7277850857343502,
+      "delta_aic_to_runner_up": 6.65976951169241
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 470,
+      "winner_family": "activation",
+      "winner_aic": -30.96867766381596,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -15.753927034590717,
+      "delta_aic_to_runner_up": 15.214750629225243
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 471,
+      "winner_family": "activation",
+      "winner_aic": -13.159349259697755,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.617666216435069,
+      "delta_aic_to_runner_up": 3.5416830432626867
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 472,
+      "winner_family": "activation",
+      "winner_aic": -3.5538041377995526,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -3.199669612325579,
+      "delta_aic_to_runner_up": 0.35413452547397384
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 473,
+      "winner_family": "activation",
+      "winner_aic": -12.271160770468121,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -10.722149076560846,
+      "delta_aic_to_runner_up": 1.549011693907275
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 474,
+      "winner_family": "quadratic",
+      "winner_aic": 4.645551554890478,
+      "runner_up_family": "activation",
+      "runner_up_aic": 12.487068462766622,
+      "delta_aic_to_runner_up": 7.841516907876144
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 475,
+      "winner_family": "quadratic",
+      "winner_aic": -11.380547592871245,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.286324085162864,
+      "delta_aic_to_runner_up": 7.0942235077083815
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 476,
+      "winner_family": "activation",
+      "winner_aic": -24.215175352727982,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -19.177652760595954,
+      "delta_aic_to_runner_up": 5.037522592132028
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 477,
+      "winner_family": "activation",
+      "winner_aic": 7.365626197586964,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 9.017640077142934,
+      "delta_aic_to_runner_up": 1.6520138795559696
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 478,
+      "winner_family": "activation",
+      "winner_aic": -11.094594433894919,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -9.93111143116533,
+      "delta_aic_to_runner_up": 1.1634830027295884
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 479,
+      "winner_family": "activation",
+      "winner_aic": -6.33265978916215,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.04385136903565,
+      "delta_aic_to_runner_up": 4.2888084201265
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 480,
+      "winner_family": "activation",
+      "winner_aic": -24.997644764685653,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.544770211560397,
+      "delta_aic_to_runner_up": 5.452874553125255
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 481,
+      "winner_family": "activation",
+      "winner_aic": -10.391721424964139,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.955900112544466,
+      "delta_aic_to_runner_up": 4.435821312419673
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 482,
+      "winner_family": "activation",
+      "winner_aic": -8.089231683522367,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -6.556534179347423,
+      "delta_aic_to_runner_up": 1.5326975041749442
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 483,
+      "winner_family": "quadratic",
+      "winner_aic": 3.827266181168179,
+      "runner_up_family": "activation",
+      "runner_up_aic": 13.63715771290088,
+      "delta_aic_to_runner_up": 9.809891531732701
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 484,
+      "winner_family": "activation",
+      "winner_aic": -2.171292395168411,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 2.5643206646824552,
+      "delta_aic_to_runner_up": 4.735613059850866
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 485,
+      "winner_family": "activation",
+      "winner_aic": -9.412937902883428,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -5.6825492499284955,
+      "delta_aic_to_runner_up": 3.7303886529549324
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 486,
+      "winner_family": "piecewise",
+      "winner_aic": -22.18823506353889,
+      "runner_up_family": "activation",
+      "runner_up_aic": -20.93005331488356,
+      "delta_aic_to_runner_up": 1.258181748655332
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 487,
+      "winner_family": "activation",
+      "winner_aic": -34.49539558368812,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.629191430517935,
+      "delta_aic_to_runner_up": 14.866204153170187
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 488,
+      "winner_family": "activation",
+      "winner_aic": -1.5731122618436828,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 0.41639113028330854,
+      "delta_aic_to_runner_up": 1.9895033921269913
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 489,
+      "winner_family": "activation",
+      "winner_aic": -15.529591652702969,
+      "runner_up_family": "quadratic",
+      "runner_up_aic": -9.32717882994669,
+      "delta_aic_to_runner_up": 6.20241282275628
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 490,
+      "winner_family": "quadratic",
+      "winner_aic": 4.869779506950291,
+      "runner_up_family": "activation",
+      "runner_up_aic": 11.612520743600022,
+      "delta_aic_to_runner_up": 6.7427412366497315
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 491,
+      "winner_family": "activation",
+      "winner_aic": -42.92838546939127,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -39.38206788039141,
+      "delta_aic_to_runner_up": 3.5463175889998624
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 492,
+      "winner_family": "quadratic",
+      "winner_aic": -0.6167033423221291,
+      "runner_up_family": "activation",
+      "runner_up_aic": 2.9415861966953543,
+      "delta_aic_to_runner_up": 3.5582895390174833
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 493,
+      "winner_family": "quadratic",
+      "winner_aic": -0.49209362382734056,
+      "runner_up_family": "activation",
+      "runner_up_aic": 7.606605477419643,
+      "delta_aic_to_runner_up": 8.098699101246984
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 494,
+      "winner_family": "quadratic",
+      "winner_aic": -1.891427317240634,
+      "runner_up_family": "activation",
+      "runner_up_aic": -0.5988494780906208,
+      "delta_aic_to_runner_up": 1.2925778391500131
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 495,
+      "winner_family": "activation",
+      "winner_aic": -23.376183125617487,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -19.312790255070723,
+      "delta_aic_to_runner_up": 4.063392870546764
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 496,
+      "winner_family": "activation",
+      "winner_aic": -9.294385723333416,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -4.692485112250608,
+      "delta_aic_to_runner_up": 4.601900611082808
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 497,
+      "winner_family": "activation",
+      "winner_aic": -9.8889059193578,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.975925910379516,
+      "delta_aic_to_runner_up": 6.912980008978284
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 498,
+      "winner_family": "activation",
+      "winner_aic": -5.4172105549750285,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -2.318152476780206,
+      "delta_aic_to_runner_up": 3.0990580781948225
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 499,
+      "winner_family": "activation",
+      "winner_aic": -0.5327580315865852,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": 4.179458446083483,
+      "delta_aic_to_runner_up": 4.712216477670069
+    },
+    {
+      "sample": "dr5",
+      "generated_from_family": "activation",
+      "replicate": 500,
+      "winner_family": "activation",
+      "winner_aic": -11.857953720791645,
+      "runner_up_family": "piecewise",
+      "runner_up_aic": -7.536834019240988,
+      "delta_aic_to_runner_up": 4.321119701550657
+    }
+  ]
+}

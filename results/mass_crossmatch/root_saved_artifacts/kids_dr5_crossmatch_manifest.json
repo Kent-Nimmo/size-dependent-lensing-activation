@@ -1,0 +1,79 @@
+{
+  "task": "KiDS-DR5 lens cross-match and threshold-switch analysis",
+  "analysis_date": "2026-04-01T23:36:48.975462+00:00",
+  "paths": {
+    "kids_catalogue": "C:\\Users\\kent\\BeastFlow\\dark_matter_papers\\prediction_T3_lensing_Codex\\data\\lens_catalogue_kids.fits",
+    "dr5_catalogue": "C:\\Users\\kent\\BeastFlow\\dark_matter_papers\\prediction_T3_lensing_Codex\\data\\lens_catalogue_dr5.fits",
+    "output_dir": "C:\\Users\\kent\\BeastFlow\\dark_matter_papers\\prediction_T3_lensing_Codex\\results",
+    "figures_dir": "C:\\Users\\kent\\BeastFlow\\dark_matter_papers\\prediction_T3_lensing_Codex\\manuscript\\figures"
+  },
+  "columns": {
+    "kids": {
+      "id": "LENS_ID",
+      "ra_deg": "RA",
+      "dec_deg": "DEC",
+      "redshift": "Z_LENS",
+      "stellar_mass_log10": "LOG_MSTAR",
+      "size_kpc": "R_G_KPC"
+    },
+    "dr5": {
+      "id": "LENS_ID",
+      "ra_deg": "RA",
+      "dec_deg": "DEC",
+      "redshift": "Z_LENS",
+      "stellar_mass_log10": "LOG_MSTAR",
+      "stellar_mass_log10_alt": "LOG_MSTAR_BEST",
+      "size_formula": "R_G_kpc = radians(sqrt(A_WORLD * B_WORLD)) * D_A(z)",
+      "size_inputs": [
+        "A_WORLD",
+        "B_WORLD",
+        "Z_LENS"
+      ]
+    }
+  },
+  "prefilters_applied_before_matching": [
+    "None inside this script; the exported FITS tables are treated as the frozen lens samples used by the paper."
+  ],
+  "matching": {
+    "primary_radius_arcsec": 1.0,
+    "sensitivity_radii_arcsec": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "primary_classification": {
+      "unique_good": "exactly one counterpart within radius on both sides",
+      "ambiguous": "multiple candidates within radius on either side",
+      "unmatched": "no counterpart within radius"
+    }
+  },
+  "mass_binning_reference": {
+    "primary_reference": "KiDS LOG_MSTAR",
+    "bins_log10_msun": [
+      [
+        10.2,
+        10.5
+      ],
+      [
+        10.5,
+        10.8
+      ],
+      [
+        10.8,
+        11.1
+      ]
+    ],
+    "note": "KiDS and DR5 stellar-mass bin assignments disagree for many matched galaxies, so primary stratification is anchored to KiDS for a stable reference sample."
+  },
+  "random_seeds": null,
+  "software": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "1.26.3",
+    "pandas": "2.1.4",
+    "matplotlib": "3.8.4",
+    "astropy": "5.3.4",
+    "scipy": "1.11.4",
+    "pyarrow": "23.0.1"
+  }
+}

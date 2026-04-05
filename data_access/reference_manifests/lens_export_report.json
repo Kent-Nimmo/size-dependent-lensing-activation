@@ -1,0 +1,11 @@
+{
+  "kids_available": true,
+  "kids_n_galaxies": 420678,
+  "dr5_available": true,
+  "dr5_n_galaxies": 9205536,
+  "output_dir": "C:\\Users\\kent\\BeastFlow\\dark_matter_papers\\prediction_T3_lensing\\data",
+  "files_created": [
+    "lens_catalogue_kids.fits",
+    "lens_catalogue_dr5.fits"
+  ]
+}

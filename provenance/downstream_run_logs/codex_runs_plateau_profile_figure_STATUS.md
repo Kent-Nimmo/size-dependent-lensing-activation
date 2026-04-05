@@ -1,0 +1,21 @@
+# Plateau Profile Figure Status
+
+- Status: COMPLETE
+- Started: 2026-04-03
+- Representative stack: `10.5–10.8__sextile4` from the harmonized DES Y3 handoff.
+- Saved inputs used:
+  - `DES_Y3_HARMONIZED_FINAL_HANDOFF_2026-04-01/harmonized/results/des_y3_stacks/10.5_10.8__sextile4.json`
+  - `DES_Y3_HARMONIZED_FINAL_HANDOFF_2026-04-01/harmonized/results/des_y3_plateau.csv`
+  - `DES_Y3_HARMONIZED_FINAL_HANDOFF_2026-04-01/harmonized/results/des_y3_stack_definition.csv`
+  - `DES_Y3_HARMONIZED_FINAL_HANDOFF_2026-04-01/harmonized/results/des_y3_activation_test.json`
+- Optional sensitivity note: Included as `codex_runs/plateau_profile_figure/results/plateau_window_sensitivity_note.md`
+- Resume-safe verification: Passed; rerunning `generate_plateau_profile_figure.py` short-circuited cleanly after confirming all expected artifacts already existed.
+- Output paths:
+  - `codex_runs/plateau_profile_figure/results/fig_representative_plateau_profile.png`
+  - `codex_runs/plateau_profile_figure/results/fig_representative_plateau_profile.pdf`
+  - `codex_runs/plateau_profile_figure/results/input_inventory.md`
+  - `codex_runs/plateau_profile_figure/results/representative_stack_choice.md`
+  - `codex_runs/plateau_profile_figure/results/plateau_profile_caption_draft.md`
+  - `codex_runs/plateau_profile_figure/results/plateau_profile_one_paragraph_note.md`
+  - `codex_runs/plateau_profile_figure/results/plateau_profile_artifact_manifest.md`
+  - `codex_runs/plateau_profile_figure/results/plateau_window_sensitivity_note.md`

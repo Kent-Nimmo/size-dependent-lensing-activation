@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, cite the repository release and the accompanying manuscript title."
+title: "size-dependent-lensing-activation"
+type: software
+authors:
+  - family-names: Nimmo
+    given-names: Kent
+    orcid: "https://orcid.org/0009-0003-8503-8891"
+repository-code: "https://github.com/Kent-Nimmo/size-dependent-lensing-activation"
+url: "https://github.com/Kent-Nimmo/size-dependent-lensing-activation"
+license: MIT
+version: "mnras-submission-v1"
+date-released: 2026-04-04
+abstract: >-
+  Public manuscript-support repository for the current MNRAS submission
+  "A Pre-Registered Test of Size-Dependent Weak-Lensing Plateaus at Fixed Stellar Mass".
+keywords:
+  - weak lensing
+  - galaxy-galaxy lensing
+  - preregistration
+  - KiDS
+  - cross-match

@@ -1,0 +1,63 @@
+{
+  "task": "CC-12: Effective degrees of freedom in parameter grid",
+  "date": "2026-03-27T08:04:28.511831",
+  "grid_size": {
+    "n_R_seam": 21,
+    "n_eta": 11,
+    "total": 231
+  },
+  "alpha": 0.05,
+  "kids_scan_flatness": {
+    "daic_range": 5.467733861465746,
+    "daic_std": 1.5078746447497287,
+    "n_grid_points": 21
+  },
+  "kids_bootstrap_context": {
+    "note": "Bootstrap was run at best-fit grid point only. Multi-point bootstrap would require re-running at all 231 grid points.",
+    "single_point_p_value": null,
+    "null_95th_percentile": null
+  },
+  "bonferroni_table": [
+    {
+      "N_eff": 5,
+      "corrected_alpha": 0.01,
+      "corrected_alpha_pct": "1.000%"
+    },
+    {
+      "N_eff": 10,
+      "corrected_alpha": 0.005,
+      "corrected_alpha_pct": "0.500%"
+    },
+    {
+      "N_eff": 15,
+      "corrected_alpha": 0.0033333333333333335,
+      "corrected_alpha_pct": "0.333%"
+    },
+    {
+      "N_eff": 20,
+      "corrected_alpha": 0.0025,
+      "corrected_alpha_pct": "0.250%"
+    },
+    {
+      "N_eff": 25,
+      "corrected_alpha": 0.002,
+      "corrected_alpha_pct": "0.200%"
+    },
+    {
+      "N_eff": 50,
+      "corrected_alpha": 0.001,
+      "corrected_alpha_pct": "0.100%"
+    },
+    {
+      "N_eff": 100,
+      "corrected_alpha": 0.0005,
+      "corrected_alpha_pct": "0.050%"
+    },
+    {
+      "N_eff": 231,
+      "corrected_alpha": 0.00021645021645021645,
+      "corrected_alpha_pct": "0.022%"
+    }
+  ],
+  "interpretation": "Even with the most conservative N_eff = 231 (treating all grid points as independent), the Bonferroni-corrected threshold is \u03b1/231 = 0.022%. The bootstrap p-values (DR5: 0.304, KiDS: 0.535) do not approach this threshold under any N_eff assumption. However, this is because the analysis is underpowered (n\u2248k), not because of multiple comparisons. The scan flatness (\u0394AIC range \u2248 5 across 21 grid points at \u03b7=0 for KiDS) confirms that most grid points test essentially the same hypothesis, suggesting N_eff \u2248 10-20."
+}

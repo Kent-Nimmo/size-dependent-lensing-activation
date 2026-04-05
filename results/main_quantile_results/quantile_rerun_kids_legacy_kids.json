@@ -1,0 +1,69 @@
+{
+  "task": "CC-14: Quantile-bin re-run with KiDS-Legacy",
+  "date": "2026-03-29T16:49:12.402556",
+  "description": "Re-run activation test with sextile R_G bins and KiDS-Legacy sources",
+  "configuration": {
+    "n_quantile_bins": 6,
+    "mass_bins": [
+      "10.2\u201310.5",
+      "10.5\u201310.8",
+      "10.8\u201311.1"
+    ],
+    "grid_R_seam": "2.0 to 12.0 step 0.5",
+    "grid_eta": "-0.25 to 0.25 step 0.05",
+    "source_catalogue": "KiDS-Legacy DR5 (40.9M sources)"
+  },
+  "results": {
+    "kids": {
+      "sample": "kids",
+      "source_catalogue": "KiDS-Legacy DR5",
+      "n_sources": 40894394,
+      "n_lenses": 420678,
+      "n_stacks_total": 18,
+      "n_stacks_claimable": 18,
+      "binning": "6 sextile bins per mass bin",
+      "best_fit": {
+        "R_seam": 6.5,
+        "eta": 0.09999999999999992,
+        "result": {
+          "n_stacks": 18,
+          "M_bins": 3,
+          "k_null": 6,
+          "k_act": 9,
+          "rss_null": 7.254320917965603,
+          "rss_act": 0.9279180681968983,
+          "aic_null": -4.357940601757072,
+          "aic_act": -35.37330473827253,
+          "delta_aic": 31.01536413651546,
+          "aicc_null": 3.278423034606565,
+          "aicc_act": -12.87330473827253,
+          "delta_aicc": 16.151727772879095,
+          "d_m_summary": {
+            "10.2\u201310.5": {
+              "d_m": -0.0003975744617201668,
+              "se": 6.602811679037038e-05,
+              "t_stat": -6.02129033881744
+            },
+            "10.5\u201310.8": {
+              "d_m": -0.0002485856452079799,
+              "se": 6.7852886939955e-05,
+              "t_stat": -3.6635971794090434
+            },
+            "10.8\u201311.1": {
+              "d_m": -0.00021851218953295934,
+              "se": 6.392980651109138e-05,
+              "t_stat": -3.418001734371728
+            }
+          }
+        }
+      },
+      "n_k_status": {
+        "n": 18,
+        "k_null": 6,
+        "k_act": 9,
+        "n_minus_k_minus_1": 8,
+        "aicc_defined": true
+      }
+    }
+  }
+}

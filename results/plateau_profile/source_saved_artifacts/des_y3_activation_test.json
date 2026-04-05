@@ -1,0 +1,198 @@
+{
+  "task": "CC-8/9: DES Y3 Independent Activation Test",
+  "date": "2026-04-01T00:56:02.395108",
+  "description": "Test activation prediction on DES Y3 \u2014 first independent survey validation (Blanco/DECam)",
+  "engine": "treecorr",
+  "source_catalogue": {
+    "name": "DES Y3 metacalibration",
+    "file": "/mnt/g/DES_Y3/DESY3_metacal_v03-004.h5",
+    "n_sources": 100204026,
+    "max_sources_arg": null,
+    "metacal_response_R": 0.7184299653454391,
+    "source_mode": "file",
+    "reuse_treecorr_results_dir": "/home/kent-nimmo/work/des_y3_treecorr_official_prod/results"
+  },
+  "lens_catalogue": {
+    "file": "/mnt/g/DES_Y3/DES_Y3_lens_catalogue.fits",
+    "n_lenses_total": 107707739,
+    "n_per_mass_bin": {
+      "10.2\u201310.5": 20621656,
+      "10.5\u201310.8": 21978170,
+      "10.8\u201311.1": 18819895
+    },
+    "R_G_cut_kpc": [
+      0.5,
+      15.0
+    ],
+    "size_mode": "harmonized_cmt",
+    "size_formula": "R_G_kpc = sqrt(sof_cm_t) * D_A(z) * (pi / 180 / 3600)",
+    "size_source_column": "sof_cm_t"
+  },
+  "treecorr": {
+    "npatch": 64,
+    "patch_centers": "/home/kent-nimmo/work/des_y3_treecorr_official_prod/results/treecorr/lens_patch_centers_n64.hdf5",
+    "patch_dir": "/home/kent-nimmo/work/des_y3_treecorr_official_prod/results/treecorr_source_patches_n64",
+    "threads": 16
+  },
+  "binning": {
+    "mass_bins": [
+      "10.2\u201310.5",
+      "10.5\u201310.8",
+      "10.8\u201311.1"
+    ],
+    "size_bins": "6 sextiles per mass bin",
+    "n_stacks_total": 18,
+    "n_stacks_claimable": 18,
+    "target_stacks": 18
+  },
+  "artifacts": {
+    "lens_summary": "/home/kent-nimmo/work/des_y3_harmonized_cmT_prod/results/des_y3_lens_summary.json",
+    "stack_definition_csv": "/home/kent-nimmo/work/des_y3_harmonized_cmT_prod/results/des_y3_stack_definition.csv",
+    "stack_definition_json": "/home/kent-nimmo/work/des_y3_harmonized_cmT_prod/results/des_y3_stack_definition.json",
+    "size_quantiles_csv": "/home/kent-nimmo/work/des_y3_harmonized_cmT_prod/results/des_y3_size_distribution_quantiles.csv",
+    "threshold_diagnostic_csv": "/home/kent-nimmo/work/des_y3_harmonized_cmT_prod/DES_Y3_HARMONIZED_THRESHOLD_DIAGNOSTIC.csv",
+    "threshold_diagnostic_md": "/home/kent-nimmo/work/des_y3_harmonized_cmT_prod/DES_Y3_HARMONIZED_THRESHOLD_DIAGNOSTIC.md"
+  },
+  "parameter_sets": {
+    "frozen_kids": {
+      "label": "Frozen KiDS (pre-registered)",
+      "R_seam": 5.0,
+      "eta": 0.0,
+      "n_stacks": 18,
+      "M_bins": 3,
+      "k_null": 6,
+      "k_act": 9,
+      "rss_null": 10.721246407859077,
+      "rss_act": 8.242515030944814,
+      "delta_aic": -1.2674058230196064,
+      "delta_aicc": -16.131042186655968,
+      "aicc_defined": true,
+      "d_m_summary": {
+        "10.2\u201310.5": {
+          "d_m": -1.116883416208336e-05,
+          "se": 8.70053493450877e-06,
+          "t_stat": -1.2836951114102906
+        },
+        "10.5\u201310.8": {
+          "d_m": 6.993000359783769e-06,
+          "se": 1.266951046054963e-05,
+          "t_stat": 0.5519550563187583
+        },
+        "10.8\u201311.1": {
+          "d_m": 1.8350558525160575e-05,
+          "se": 2.113313914498862e-05,
+          "t_stat": 0.8683309374562137
+        }
+      }
+    },
+    "quantile_bestfit": {
+      "label": "Quantile best-fit",
+      "R_seam": 6.5,
+      "eta": 0.1,
+      "n_stacks": 18,
+      "M_bins": 3,
+      "k_null": 6,
+      "k_act": 9,
+      "rss_null": 10.721246407859077,
+      "rss_act": 3.068640721130629,
+      "delta_aic": 16.517868898247357,
+      "delta_aicc": 1.6542325346109923,
+      "aicc_defined": true,
+      "d_m_summary": {
+        "10.2\u201310.5": {
+          "d_m": 3.767146366276679e-05,
+          "se": 8.413419973717094e-06,
+          "t_stat": 4.477544658468218
+        },
+        "10.5\u201310.8": {
+          "d_m": 8.655816826980394e-06,
+          "se": 1.2234086403028787e-05,
+          "t_stat": 0.7075164047261819
+        },
+        "10.8\u201311.1": {
+          "d_m": -2.735306371564269e-05,
+          "se": 1.9868583626957387e-05,
+          "t_stat": -1.3766992267395688
+        }
+      }
+    },
+    "original_kids": {
+      "label": "Original KiDS best-fit",
+      "R_seam": 7.0,
+      "eta": 0.0,
+      "n_stacks": 18,
+      "M_bins": 3,
+      "k_null": 6,
+      "k_act": 9,
+      "rss_null": 10.721246407859077,
+      "rss_act": 3.068640721130629,
+      "delta_aic": 16.517868898247357,
+      "delta_aicc": 1.6542325346109923,
+      "aicc_defined": true,
+      "d_m_summary": {
+        "10.2\u201310.5": {
+          "d_m": 3.767146366276679e-05,
+          "se": 8.413419973717094e-06,
+          "t_stat": 4.477544658468218
+        },
+        "10.5\u201310.8": {
+          "d_m": 8.655816826980394e-06,
+          "se": 1.2234086403028787e-05,
+          "t_stat": 0.7075164047261819
+        },
+        "10.8\u201311.1": {
+          "d_m": -2.735306371564269e-05,
+          "se": 1.9868583626957387e-05,
+          "t_stat": -1.3766992267395688
+        }
+      }
+    },
+    "grid_scan_best": {
+      "label": "",
+      "R_seam": 4.5,
+      "eta": -0.25,
+      "n_stacks": 18,
+      "M_bins": 3,
+      "k_null": 6,
+      "k_act": 9,
+      "rss_null": 10.721246407859077,
+      "rss_act": 2.475677010252131,
+      "delta_aic": 20.382843362922777,
+      "delta_aicc": 5.519206999286412,
+      "aicc_defined": true,
+      "d_m_summary": {
+        "10.2\u201310.5": {
+          "d_m": 3.767146366276679e-05,
+          "se": 7.556949814901569e-06,
+          "t_stat": 4.985009108897658
+        },
+        "10.5\u201310.8": {
+          "d_m": 6.993000359783769e-06,
+          "se": 6.943476218727785e-06,
+          "t_stat": 1.007132470753253
+        },
+        "10.8\u201311.1": {
+          "d_m": 2.0518208700685378e-05,
+          "se": 1.0119584111035391e-05,
+          "t_stat": 2.0275743030101703
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "R_seam": 6.5,
+    "eta": 0.1,
+    "n_iter": 10000,
+    "observed_daic": 16.517868898247357,
+    "boot_daic_mean": 17.064749400770353,
+    "boot_daic_p16": -3.7100374781642005,
+    "boot_daic_p84": 35.35881756969212,
+    "p_value": 0.2504,
+    "n_valid": 10000
+  },
+  "interpretation": {
+    "positive_daic_means": "DES Y3 data favours activation model \u2014 signal generalises to independent survey",
+    "negative_daic_means": "Activation signal does NOT generalise to DES Y3",
+    "frozen_kids_daic": -1.2674058230196064
+  }
+}

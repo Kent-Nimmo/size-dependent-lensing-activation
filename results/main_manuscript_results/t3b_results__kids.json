@@ -1,0 +1,34 @@
+{
+  "plateau_file": "C:\\Users\\kent\\BeastFlow\\Absolute Relativity files\\AR_V2_v2.5_sims\\V2 Simulation Repositories\\T3-T3b\\V2_t3_repo_v3\\outputs\\lensing_plateau__kids.csv",
+  "stack_x_file": "C:\\Users\\kent\\BeastFlow\\Absolute Relativity files\\AR_V2_v2.5_sims\\V2 Simulation Repositories\\T3-T3b\\V2_t3_repo_v3\\outputs\\t3b_stack_x__kids.csv",
+  "settings": {
+    "activation_key": "frac_x_gt",
+    "min_lenses": 0,
+    "collinearity_max": 1.0
+  },
+  "best": {
+    "R_MW_kpc": 5.0,
+    "eta": 0.0,
+    "dAICc": 155.11159191278864,
+    "slope_vs_frac": -0.07327945811829407,
+    "used_mass_bins": [
+      "10.2\u201310.5",
+      "10.5\u201310.8",
+      "10.8\u201311.1"
+    ]
+  },
+  "per_mass_out_gt_mid": {
+    "10.2\u201310.5": {
+      "P_out_gt_mid": NaN,
+      "Delta_out_mid": NaN
+    },
+    "10.5\u201310.8": {
+      "P_out_gt_mid": 0.0392,
+      "Delta_out_mid": -0.05025788343304168
+    },
+    "10.8\u201311.1": {
+      "P_out_gt_mid": NaN,
+      "Delta_out_mid": NaN
+    }
+  }
+}

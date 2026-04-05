@@ -1,0 +1,46 @@
+CODE AND DATA AVAILABILITY STATEMENT
+
+Manuscript: "Pre-Registered Size-Dependent Activation in Galaxy-Galaxy Weak
+Lensing at a Milky-Way-Anchored Scale"
+Author: Kent Nimmo
+Journal: Monthly Notices of the Royal Astronomical Society
+Date: [KENT: INSERT DATE]
+
+CODE AVAILABILITY
+
+The pre-registration protocol (AR_Initial_Plan_Protocol_v0.13.md) is archived at
+Zenodo (DOI: [KENT TO INSERT], SHA256: 75f93de36fb70e23b4440b625232dcabb1e4dbf236f33bb8c833b3967fb0db7b).
+
+The analysis pipeline — including the activation scan, pooled WLS regression,
+parametric bootstrap, and figure-generation scripts — will be made available on
+reasonable request prior to publication and will be deposited in a public
+repository (e.g., Zenodo or GitHub) upon acceptance, at which time a DOI will be
+assigned and the Data Availability section of the manuscript updated accordingly.
+
+Key scripts:
+  - t3b_pooled_regression.py           (pooled WLS regression, CC-5)
+  - t3b_null_bootstrap.py              (parametric bootstrap, CC-7)
+  - t3b_lens_overlap.py                (lens overlap analysis, CC-6)
+  - cc_cross_validation_reversal.py    (cross-validation reversal, CC-11)
+  - cc_effective_neff.py               (effective N_eff, CC-12)
+  - cc_quantile_rerun_kids_legacy.py   (quantile-bin re-run with KiDS-Legacy, CC-14)
+  - cc_des_y3_activation_test.py       (DES Y3 activation test, CC-8/9)
+  - t3b_figures.py                     (all publication figures)
+
+DATA AVAILABILITY
+
+The KiDS DR4.1 SOM-gold shear catalogue (Kuijken et al. 2019; Hildebrandt et al.
+2021) is publicly available from the ESO Science Archive:
+    https://kids.strw.leidenuniv.nl/DR4/
+
+The KiDS-ESO-DR5 multiband photometric catalogue (de Jong et al. 2017) is
+publicly available from:
+    https://kids.strw.leidenuniv.nl/DR5/
+    [VERIFY URL — may be via ESO Phase 3]
+
+All derived data products — JSON result files, CSV scan grids, bootstrap
+distributions, and figure data — are archived at [REPOSITORY URL / Zenodo DOI]
+and are available on reasonable request from the author at kentnimmo@gmail.com.
+
+Requests for the analysis code and data products should be directed to the author
+at kentnimmo@gmail.com.

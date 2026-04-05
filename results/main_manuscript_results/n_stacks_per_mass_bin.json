@@ -1,0 +1,38 @@
+{
+  "10.2\u201310.5": {
+    "dr5_n_stacks": 3,
+    "kids_n_stacks": 3,
+    "saturated_null": {
+      "dr5": 1,
+      "kids": 1
+    },
+    "saturated_activation": {
+      "dr5": 1,
+      "kids": 1
+    }
+  },
+  "10.5\u201310.8": {
+    "dr5_n_stacks": 3,
+    "kids_n_stacks": 4,
+    "saturated_null": {
+      "dr5": 0,
+      "kids": 1
+    },
+    "saturated_activation": {
+      "dr5": 2,
+      "kids": 2
+    }
+  },
+  "10.8\u201311.1": {
+    "dr5_n_stacks": 4,
+    "kids_n_stacks": 3,
+    "saturated_null": {
+      "dr5": 1,
+      "kids": 1
+    },
+    "saturated_activation": {
+      "dr5": 2,
+      "kids": 1
+    }
+  }
+}

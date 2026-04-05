@@ -1,0 +1,16 @@
+# Prediction Paper: T3/T3B Galaxy-Galaxy Lensing Activation Test
+# Python >= 3.9 required
+#
+# Core numerical / scientific stack (used by all scripts)
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+
+# Plotting (used by t3b_null_bootstrap.py, t3b_figures.py)
+matplotlib>=3.7
+
+# Cross-matching (used by t3b_lens_overlap.py; optional — falls back to numpy)
+astropy>=5.0
+
+# Standard library modules used (no install needed):
+#   json, argparse, sys, os, time, warnings, pathlib, hashlib, shutil, csv

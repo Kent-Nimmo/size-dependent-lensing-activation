@@ -1,0 +1,2 @@
+n_matched,mean_mass_delta_dex,median_mass_delta_dex,std_mass_delta_dex,mad_mass_delta_dex,iqr_mass_delta_dex,pearson_r,pearson_p,spearman_rho,spearman_p,mass_bin_switch_count,mass_bin_switch_fraction,dr5_out_of_range_count,dr5_out_of_range_fraction
+315659,0.12096117912050663,0.11050000000000004,0.17408899101137004,0.10810000000000031,0.22020000000000017,0.7277825762711707,0.0,0.7459308709857622,0.0,151192,0.47897256216360057,19801,0.0627290842333024

@@ -1,0 +1,12 @@
+| sample | sample_label | scope | mass_bin | z_metric | n_stacks | pearson_r | spearman_rho | slope_per_kpc |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| kids | KiDS-selected | overall | all | z_mean | 18 | 0.678591 | 0.801858 | 0.017667 |
+| kids | KiDS-selected | overall | all | z_median | 18 | 0.646135 | 0.742002 | 0.017306 |
+| kids | KiDS-selected | within_mass_bin | 10.2–10.5 | z_mean | 6 | 0.936698 | 1.000000 | 0.016325 |
+| kids | KiDS-selected | within_mass_bin | 10.5–10.8 | z_mean | 6 | 0.909360 | 1.000000 | 0.012601 |
+| kids | KiDS-selected | within_mass_bin | 10.8–11.1 | z_mean | 6 | 0.816125 | 1.000000 | 0.005507 |
+| dr5 | DR5-selected | overall | all | z_mean | 18 | -0.702362 | -0.754386 | -0.013741 |
+| dr5 | DR5-selected | overall | all | z_median | 18 | -0.643704 | -0.679496 | -0.014106 |
+| dr5 | DR5-selected | within_mass_bin | 10.2–10.5 | z_mean | 6 | -0.682765 | -0.942857 | -0.012159 |
+| dr5 | DR5-selected | within_mass_bin | 10.5–10.8 | z_mean | 6 | -0.727291 | -0.942857 | -0.013348 |
+| dr5 | DR5-selected | within_mass_bin | 10.8–11.1 | z_mean | 6 | -0.879222 | -1.000000 | -0.019563 |

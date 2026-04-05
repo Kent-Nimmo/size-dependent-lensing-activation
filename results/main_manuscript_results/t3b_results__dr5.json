@@ -1,0 +1,34 @@
+{
+  "plateau_file": "outputs/lensing_plateau__dr5.csv",
+  "stack_x_file": "outputs/t3b_stack_x__dr5.csv",
+  "settings": {
+    "activation_key": "frac_x_gt",
+    "min_lenses": 0,
+    "collinearity_max": 1.0
+  },
+  "best": {
+    "R_MW_kpc": 6.0,
+    "eta": 0.0,
+    "dAICc": 162.25014926737285,
+    "slope_vs_frac": 0.11420449177662555,
+    "used_mass_bins": [
+      "10.2\u201310.5",
+      "10.5\u201310.8",
+      "10.8\u201311.1"
+    ]
+  },
+  "per_mass_out_gt_mid": {
+    "10.2\u201310.5": {
+      "P_out_gt_mid": NaN,
+      "Delta_out_mid": NaN
+    },
+    "10.5\u201310.8": {
+      "P_out_gt_mid": 0.90081,
+      "Delta_out_mid": 0.06691172453884779
+    },
+    "10.8\u201311.1": {
+      "P_out_gt_mid": 0.8323,
+      "Delta_out_mid": 0.04445371630966957
+    }
+  }
+}

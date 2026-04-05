@@ -1,0 +1,617 @@
+\PassOptionsToPackage{hypertexnames=false}{hyperref}
+\documentclass[fleqn,usenatbib]{mnras}
+
+\usepackage{newtxtext,newtxmath}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+
+% Shorthand macros
+\newcommand{\lcdm}{$\Lambda$CDM}
+\newcommand{\Rmw}{R_{\rm MW}}
+\newcommand{\Rseam}{R_{\rm seam}}
+\newcommand{\Mref}{M_{\rm ref}}
+\newcommand{\fmw}{f_{\rm MW}}
+\newcommand{\Atheta}{A_\theta}
+\newcommand{\daic}{\Delta{\rm AIC}}
+\newcommand{\daicc}{\Delta{\rm AICc}}
+\newcommand{\kpc}{\,\mathrm{kpc}}
+\newcommand{\Msun}{M_\odot}
+
+\title[Size-Dependent Weak Lensing at Fixed Stellar Mass]{A Pre-Registered Test of Size-Dependent Weak-Lensing Plateaus at Fixed Stellar Mass}
+
+\author[K.~Nimmo]{
+Kent Nimmo$^{1}$\thanks{E-mail: kentnimmo@gmail.com; ORCID: 0009-0003-8503-8891}\\
+$^{1}$Independent Researcher
+}
+
+\date{Accepted XXX. Received XXX; in original form XXX}
+\pubyear{2026}
+
+\begin{document}
+\label{firstpage}
+\pagerange{\pageref{firstpage}--\pageref{lastpage}}
+\maketitle
+
+\begin{abstract}
+Standard galaxy--halo modelling in $\Lambda$CDM does not naturally predict a sharp physical-size threshold in weak lensing at fixed stellar mass, and concentration-based expectations generally imply a non-positive relation between galaxy size and large-scale lensing amplitude. We pre-registered a theory-motivated test of the opposite possibility: that weak-lensing plateau amplitudes $\Atheta$ should strengthen with galaxy size in the relevant mass regime because galaxy size acts as an additional structural or container variable at fixed stellar mass, and that any such change should localize near a Milky-Way-like physical scale $\Rmw$; in the primary confirmatory analysis this broader physical expectation was operationalized through an activation fraction. The original fixed-bin stage-1 analysis is reported here only as preregistered audit-trail context because it proved structurally saturated ($n=10$, $k_{\rm act}=9$). The primary interpretable result is a documented sextile rebinning that keeps the frozen 231-point parameter grid unchanged while increasing the claimable stacks to $n=18$. In that quantile-binned reanalysis, the preregistered activation model is preferred over the linear size-only null in two separately selected, partly overlapping lens catalogues measured against the same KiDS source-shear catalogue: $\daicc=35.4$ (DR5, $p<10^{-4}$) and $15.4$ (KiDS, $p=3\times10^{-4}$). The most physically important directional signal is that the DR5 sample shows increasing $\Atheta$ with size in the mid- and high-mass bins, where simple concentration-based expectations favor the opposite sign, while both catalogues localize the relevant change to a shared transition band in the Milky-Way-scale range near $6.5$--$7\kpc$. These two catalogues therefore do not constitute independent replications, and the fitted activation sign is opposite between them. A direct 1-arcsec positional cross-match yields 315,659 unique one-to-one galaxy matches; DR5 sizes are systematically larger by a median $0.75\kpc$ (16.1 per cent) and DR5 stellar masses by $0.11$ dex, with 15.3 per cent of matched galaxies switching sides of the 6.5-kpc seam and 47.9 per cent changing stellar-mass bin. The catalogue-dependent sign reversal is therefore best understood as a mixed size-plus-mass reassignment effect, with directional size-threshold switching providing the seam-specific component. A downstream model-family comparison on the same 18-stack sextile outputs shows that a low-flexibility one-break alternative performs comparably to or slightly better than the preregistered activation encoding, while a smooth quadratic size-only model does not. Both transition-like families localize the change to the same Milky-Way-scale band, and a frozen cross-application within the activation family recovers the same shared 6.5-kpc point in both catalogues. The main empirical result is therefore a size-linked weak-lensing signal whose structured change lies in a shared Milky-Way-scale band, not yet a uniquely established low-parameter encoding of that transition.
+\end{abstract}
+
+\begin{keywords}
+gravitational lensing: weak -- galaxies: haloes -- dark matter -- methods: statistical
+\end{keywords}
+
+\section{Introduction}
+\label{sec:intro}
+
+Galaxy--galaxy weak gravitational lensing measures the coherent tangential shear $\gamma_t(\theta)$ imprinted on background sources by the gravitational potential of foreground lens galaxies \citep{Bartelmann2001,Hoekstra2008}. At angular separations beyond the virial radius, the stacked tangential-shear profile reaches a plateau whose amplitude $\Atheta$ encodes the projected mass environment of the lens sample \citep{Brainerd1996,Mandelbaum2006}. In the standard $\Lambda$CDM paradigm, the lensing signal at fixed stellar mass is determined by halo mass, concentration, and large-scale environment, assigned through abundance-matching or halo-occupation-distribution (HOD) frameworks \citep{Wechsler2018}. Standard galaxy--halo modelling does not naturally predict that $\Atheta$ should exhibit a sharp physical-size threshold at fixed stellar mass.
+
+Moreover, the standard expectation runs in a specific direction. At fixed stellar mass, larger galaxies tend to inhabit less concentrated dark matter haloes \citep{Huang2017}. Since halo concentration governs the projected mass profile at intermediate and large radii, simple concentration-based CDM expectations favour a negative or at most non-positive size trend: larger galaxies should exhibit weaker lensing signals. Any observation of a positive size trend would therefore be difficult to reconcile with that baseline expectation.
+
+The original source of this test was the author's Absolute Relativity (AR) framework. AR organizes gravity-like phenomena through nested context levels rather than through a self-sufficient background alone: the directly measured weak-lensing observable belongs to the public or measurable level, the galaxy acts as the material representation of the next outward container level, and the broader cosmic frame is the next level beyond that. In this picture, changing galaxy size at fixed stellar mass is not merely changing a secondary morphological proxy. It changes the effective container through which the outer contribution is read into the observable lensing response. The original AR-motivated T3 prediction was therefore that the weak-lensing plateau amplitude should strengthen with galaxy size at fixed stellar mass in the relevant regime.
+
+Within that same logic, a Milky-Way-like physical scale was a natural sharpening rather than a separate afterthought. If the galaxy is the relevant material representation of the next outward container level, then one expects the size-linked strengthening not only to be positive in the relevant bins but also to become transition-like near the scale of a Milky-Way-like system. This is analogous in spirit to other empirical transitions discussed in galaxy dynamics such as the RAR/MOND acceleration scale \citep{McGaugh2016,Mistele2024}, but the present paper does not ask the reader to accept the broader AR framework as a whole. It tests the narrower empirical consequences: that size should matter in this physically non-standard direction at fixed stellar mass, and that the change should localize near a Milky-Way-anchored band.
+
+We therefore pre-registered a prediction that weak-lensing plateau amplitudes should strengthen with galaxy size at fixed stellar mass in the relevant regime, with a Milky-Way-anchored transition scale providing the later sharpening of that broader expectation. In the preregistered confirmatory analysis, this physical expectation was operationalized through an activation fraction: the signal should strengthen or weaken depending on how many galaxies in a stack lie above a critical seam scale $\Rmw$. The physical prediction under test was thus the existence of a size-linked strengthening with a Milky-Way-scale transition, while the $\fmw$ encoding was the first frozen stack-level readout used to probe it. This prediction was registered before any outcome-revealing analysis, with the full parameter grid, training--validation split, decision rules, and systematics protocol frozen in advance in a public repository (full archival details are given in Section~\ref{sec:prereg} and Appendix~\ref{app:repro}).
+
+In this paper, we report the results of this pre-registered test using two separately selected lens catalogues from the KiDS footprint, both measured against the same KiDS~DR4.1 SOM-gold source-shear catalogue. Because the two analyses share the same source data product and overlap substantially on the lens side (Section~\ref{sec:crossmatch}), they should be read as a lens-side robustness comparison rather than as independent replications. The original fixed-bin stage-1 analysis is retained only as preregistered audit-trail context. The primary interpretable result is a documented sextile rebinning that resolves the $n\approx k$ saturation problem without changing the frozen parameter grid. Under this quantile-binned analysis, the key empirical result is size-linked weak-lensing structure in the physically interesting direction rather than a simple flat or non-positive trend: DR5 shows increasing plateau amplitude with size in the mid- and high-mass bins, and the two catalogues together localize the relevant change to a transition band near $6.5$--$7\kpc$. The fitted activation sign is opposite between samples, and a direct positional cross-match shows that matched DR5 galaxies are systematically shifted to larger inferred sizes and higher stellar masses, moving a substantial fraction of overlapping objects across the critical seam and across the paper's stellar-mass bins. A downstream model-family comparison on the same sextile stack-level outputs further shows that the signal is transition-like but that the exact low-parameter encoding remains open: a one-break alternative localizes the change to essentially the same physical scale and performs comparably to or slightly better than the preregistered activation encoding, while a smooth quadratic size-only model does not. Within the sextile activation family itself, a frozen cross-application is also supportive, with the shared 6.5-kpc point transferring unchanged between catalogues. This makes mixed catalogue-level size and mass reassignment the leading explanation for the sign reversal while leaving the size-linked transition band itself as the paper's most stable empirical result.
+
+Section~\ref{sec:protocol} presents the pre-registered prediction and protocol. Section~\ref{sec:data} describes the data. Section~\ref{sec:results} reports the results, including the downstream family comparison, the frozen cross-application check, the cross-match analysis, and a brief stage-1 audit trail. Section~\ref{sec:systematics} addresses systematics. Section~\ref{sec:discussion} discusses interpretive scope and replication requirements, and Section~\ref{sec:conclusion} concludes. Appendices provide the plateau-finder summary, an illustrative preserved stacked-profile panel, the family-comparison diagnostics, the frozen-validation check, compact redshift and mass-crossmatch notes, the pipeline bug disclosure, and stack-level audit material.
+
+\section{Pre-Registered Predictions and Protocol}
+\label{sec:protocol}
+
+\subsection{Prediction Level and Operational Encoding}
+\label{sec:pred_vs_encoding}
+
+At the level of physical claim, the preregistered test targeted a size-dependent strengthening of the weak-lensing plateau with galaxy size at fixed stellar mass, together with a Milky-Way-anchored transition scale for where that change should become important. In the AR motivation for the test, the measured plateau is the public lensing readout, the galaxy is the material representation of the next outward container level, and the broader cosmic frame is one level further out. The original T3 question was therefore whether changing galaxy size at fixed stellar mass changes the outer weak-lensing response because the relevant container geometry has changed, not merely because the luminous content has. The later Milky-Way sharpening follows naturally inside that same picture: if the galaxy is the level through which the next outer contribution becomes legible, then a Milky-Way-like system is the first natural candidate seam scale.
+
+The confirmatory run operationalized that claim through a specific stack-level activation fraction $\fmw$ and a frozen $(\Rseam,\eta)$ grid. This distinction matters for interpretation: the physical prediction concerns both the direction and the scale of the effect, whereas the precise stack-level kernel used to read that effect out of the data is an operational encoding. The preregistered activation encoding remains the paper's primary confirmatory model comparison. Later in the paper we also report a downstream family comparison, run only on the already-derived sextile stack-level outputs, to ask whether the same signal is better viewed as generic smooth curvature or as broader transition-like structure.
+
+\subsection{Preregistered Activation Encoding}
+\label{sec:activation_model}
+
+We parametrise size-dependent lensing activation through a Milky-Way-anchored coordinate. For each lens galaxy $i$ in a stack $j$ defined by stellar mass bin $m$ and size bin $s$, we compute
+\begin{equation}
+ x_i := \frac{R_{G,i}}{\Rmw(M_*)},
+\end{equation}
+where the activation threshold is
+\begin{equation}
+ \Rmw(M_*) := \Rseam \left(\frac{M_*}{\Mref}\right)^{\eta}
+\end{equation}
+with $\Mref = 6\times10^{10}\,\Msun$ (the Milky Way stellar mass; \citealt{Licquia2015}). The activation fraction for stack $j$ is
+\begin{equation}
+ f_{{\rm MW},j} := \langle \mathbf{1}(x_i \ge 1)\rangle_i,
+\end{equation}
+which captures the proportion of lens galaxies in the stack whose physical size exceeds the threshold.
+
+The free parameters are $\Rseam$ (the threshold scale at the MW reference mass) and $\eta$ (the mass-scaling exponent). When $\eta=0$, the threshold is mass-independent: $\Rmw=\Rseam$ for all stellar masses. This is a specific, falsifiable prediction: standard galaxy-scaling relations predict that relevant thresholds should co-vary with stellar mass.
+
+\subsection{The Model Comparison}
+\label{sec:model_comparison}
+
+For each stellar mass bin $m$, we fit two weighted-least-squares (WLS) regressions across the claimable stacks:
+\begin{align}
+ \Atheta &= a_m + b_m R_G + \varepsilon \qquad \text{(size-only null)}\\
+ \Atheta &= a_m + b_m R_G + d_m\,\fmw + \varepsilon \qquad \text{(activation model).}
+\end{align}
+All WLS fits use inverse-variance weights $w_j=\sigma_{\Atheta,j}^{-2}$, where $\sigma_{\Atheta,j}$ is the bootstrap standard error of the plateau amplitude for stack $j$; the same weights are used in both null and activation fits within a given binning scheme. The per-bin null model has $k_0=2$ parameters; the per-bin activation model has $k_1=3$. However, the original fixed-width stage-1 binning leaves only $n=10$ claimable stacks in total, so the pooled activation fit has $k_{\rm act}=9$ and $n-k_{\rm act}-1=0$. The small-sample correction AICc \citep{Burnham2004} is therefore undefined in that stage, and significance must be assessed by a null bootstrap.
+
+The primary interpretable result in this paper comes from a documented sextile rebinning that keeps the pre-registered 231-point $(\Rseam,\eta)$ grid unchanged while increasing the claimable stacks to $n=18$. This resolves the structural saturation problem and restores a meaningful small-sample information criterion. The trigger for this change was purely structural --- occupancy and claimability under $n\approx k$, with undefined AICc --- not the observed sign or significance of the activation signal. Throughout, we define
+\begin{equation}
+ \daic := \mathrm{AIC}_{\rm null} - \mathrm{AIC}_{\rm act},
+\end{equation}
+with positive values favouring the activation model.
+
+\subsection{The Preregistration}
+\label{sec:prereg}
+
+The following elements were frozen in the pre-registration protocol (\texttt{AR\_Initial\_Plan\_Protocol\_v0.13.md}, archived at \url{https://github.com/Kent-Nimmo/size-dependent-lensing-activation}, commit tag \texttt{v0.13-protocol}, dated 2026-02-08, SHA256 \texttt{75f93de3\ldots fb0db7b}):
+\begin{itemize}
+  \item parameter grid: $\Rseam\in\{2.0,2.5,3.0,\ldots,12.0\}\kpc$ and $\eta\in\{-0.25,-0.20,\ldots,+0.25\}$, for 231 grid points in total;
+  \item train/validate split: KiDS-selected lenses as training sample and DR5-selected lenses as validation sample;
+  \item decision rule: $\daic\ge +10$ on the validation dataset supports the activation model;
+  \item frozen swap grid for systematics axes;
+  \item parametric null bootstrap (10,000 simulations);
+  \item Benjamini--Hochberg control at $\alpha=0.05$ \citep{Benjamini1995};
+  \item planned external follow-up datasets including KiDS-Legacy, HSC-SSP, and DES~Y3.
+\end{itemize}
+The Benjamini--Hochberg commitment applies to scan-style multiple testing, but the primary inferential quantities reported here are the pooled model comparisons and their null bootstraps on the documented sextile reanalysis. We therefore retain the preregistered multiple-testing commitment as part of the audit trail while discussing effective trial factors explicitly in Section~\ref{sec:neff}. All deviations from the original execution are listed transparently in Appendix~\ref{app:deviations}.
+
+\section{Data}
+\label{sec:data}
+
+\subsection{Cosmology and Redshifts}
+
+Angular-to-physical scale conversions use astropy's \texttt{Planck15} cosmology for the DR5 lens sample ($H_0=67.74\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $\Omega_m=0.3075$; \citealt{Planck2016}) and a flat \lcdm\ cosmology with $H_0=70\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $\Omega_m=0.3$ for the KiDS-selected sample. The angular-diameter-distance difference between these cosmologies is ${\lesssim}2$ per cent at the median lens redshift $z_l=0.31$, well below the relevant size-bin widths and far smaller than the observed 16.1 per cent catalogue-to-catalogue size offset discussed in Section~\ref{sec:crossmatch}; it therefore cannot drive the seam-switch fractions or the sign-flip interpretation. Stellar masses in both catalogues assume a \citet{Chabrier2003} initial mass function.
+
+The lens samples span $z_l\in[0.08,1.63]$ (median $z_l=0.31$); the source sample is drawn from the KiDS~DR4.1 SOM-gold catalogue with effective source redshift $z_s\approx0.7$ \citep{Hildebrandt2021}.
+
+\subsection{Source Catalogue}
+
+All lensing measurements use the KiDS~DR4.1 SOM-gold shear catalogue \citep{Kuijken2019,Giblin2021,Wright2020,Hildebrandt2021}. This catalogue provides shape measurements and photometric-redshift estimates for source galaxies over an effective area of approximately $1006\,\mathrm{deg}^2$ (the KiDS-1000 footprint). Source selection follows the KiDS-1000 cosmic-shear analysis pipeline and is frozen in the pre-registered data pack.
+
+The present paper is a downstream analysis of that frozen source-shear data product rather than a new shear-reduction branch. Shape measurement, source selection, and photometric-redshift calibration are inherited unchanged from the KiDS-1000 catalogue and the pre-registered data pack; the analysis choices examined here enter on the lens side (lens selection, size and stellar-mass calibration, binning, plateau extraction, and regression/model comparison).
+
+\subsection{Lens Samples}
+
+We construct two separately selected lens catalogues from the same survey footprint.
+
+\textbf{KiDS-selected lenses.} These are drawn from KiDS photometric catalogues alone, with stellar masses estimated from KiDS $ugri$ photometry. Galaxy sizes are computed as
+\begin{equation}
+ R_G = \sqrt{A_{\rm WORLD} B_{\rm WORLD}}\;D_A(z_l),
+\end{equation}
+that is, a circularised isophotal size from the SExtractor semi-major and semi-minor axes in the $r$-band detection image.
+
+\textbf{DR5-selected lenses.} These are drawn from the KiDS--ESO--DR5 multiband catalogue \citep{deJong2017}, which supplements KiDS with VIKING NIR photometry. Stellar masses benefit from the broader wavelength coverage. The same nominal isophotal-size construction is used, but the photometric pipeline can still assign systematically different isophotal parameters to the same galaxy.
+
+Both lens samples are measured against the same KiDS~DR4.1 source-shear catalogue. Any difference in the lensing results therefore arises on the lens side. Because the two lens catalogues also overlap substantially, they should be treated as two lens-side selections on a common source dataset rather than as independent survey-level replications.
+
+\subsection{Binning and Plateau Extraction}
+
+The pre-registered stage-1 analysis used stellar-mass bins $\log_{10}(M_*/\Msun)\in[10.2,10.5),[10.5,10.8),[10.8,11.1]$ and fixed-width size bins $R_G\in[1.5,3.0),[3.0,5.0),[5.0,8.0),[8.0,12.0]\kpc$. The later sextile reanalysis keeps the same mass bins but replaces the fixed-width size bins with equal-count sextiles within each mass bin.
+
+For each stack we compute the tangential-shear profile in 16 logarithmically spaced angular bins from 10 to 2583 arcsec and extract the plateau amplitude $\Atheta$ using the frozen plateau finder described in Appendix~\ref{app:plateau}. The same angular binning and plateau-finder settings are used for both lens samples. A stack is marked claimable only if the plateau finder identifies a qualifying window with finite bootstrap confidence interval. The regression layer therefore consumes only the derived stack-level quantities $(\Atheta,\sigma_{\Atheta},R_G,\fmw)$ and does not revisit source-side catalogue construction.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Primary Result: Quantile-Binned Reanalysis}
+\label{sec:quantile}
+
+The original fixed-width stage-1 analysis proved structurally saturated: with $n=10$ claimable stacks and $k_{\rm act}=9$ pooled activation parameters, the activation model had only one effective residual degree of freedom. The documented sextile rebinning resolves this by increasing the claimable stacks to $n=18$ while leaving the frozen 231-point grid unchanged. Table~\ref{tab:saturation} summarises the change.
+
+\begin{table}
+\centering
+\caption{$n\approx k$ saturation comparison between the original fixed-width stage and the sextile reanalysis.}
+\label{tab:saturation}
+\begin{tabular}{lcc}
+\toprule
+Quantity & Fixed bins & Sextiles \\
+\midrule
+$n$ (claimable stacks) & 10 & 18 \\
+$k_{\rm act}$ & 9 & 9 \\
+$n-k-1$ & 0 (undefined) & 8 \\
+AICc defined? & No & Yes \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The first physically important question is directional: does the lensing plateau strengthen with size where simple concentration-based expectations would favor the opposite sign? Figure~\ref{fig:size_slopes} shows that in DR5 the mid- and high-mass bins do exactly that, while the low-mass bin does not. KiDS does not reproduce the same directional encoding, but the two samples nonetheless point to the same transition band once the frozen transition models are applied.
+
+At the level of the preregistered confirmatory encoding, both separately selected lens samples prefer the activation model over the size-only null. KiDS yields best-fit $\Rmw=7.0\kpc$, $\eta=0.0$, with $\daic=30.2$ and $\daicc=15.4$. DR5 yields best-fit $\Rmw=6.5\kpc$, $\eta=0.1$, with $\daic=50.3$ and $\daicc=35.4$. In both samples the grid surface contains a broad near-degenerate plateau across roughly $6.5$--$7.0\kpc$, so the robust structural result is the shared physical scale rather than a single unique lattice point. Because the two analyses share the same source-shear catalogue and overlap on the lens side, this agreement should be read as convergent lens-side evidence rather than as independent replication.
+
+The pooled activation coefficients are listed in Table~\ref{tab:quantile_coeffs}. All six coefficients are significant ($|t|>3$), but their signs are opposite between the catalogues: KiDS gives $d_m<0$ in all three mass bins, while DR5 gives $d_m>0$ in all three mass bins.
+
+\begin{table*}
+\centering
+\caption{Pooled activation coefficients from the sextile reanalysis. KiDS is evaluated at best-fit $\Rmw=7.0\kpc$, $\eta=0.0$; DR5 at best-fit $\Rmw=6.5\kpc$, $\eta=0.1$.}
+\label{tab:quantile_coeffs}
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{3}{c}{KiDS-selected} & \multicolumn{3}{c}{DR5-selected}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Mass bin & $d_m$ & SE & $t$ & $d_m$ & SE & $t$\\
+ & ($\times10^{-4}$) & ($\times10^{-5}$) & & ($\times10^{-4}$) & ($\times10^{-5}$) & \\
+\midrule
+$10.2$--$10.5$ & $-3.96$ & $6.70$ & $-5.9$ & $+5.11$ & $4.86$ & $+10.5$\\
+$10.5$--$10.8$ & $-2.49$ & $6.93$ & $-3.6$ & $+4.16$ & $5.28$ & $+7.9$\\
+$10.8$--$11.1$ & $-2.18$ & $6.74$ & $-3.2$ & $+3.07$ & $6.35$ & $+4.8$\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/fig5_fmw_vs_atheta.pdf}
+\caption{Activation fraction $\fmw$ versus plateau amplitude $\Atheta$ for each mass bin (left to right: $10.2$--$10.5$, $10.5$--$10.8$, $10.8$--$11.1$). DR5-selected stacks are shown as blue circles and KiDS-selected stacks as orange triangles, with bootstrap error bars. Dashed lines show the WLS fit trends for the preregistered activation encoding. The shared Milky-Way-scale transition band is visible in both datasets, while the fitted sign under this encoding is opposite.}
+\label{fig:fmw_atheta}
+\end{figure*}
+
+\begin{figure}
+\centering
+\includegraphics[width=\columnwidth]{figures/fig4_size_slopes.pdf}
+\caption{Size-regression slopes $b_m$ (plateau amplitude per kpc) for each mass bin. DR5-selected stacks (blue circles) show positive slopes in the mid- and high-mass bins, the physically anomalous direction relative to the standard concentration--mass expectation. KiDS-selected stacks (orange triangles) do not reproduce the same directional encoding, illustrating that the shared transition band is more stable than the fitted sign of any single low-parameter readout.}
+\label{fig:size_slopes}
+\end{figure}
+
+\subsection{Quantile Bootstrap: Significance Confirmed}
+\label{sec:quantile_bootstrap}
+
+We repeated the parametric bootstrap on the sextile data ($n=18$, $k_{\rm null}=6$, $k_{\rm act}=9$), generating 10,000 synthetic datasets under the size-only null model and computing $\daic$ for each. In each bootstrap realisation we hold fixed the observed stack geometry, the WLS weights, and the frozen 231-point $(\Rseam,\eta)$ grid; we simulate synthetic plateau amplitudes as Gaussian draws around the fitted null-model means with variance set by the stack-level bootstrap uncertainties, and then rerun the same pooled null-versus-activation grid scan and model comparison on each synthetic dataset.
+
+For DR5, the observed $\daic=50.3$ ($\daicc=35.4$) lies above every null realisation: the null distribution has mean $-0.4\pm4.7$, 95th percentile $8.7$, and 99.9th percentile $25.3$, giving $p<10^{-4}$. For KiDS, the observed $\daic=30.2$ ($\daicc=15.4$) likewise lies far in the tail of the null distribution, which has mean $-0.4\pm4.6$, 95th percentile $8.6$, and 99.9th percentile $23.5$; this yields $p=3\times10^{-4}$.
+
+These bootstrap results are qualitatively different from the fixed-width stage. Increasing $n$ from 10 to 18 while leaving $k_{\rm act}=9$ fixed collapses the null spread from $\sigma_{\Delta\mathrm{AIC}}\approx20.5$ to $\approx4.7$. The sextile analysis is therefore the primary interpretable statistical result of the paper.
+
+\subsection{Downstream Model-Family Check: Scale Versus Encoding}
+\label{sec:family_compare}
+
+The preregistered confirmatory question is whether the activation encoding improves on the linear size-only null. Once the sextile analysis established that it does, a natural follow-up is whether the same 18-stack signal is better regarded as generic smooth curvature or as more localised transition-like structure. We therefore ran a downstream family comparison on the existing sextile stack-level outputs only, with no rerun of the lensing or plateau-extraction pipeline.
+
+Table~\ref{tab:family_compare} summarizes the result. The smooth quadratic family is disfavoured in both catalogues. By contrast, the one-break piecewise family achieves slightly lower AIC than the preregistered activation family in both samples ($\Delta\mathrm{AIC}=4.1$ in KiDS and $1.9$ in DR5, both in favour of the piecewise family). Crucially, however, the two transition-like families localize the change to essentially the same Milky-Way-scale region: the downstream activation refit remains in the $6.5$--$7.0\kpc$ band, while the best piecewise break points are $R_{\rm break}=5.62\kpc$ (KiDS) and $5.58\kpc$ (DR5). Search-aware bootstrap diagnostics likewise indicate mixed evidence between these two low-flexibility transition encodings rather than decisive support for one over the other (Appendix~\ref{app:family_compare}).
+
+The downstream family comparison therefore sharpens the paper's main empirical claim. It strengthens the case that the sextile signal contains a real size-linked transition in a Milky-Way-scale band and weakens only the narrower claim that the current $\fmw$ encoding is already the unique low-parameter description of that transition.
+
+As a further downstream check within the activation family itself, we froze the KiDS-selected activation-family best point from the sextile AIC scan used for the family comparison, $(\Rseam,\eta)=(6.5\kpc,0.1)$, and applied it to the DR5 sextile outputs without re-optimizing. The frozen application reproduces the DR5 best activation score exactly and retains $\daic=50.3$ over the DR5 linear null. The symmetric DR5$\rightarrow$KiDS application is likewise identical at the same shared point, with $\daic=31.0$ over the KiDS linear null (Appendix~\ref{app:frozen_validation}). Because the two catalogues share the same source-shear data product and overlap on the lens side, we treat this as supportive evidence for a shared transition band within the activation family rather than as an independent validation of the preregistered hypothesis.
+
+\begin{table*}
+\centering
+\caption{Downstream family comparison on the same 18-stack sextile dataset. Lower AIC indicates better fit. The activation family is the preregistered encoding; the piecewise and quadratic families are low-flexibility follow-up challengers applied to the same derived stack-level outputs.}
+\label{tab:family_compare}
+\begin{tabular}{lccccc}
+\toprule
+Sample & Activation best scale & Activation AIC & One-break best scale & One-break AIC & Quadratic AIC\\
+\midrule
+KiDS-selected & $\Rseam=6.5\kpc$, $\eta=0.1$ & $-35.37$ & $R_{\rm break}=5.62\kpc$ & $-39.43$ & $-33.87$\\
+DR5-selected & $\Rseam=6.5\kpc$, $\eta=0.1$ & $-8.24$ & $R_{\rm break}=5.58\kpc$ & $-10.16$ & $-1.17$\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{KiDS--DR5 Cross-Match: Explaining the Sign Reversal}
+\label{sec:crossmatch}
+
+We performed a direct positional cross-match between the exported KiDS-selected and DR5-selected lens catalogues using a standard on-sky match with a 1-arcsec primary radius, and checked sensitivity to 0.5 and 2.0 arcsec. The 1-arcsec radius yields 315,659 unique one-to-one matches, corresponding to 75.0 per cent of the KiDS sample; only 116 KiDS objects are ambiguous under the primary one-to-one classification. The radius choice is stable: 0.5 arcsec gives 315,320 unique matches, while 2.0 arcsec increases raw pair counts but degrades uniqueness through a sharp rise in ambiguous associations.
+
+The matched size comparison is highly correlated (Spearman $\rho=0.899$) but not identity-like. DR5 sizes are systematically larger, with median $R_G=5.57\kpc$ versus $4.86\kpc$ in KiDS, a median offset $\Delta R_G = R_{G,\mathrm{DR5}}-R_{G,\mathrm{KiDS}} = 0.75\kpc$ and a median fractional shift of 16.1 per cent. This is large enough to move many galaxies across the physically interesting seam scale even though the catalogue-to-catalogue correlation remains strong.
+
+Threshold switching is strongly directional. At 6.5 kpc, 15.3 per cent of matched galaxies switch sides of the seam, but 14.6 per cent move from KiDS-below to DR5-above while only 0.69 per cent move the other way. At 7.0 kpc, the total switch fraction is still 11.6 per cent, again dominated by KiDS-below to DR5-above transitions (11.1 per cent versus 0.45 per cent). The imbalance is therefore approximately 21:1 at 6.5 kpc and 25:1 at 7.0 kpc. This is the directional asymmetry needed for size-threshold switching to contribute to an opposite fitted $d_m$ sign in the two catalogues.
+
+The switch fraction also rises strongly with stellar mass under the fixed KiDS mass-bin reference: at 6.5 kpc it increases from 7.2 per cent in the lowest mass bin to 26.3 per cent in the highest. Moreover, the effect is tightly localised around the seam. At 6.5 kpc, the switch rate is 47.1 per cent for matched galaxies lying within 0.25 kpc of the threshold in either catalogue, 36.5 per cent for the 0.25--0.5 kpc shell, and only 1.1 per cent once the minimum distance exceeds 1 kpc. In other words, the galaxies most capable of changing the fitted sign are precisely the seam-adjacent matched objects that are reassigned across the threshold when the catalogue changes. Because those reassigned objects directly change the stack-level values of $\fmw$, the observed KiDS-below $\rightarrow$ DR5-above asymmetry provides the missing size-threshold bridge from catalogue offset to fitted sign reversal.
+
+The matched-catalogue story is not purely size-only, however. Using the paper-side DR5 stellar-mass field on the same 315,659 unique matches, DR5 masses are systematically higher than KiDS by a median $0.11$ dex, and 47.9 per cent of matched objects change stellar-mass bin under the paper's three-bin stratification. At the primary 6.5-kpc seam, 7.3 per cent of matched objects are size-switch only, 39.9 per cent are mass-switch only, and 8.0 per cent switch both size threshold and mass bin. Thus just over half of the 6.5-kpc size switchers also change mass bin. The cross-match therefore supports a mixed catalogue-reassignment explanation for the sign reversal: the catalogues agree on a common physical transition scale, directional size switching remains the seam-specific mechanism, and stellar-mass-bin reassignment is material enough that it likely contributes to the catalogue-dependent fitted sign as well (Appendix~\ref{app:mass_crossmatch}).
+
+\begin{table}
+\centering
+\small
+\caption{Compact KiDS--DR5 size cross-match summary using the 315,659 unique one-to-one matches. Mass bins are defined by the KiDS stellar-mass estimate for a fixed reference stratification. Median $\Delta R_G$ is in kpc. A compact mass-crossmatch summary is given separately in Appendix~\ref{app:mass_crossmatch}.}
+\label{tab:crossmatch_summary}
+\begin{tabular}{lrrrr}
+\toprule
+Sample & $N_{\rm match}$ & median $\Delta R_G$ & switch (6.5) & switch (7.0)\\
+\midrule
+overall & 315659 & 0.75 & 15.3\% & 11.6\%\\
+10.2--10.5 & 122987 & 0.65 & 7.2\% & 4.9\%\\
+10.5--10.8 & 131906 & 0.82 & 17.8\% & 12.6\%\\
+10.8--11.1 & 60766 & 0.83 & 26.3\% & 23.0\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/fig_kids_dr5_crossmatch_scatter.pdf}
+\caption{Direct KiDS--DR5 size comparison for the 315,659 unique one-to-one matches. Left: full matched sample; right: zoom around the relevant seam scale. The dashed line is one-to-one. The solid white line is a running median. Vertical and horizontal lines mark 6.5 and 7.0 kpc. The matched DR5 sizes are systematically shifted upward relative to KiDS near the seam.}
+\label{fig:crossmatch_scatter}
+\end{figure*}
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/fig_kids_dr5_threshold_switch.pdf}
+\caption{Threshold-switch diagnostics from the KiDS--DR5 cross-match. Left: total switch fraction overall and by KiDS mass bin at the two physically relevant seam scales. Right: switching fraction versus the minimum distance of a matched galaxy to the seam in either catalogue. Switching is concentrated within about 1 kpc of the threshold and rises to nearly 50 per cent for galaxies lying within 0.25 kpc of the seam.}
+\label{fig:threshold_switch}
+\end{figure*}
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.72\textwidth]{figures/fig_kids_dr5_size_distributions.pdf}
+\caption{Matched-sample size distributions for KiDS and DR5, overall and split by KiDS stellar-mass bin. The DR5 distribution is systematically shifted to larger $R_G$ in every mass bin, pushing many matched galaxies across the 6.5--7.0 kpc seam.}
+\label{fig:size_distributions}
+\end{figure*}
+
+\subsection{Preregistered Stage-1 Fixed-Bin Context}
+\label{sec:stage1}
+
+For completeness, and not as a second inferential result, we retain the original preregistered fixed-width stage as an audit trail. After correcting the KiDS pipeline's bin-label mismatch (Appendix~\ref{app:bug}), the stage-1 analysis gives best-fit $\Rmw=5.0\kpc$, $\eta=0.0$, with pooled $\daic=10.4$ in KiDS and best-fit $\Rmw=6.0\kpc$, $\eta=0.0$, with pooled $\daic=22.3$ in DR5. In both cases, however, $n=10$ and $k_{\rm act}=9$, so AICc is undefined and the stage is structurally saturated.
+
+The null bootstrap confirms that the fixed-width stage is underpowered: DR5 gives $p=0.304$ and KiDS gives $p=0.535$, with null distributions broad enough to reproduce the observed $\daic$ values routinely from noise. The stage is therefore informative mainly because it diagnosed the saturation problem that motivated the later sextile rebinning. A representative stage-1 bootstrap audit plot is retained in Appendix~\ref{app:stage1audit}.
+
+\section{Systematics}
+\label{sec:systematics}
+
+\subsection{Pre-Registered Swap Grid}
+
+The pre-registration protocol specifies a full six-axis swap grid: shear calibration, photometric-redshift method, size definition, stellar-mass proxy, binning scheme, and outlier handling. The stability criterion requires $|\Delta\Rseam|\le1.0\kpc$ across swaps. The present manuscript already covers the two most informative axes: binning methodology (fixed-width versus sextiles) and lens-sample selection (KiDS-selected versus DR5-selected). A downstream frozen cross-application within the sextile activation family also lands on the same shared point in both directions (Appendix~\ref{app:frozen_validation}), reinforcing the stability of the transition band even though the broader family comparison leaves the exact low-parameter kernel open. The KiDS--DR5 matched-catalogue extension now also shows that sign differences are not purely size-only: directional size-threshold switching is present, but stellar-mass-bin reassignment is more common overall and should be treated as a material part of the catalogue-level explanation (Appendix~\ref{app:mass_crossmatch}). The full remaining swap grid is left for a companion analysis.
+
+\subsection{Assembly Bias}
+
+Assembly bias is the most sophisticated CDM-based alternative explanation for size-dependent lensing. The strongest current observational constraint comes from DESI~DR1, where the direct HOD$+$weak-lensing measurement yields satellite assembly bias $Q_{\rm sat}=0.05\pm0.14$, consistent with zero \citep{DESI_AB2025}. More generally, \citet{GarciaMoreno2025} show that no single secondary halo property captures the full strength of galaxy assembly bias, with the signal varying strongly by sample selection. Galaxy physical size is not an established assembly-bias proxy, and the sharp threshold behaviour of the present activation model is qualitatively different from the gradual correlations predicted by decorated-HOD or age-matching frameworks \citep{Hearin2016}. Moreover, standard CDM size trends run in the wrong direction for the DR5 sample: at fixed stellar mass, larger galaxies should inhabit less concentrated haloes and therefore lens more weakly, not more strongly.
+
+\subsection{Intrinsic Alignments}
+
+Intrinsic alignments are unlikely to mimic the observed activation signal. The IA contribution to tangential shear correlates with galaxy shape and orientation, not with physical size at fixed stellar mass, so it does not naturally produce a sharp size threshold. IA contamination is also strongest at small angular separations where source and lens galaxies are physically close, whereas the activation signal is measured from plateau scales where the IA contribution is subdominant. Any residual IA contamination would also be common to both analyses on the source side, so it is not a natural explanation for the opposite fitted signs. Finally, tidal-alignment models predict a smooth mass dependence, not the discrete mass-bin on/off structure seen here.
+
+\subsection{Multiple Comparisons and Effective Degrees of Freedom}
+\label{sec:neff}
+
+The pre-registered grid contains 231 points, but adjacent points are highly correlated. Along the 21-point $\Rseam$ scan at $\eta=0$, the stage-1 information-criterion surface varies only mildly (range $=5.5$, standard deviation $=1.5$), consistent with an effective trial factor of order $N_{\rm eff}\approx10$--20 rather than 231. For reference, a literal Bonferroni correction over all 231 grid points would set a threshold of $p=0.05/231=2.16\times10^{-4}$: the DR5 sextile bootstrap remains below this level, while the KiDS sextile bootstrap at $p=3\times10^{-4}$ is slightly above it. Under the more realistic correlated-grid trial factor $N_{\rm eff}\approx10$--20, both sextile bootstrap results remain significant. We therefore report the raw bootstrap $p$-values and treat the effective-trials issue as modest but non-zero.
+
+\subsection{Size and Mass Calibration}
+\label{sec:size_cal}
+
+As defined in Section~\ref{sec:data}, $R_G$ is an isophotal size derived from the SExtractor semi-axes, not a half-light or S\'ersic effective radius. The direct positional cross-match in Section~\ref{sec:crossmatch} now quantifies the resulting lens-side calibration problem explicitly: 315,659 unique one-to-one KiDS--DR5 matches show a median DR5--KiDS size offset of $0.75\kpc$ (16.1 per cent) and a median DR5--KiDS stellar-mass offset of $0.11$ dex. At the primary 6.5-kpc seam, 15.3 per cent of matched galaxies switch threshold side, while 47.9 per cent change stellar-mass bin under the paper-side DR5 mass field. The switching is overwhelmingly one-directional on the size threshold (KiDS-below $\rightarrow$ DR5-above), which keeps size calibration the seam-specific directional mechanism, but the mass-crossmatch extension shows that stellar-mass-bin reassignment is too large to treat as negligible. The safest interpretation is therefore mixed: catalogue-dependent size and mass calibration differences jointly affect the fitted direction, even though the shared transition band itself remains stable.
+
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{What the Results Establish --- and What They Do Not}
+
+The stage-1 fixed-bin analysis did what a preregistered pilot stage should do: it exposed a real structural limitation in the original binning scheme. The trigger for the later sextile rebinning was therefore methodological and outcome-independent, not a reaction to the observed sign or apparent strength of the signal. Once that limitation is addressed with the documented sextile rebinning, the first substantive empirical result is directional: the lensing signal is no longer well described as simply flat or non-positive with size at fixed stellar mass. In the DR5-selected sample, the mid- and high-mass bins show increasing plateau amplitude with size, whereas the low-mass bin does not; that is the basic physically interesting departure from simple concentration-based expectations. At the same time, the preregistered activation encoding is preferred over the linear size-only null in both separately selected lens catalogues, with bootstrap support in both cases.
+
+The downstream family comparison then narrows the interpretation further. It shows that the sextile signal is not well captured by a simple smooth quadratic size trend, but that a low-flexibility one-break alternative competes with or slightly outperforms the preregistered activation encoding while localizing the change to essentially the same physical scale. The evidence therefore now supports a size-linked transition in a shared Milky-Way-scale band more strongly than it supports the uniqueness of any single low-parameter kernel for reading that transition out of the data.
+
+The KiDS-selected and DR5-selected analyses are also not independent replications in the strict sense: they share the same source-shear catalogue and overlap substantially on the lens side. The most stable empirical result is therefore the recovery of a size-linked weak-lensing signal with essentially the same Milky-Way-scale transition band in two lens-side selections on a common source dataset. The fitted activation sign under the preregistered encoding, by contrast, depends sensitively on lens-side calibration. The direct cross-match shows that a substantial matched subset of galaxies is reassigned across the seam, overwhelmingly in the KiDS-below $\rightarrow$ DR5-above direction, while the mass-crossmatch extension shows that stellar-mass-bin reassignment is even more common overall. The safest reading is therefore mixed rather than size-only: directional size-threshold switching provides the seam-specific route to a sign flip, and mass-bin reassignment likely contributes materially to the catalogue-dependent fitted direction without erasing the common transition scale. A downstream frozen cross-application within the activation family (Appendix~\ref{app:frozen_validation}) also lands on the same shared 6.5-kpc point in both directions and retains positive $\daic$ over the linear null, reinforcing that the transition band is more stable than the fitted activation sign or any single current low-parameter kernel.
+
+Accordingly, the present paper should not be read as a clean confirmation of a unique activation direction across catalogues or of a uniquely established activation kernel. It should be read as evidence that the lensing signal becomes size-linked in the physically interesting direction and that this change localizes to a shared Milky-Way-scale band across two lens-side selections on a common source dataset, together with a directly demonstrated explanation for why the fitted direction can flip when the lens-size calibration changes. A catalogue-independent directional result now requires either matched photometric pipelines or an independent source-shear catalogue whose lens-size distribution genuinely straddles the same seam.
+
+\subsection{The Mass-Independence of \texorpdfstring{$\Rmw$}{RMW}}
+
+The best-fit values $\eta\le0.1$ in both samples mean the activation threshold is nearly mass-independent: the same Milky-Way-scale boundary, centred in the $6.5$--$7.0\kpc$ band, applies across $10^{10.2}$--$10^{11.1}\,\Msun$. This is not a natural output of current CDM scaling relations, which generically tie relevant structural scales to stellar or halo mass. The fact that the preferred seam sits close to a pre-stated Milky-Way-like physical size therefore remains one of the paper's most distinctive findings.
+
+\subsection{Physical Effect Size}
+
+Within the preregistered activation encoding, the sextile analysis yields $|d_m|\sim2$--$5\times10^{-4}$ with $|t|=3.2$--10.5 across all six mass-bin $\times$ sample combinations. In physical terms, a 10 per cent increase in $\fmw$ shifts $\Atheta$ by roughly $2$--$5\times10^{-5}$, corresponding to about 5--15 per cent of a typical plateau amplitude. The effect is therefore astrophysically non-negligible, not merely statistically detectable. The downstream family comparison does not remove that physical-scale signal; it only indicates that the current $\fmw$ kernel is not yet uniquely singled out among low-flexibility transition encodings.
+
+\subsection{AR Motivation and Interpretive Scope}
+
+Absolute Relativity (AR) was the original source of the preregistered physical prediction tested here. AR organizes physical description through nested context levels rather than through a self-sufficient background alone. In the application relevant to this paper, the directly measured weak-lensing plateau is the public or measurable readout, the galaxy is the material representation of the next outward container level, and the broader cosmic frame is the next level beyond that. Dark-matter-like phenomenology is then interpreted not as unconstrained halo freedom alone but as the public-world appearance of a higher-context contribution. On that reading, galaxy size at fixed stellar mass is expected to matter because it changes the relevant container geometry through which the outer contribution becomes legible in the lensing observable.
+
+This point matters for how the prediction is understood. The original AR-motivated prediction was the positive size-linked plateau effect itself, not merely the later Milky-Way-scale activation kernel. The Milky-Way sharpening followed naturally because, if the galaxy is the material representation of the next outward container level, then one expects the size-linked strengthening to become transition-like near the scale of a Milky-Way-like system. The present results are consistent with that sequence: the physically important empirical finding is size-linked strengthening against the simple concentration-based sign expectation, while the shared 6.5--7.0\,kpc band is the later localization of that effect. The downstream family comparison then narrows only the final step, indicating that the current low-parameter kernel is not yet unique even though the transition band remains stable.
+
+The empirical burden of the present paper is therefore narrower than validating AR as a whole. It is to show that the weak-lensing signal does not simply follow the non-positive size trend suggested by simple concentration-based expectations, that it becomes size-linked in the relevant mass regime, and that the resulting change localizes to a shared Milky-Way-scale band while surviving the catalogue-level and robustness checks reported here. The data should therefore be judged first on their ordinary statistical and systematic merits, not on whether the reader accepts the broader framework as a whole.
+
+\subsection{Requirements for Independent Replication}
+\label{sec:replication_requirements}
+
+The KiDS-selected and DR5-selected analyses in this paper are not themselves independent replications; they share the same KiDS source-shear catalogue and a large matched subset of lenses. A genuinely independent replication would require a different source-shear dataset and a lens catalogue whose size distribution still straddles the same transition band. The DES~Y3 exercise shows that not every weak-lensing survey is automatically suited to this test. In an initial DES~Y3 run on the official DES weak-lensing source sample, the relevant DES half-light radii placed the 6.5--7.0\,kpc seam in the extreme upper tail of the lens-size distribution. The activation fraction therefore collapsed into an almost binary top-sextile split, making the scan effectively non-discriminating. This is a methodological limitation of the available DES size observable, not a contradiction of the KiDS/DR5 size-linked transition result.
+
+More generally, the activation analysis has discriminating power only when the lens-size distribution straddles the predicted threshold. In practice, this requires: (i) median and upper-quantile lens sizes that place a substantial fraction of objects on both sides of $\sim6.5$--$7\kpc$; (ii) sextile boundaries with at least two bins above and two below the seam; and (iii) a size definition either identical to the isophotal proxy used here or cross-calibrated well enough that systematic offsets can be quantified before interpretation.
+
+These conditions are easy to verify from the lens catalogue alone, before any shear analysis. If the 83rd-percentile size falls below roughly $5\kpc$, the seam sits at the tail and the test is effectively non-discriminating regardless of source-catalogue size.
+
+\subsection{Methodological Recommendations}
+
+The present paper suggests a straightforward methodological lesson. If the aim is to test threshold-like activation models with stack-level regressions, the binning must be chosen to keep $n$ comfortably above $k$. Quantile binning is the simplest route. A second improvement, suitable for future work, is to regularise or hierarchically pool the activation coefficients across mass bins so that the effective parameter count is smaller than 9.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We have reported a pre-registered test of whether galaxy--galaxy weak-lensing plateau amplitudes show a physically interesting dependence on galaxy size at fixed stellar mass, against a standard concentration-based expectation that favours a non-positive size trend. The original fixed-width stage is included only as preregistered audit-trail context because it proved structurally underpowered; the primary interpretable result in this paper is the documented sextile reanalysis, which keeps the frozen 231-point grid unchanged while increasing the claimable stacks from 10 to 18.
+
+Under that sextile analysis, the physically important directional signal is that the DR5-selected sample shows increasing plateau amplitude with size in the mid- and high-mass bins, while the low-mass bin does not, and the preregistered activation encoding is preferred over the linear size-only null in both separately selected lens catalogues measured against the same KiDS source-shear catalogue, with $\daicc=35.4$ for DR5 and $15.4$ for KiDS, and bootstrap support in both cases. Both catalogues further recover a near-mass-independent transition band in the same Milky-Way-scale range, centred near $\Rmw\approx6.5$--$7.0\kpc$.
+
+A downstream family comparison on the same 18-stack sextile outputs then sharpens the interpretation: a smooth quadratic size-only model does not account for the signal, while a one-break piecewise alternative localizes the transition to essentially the same physical scale and performs comparably to or slightly better than the preregistered activation encoding. Within the sextile activation family, a frozen cross-application also converges on the same shared 6.5-kpc point in both directions. A separate stack-level redshift-confounding check shows that redshift structure is present, but it runs in opposite directions across the two catalogues and does not cleanly track the shared transition band. The main empirical result is therefore stronger at the level of size-linked weak-lensing structure with a shared Milky-Way-scale transition band than at the level of any uniquely established low-parameter kernel. In the original AR motivation for the test, that means the context-sensitive size prediction looks more secure than any single current stack-level readout formula: the galaxy-size effect is the primary signal, and the Milky-Way-scale band is the natural later sharpening of that effect rather than the entirety of the prediction.
+
+Within the preregistered activation encoding, the fitted sign is opposite between catalogues. A direct positional cross-match of 315,659 one-to-one matched galaxies shows that DR5 sizes are systematically larger by a median $0.75\kpc$ and DR5 stellar masses by $0.11$ dex, causing 15.3 per cent of matched objects to switch sides of the 6.5-kpc seam and 47.9 per cent to change stellar-mass bin. The sign reversal is therefore best explained by mixed catalogue-dependent size and mass reassignment rather than by the absence of a shared transition scale, with directional size-threshold switching remaining the seam-specific component.
+
+Because the KiDS and DR5 analyses share the same source-shear catalogue and overlap substantially on the lens side, they should not be treated as independent replications. What they do establish is narrower but still substantive: a size-linked transition across two lens-side selections on a common source dataset, with supportive frozen cross-application within the activation family. A fully independent replication now requires a different source-shear catalogue whose lens-size distribution genuinely straddles the 6.5--7.0 kpc band and a lens-side calibration stable enough to test whether the directional encoding also stabilises under both size and stellar-mass assignments.
+
+\section*{Acknowledgements}
+
+Based on data products from observations made with ESO Telescopes at the La Silla Paranal Observatory under programme IDs 177.A-3016, 177.A-3017, 177.A-3018, and 179.A-2004, and on data products produced by the KiDS consortium. The KiDS production team acknowledges support by NL-eScience Center and the LOFAR-e-Infrastructure group.
+
+We thank the SPARC team \citep{Lelli2017} for making their rotation-curve data publicly available, which informed the original motivation for this work.
+
+Author contributions follow the CRediT taxonomy: K.~Nimmo --- Conceptualization, Methodology, Software, Validation, Formal Analysis, Investigation, Data Curation, Writing (Original Draft and Review \& Editing), Visualization, Project Administration.
+
+\section*{Data Availability}
+
+The pre-registration protocol, analysis pipeline, and result files are available at \url{https://github.com/Kent-Nimmo/size-dependent-lensing-activation}. The KiDS~DR4.1 and KiDS--ESO--DR5 data are publicly available from the ESO Science Archive.
+
+\bibliographystyle{mnras}
+\begin{thebibliography}{99}
+\bibitem[Benjamini \& Hochberg(1995)]{Benjamini1995} Benjamini Y., Hochberg Y., 1995, J. R. Statist. Soc. B, 57, 289
+\bibitem[Bartelmann \& Schneider(2001)]{Bartelmann2001} Bartelmann M., Schneider P., 2001, Phys. Rep., 340, 291
+\bibitem[Brainerd, Blandford \& Smail(1996)]{Brainerd1996} Brainerd T.~G., Blandford R.~D., Smail I., 1996, ApJ, 466, 623
+\bibitem[Burnham \& Anderson(2004)]{Burnham2004} Burnham K.~P., Anderson D.~R., 2004, Sociol. Methods Res., 33, 261
+\bibitem[Chabrier(2003)]{Chabrier2003} Chabrier G., 2003, PASP, 115, 763
+\bibitem[de Jong et al.(2017)]{deJong2017} de Jong J.~T.~A. et al., 2017, A\&A, 604, A134
+\bibitem[DESI Collaboration(2025)]{DESI_AB2025} DESI Collaboration, 2025, preprint (arXiv:2510.20896)
+\bibitem[Garc\'ia-Moreno \& Chaves-Montero(2025)]{GarciaMoreno2025} Garc\'ia-Moreno H., Chaves-Montero J., 2025, preprint (arXiv:2504.06770)
+\bibitem[Giblin et al.(2021)]{Giblin2021} Giblin B. et al., 2021, A\&A, 645, A105
+\bibitem[Hearin et al.(2016)]{Hearin2016} Hearin A.~P. et al., 2016, MNRAS, 461, 2135
+\bibitem[Hildebrandt et al.(2021)]{Hildebrandt2021} Hildebrandt H. et al., 2021, A\&A, 647, A124
+\bibitem[Hoekstra \& Jain(2008)]{Hoekstra2008} Hoekstra H., Jain B., 2008, Annu. Rev. Nucl. Part. Sci., 58, 99
+\bibitem[Huang et al.(2017)]{Huang2017} Huang S. et al., 2017, preprint (arXiv:1707.04924)
+\bibitem[Kuijken et al.(2019)]{Kuijken2019} Kuijken K. et al., 2019, A\&A, 625, A2
+\bibitem[Lelli, McGaugh \& Schombert(2017)]{Lelli2017} Lelli F., McGaugh S.~S., Schombert J.~M., 2017, ApJ, 836, 152
+\bibitem[Licquia \& Newman(2015)]{Licquia2015} Licquia T.~C., Newman J.~A., 2015, ApJ, 806, 96
+\bibitem[Mandelbaum et al.(2006)]{Mandelbaum2006} Mandelbaum R. et al., 2006, MNRAS, 368, 715
+\bibitem[McGaugh, Lelli \& Schombert(2016)]{McGaugh2016} McGaugh S.~S., Lelli F., Schombert J.~M., 2016, Phys. Rev. Lett., 117, 201101
+\bibitem[Mistele et al.(2024)]{Mistele2024} Mistele T. et al., 2024, preprint (arXiv:2310.15248)
+\bibitem[Planck Collaboration(2016)]{Planck2016} Planck Collaboration, 2016, A\&A, 594, A13
+\bibitem[Wright et al.(2020)]{Wright2020} Wright A.~H. et al., 2020, A\&A, 637, A100
+\bibitem[Wechsler \& Tinker(2018)]{Wechsler2018} Wechsler R.~H., Tinker J.~L., 2018, ARA\&A, 56, 435
+\end{thebibliography}
+
+\appendix
+
+\section{Plateau-Finder Algorithm}
+\label{app:plateau}
+The plateau finder operates on each stacked tangential-shear profile as follows: (1) compute $\gamma_t(\theta)$ in 16 log-spaced angular bins; (2) slide a window of minimum five bins; (3) fit a linear model $\gamma_t = \Atheta + s\,\theta$; (4) accept the window if $|s|<10^{-5}$; (5) select the window with the smallest absolute slope; (6) report $\Atheta$ as the plateau amplitude; (7) estimate uncertainty via 2000 bootstrap resamples (seed 42).
+
+
+
+\section{Illustrative Preserved Plateau Profile}
+\label{app:plateau_illustration}
+Figure~\ref{fig:plateau_illustration} is included only to make the manuscript quantity $\Atheta$ concrete. It uses a representative preserved stacked profile from the harmonized DES~Y3 downstream handoff rather than the root KiDS/DR5 paper outputs, because the latter preserve plateau summaries but not the full saved $\gamma_t(\theta)$ arrays needed for a panel like this. No lensing rerun, restacking, or new plateau search is involved.
+
+The chosen stack is the saved mid-mass sextile-4 profile ($10.5$--$10.8$ in $\log M_\star$, $R_G=4.8$--$6.4\kpc$; 3,663,028 lenses), which lies close to the Milky-Way-scale transition band highlighted in the main text. The shaded interval marks the preserved 5--30 arcmin plateau window and the horizontal line marks the saved $\Atheta$ value. Because the preserved checkpoint did not retain per-bin profile uncertainties, the panel shows the saved $\Atheta$ confidence band rather than point-by-point error bars. It should therefore be read as an appendix illustration of the plateau-window construction, not as a new evidentiary figure for the KiDS/DR5 result.
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.8\textwidth]{figures/fig_representative_plateau_profile.pdf}
+\caption{Illustrative preserved stacked tangential-shear profile for the harmonized DES~Y3 mid-mass sextile-4 stack ($10.5$--$10.8$ in $\log M_\star$, $R_G=4.8$--$6.4\kpc$). The shaded region marks the preserved 5--30 arcmin plateau window used in the saved checkpoint to define $\Atheta$, the horizontal line shows the saved plateau amplitude, and the darker band shows the saved 16th--84th percentile interval on $\Atheta$. The profile points are the preserved $\gamma_t(\theta)$ values from the downstream checkpoint. Pointwise profile uncertainty bars were not retained in the saved artifact, so this figure is included as a transparency illustration of the plateau-window construction rather than as a new main-result measurement.}
+\label{fig:plateau_illustration}
+\end{figure*}
+
+\section{Stack-by-Stack Fixed-Width Audit Table}
+\label{app:stacks}
+Table~\ref{tab:stacks} lists the original fixed-width stack amplitudes for both lens samples. These values are retained as stage-1 audit material rather than as the paper's primary inference.
+
+\begin{table*}
+\centering
+\caption{Fixed-width stack-by-stack plateau amplitudes for both lens samples. Stacks marked non-claimable have no qualifying plateau window.}
+\label{tab:stacks}
+\begin{tabular}{llllll}
+\toprule
+Sample & $R_G$ bin (kpc) & $M_*$ bin & $\Atheta$ & CI$_{16}$ & CI$_{84}$ \\
+\midrule
+DR5 & 1.5--3.0 & 10.2--10.5 & +0.029 & +0.011 & +0.040 \\
+DR5 & 1.5--3.0 & 10.5--10.8 & \ldots & \ldots & \ldots \\
+DR5 & 1.5--3.0 & 10.8--11.1 & -0.529 & -0.692 & -0.045 \\
+DR5 & 3.0--5.0 & 10.2--10.5 & -0.011 & -0.022 & -0.012 \\
+DR5 & 3.0--5.0 & 10.5--10.8 & -0.013 & -0.021 & +0.004 \\
+DR5 & 3.0--5.0 & 10.8--11.1 & -0.016 & -0.042 & +0.010 \\
+DR5 & 5.0--8.0 & 10.2--10.5 & -0.009 & -0.035 & +0.018 \\
+DR5 & 5.0--8.0 & 10.5--10.8 & -0.001 & -0.005 & +0.010 \\
+DR5 & 5.0--8.0 & 10.8--11.1 & +0.004 & -0.015 & +0.004 \\
+DR5 & 8.0--12.0 & 10.2--10.5 & \ldots & \ldots & \ldots \\
+DR5 & 8.0--12.0 & 10.5--10.8 & +0.060 & -0.031 & +0.072 \\
+DR5 & 8.0--12.0 & 10.8--11.1 & +0.038 & -0.026 & +0.062 \\
+KiDS & 1.5--3.0 & 10.2--10.5 & +0.023 & +0.002 & +0.023 \\
+KiDS & 1.5--3.0 & 10.5--10.8 & +0.032 & +0.007 & +0.032 \\
+KiDS & 1.5--3.0 & 10.8--11.1 & +0.024 & -0.021 & +0.109 \\
+KiDS & 3.0--5.0 & 10.2--10.5 & -0.009 & -0.009 & +0.043 \\
+KiDS & 3.0--5.0 & 10.5--10.8 & -0.020 & -0.021 & +0.011 \\
+KiDS & 3.0--5.0 & 10.8--11.1 & +0.013 & -0.015 & +0.013 \\
+KiDS & 5.0--8.0 & 10.2--10.5 & \ldots & \ldots & \ldots \\
+KiDS & 5.0--8.0 & 10.5--10.8 & -0.012 & -0.013 & +0.001 \\
+KiDS & 5.0--8.0 & 10.8--11.1 & \ldots & \ldots & \ldots \\
+KiDS & 8.0--12.0 & 10.2--10.5 & -0.276 & -0.367 & -0.085 \\
+KiDS & 8.0--12.0 & 10.5--10.8 & -0.066 & -0.066 & -0.012 \\
+KiDS & 8.0--12.0 & 10.8--11.1 & +0.126 & +0.018 & +0.126 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Preregistration and Reproduction}
+\label{app:repro}
+The pre-registration protocol is archived in the project repository named in the Data Availability statement. The frozen version used in this paper is the tag \texttt{v0.13-protocol} (dated 2026-02-08; SHA256 prefix \texttt{75f93de3\ldots fb0db7b}). The full analysis pipeline, result files, and reproduction instructions are available in the same repository.
+
+\section{KiDS Pipeline Bug Disclosure}
+\label{app:bug}
+During review, two bugs were identified in the original KiDS stage-1 execution. First, the KiDS stack-x file used bracket notation for bin labels while the plateau file used en-dash notation, causing the merge to return zero rows for all KiDS grid points. Second, the file \texttt{size\_regression\_robust\_kids.json} was byte-for-byte identical to the DR5 file. Both bugs were corrected before the reanalysis; the DR5 results were unaffected.
+
+\section{Lens Sample Overlap Analysis}
+\label{app:overlap}
+The direct positional cross-match reported in Section~\ref{sec:crossmatch} yields 315,659 unique one-to-one matches, a median DR5--KiDS size offset of $0.75\kpc$, a median DR5--KiDS stellar-mass offset of $0.11$ dex, seam-switch fractions of 15.3 per cent (6.5 kpc) and 11.6 per cent (7.0 kpc), and a total stellar-mass-bin reassignment fraction of 47.9 per cent. These diagnostics are used in the main text because they now support a mixed size-plus-mass catalogue-reassignment explanation for the fitted-sign difference.
+
+\section{Stage-1 Audit Figure}
+\label{app:stage1audit}
+The original fixed-width stage is retained as preregistered audit-trail context rather than as the paper's primary inferential result. We retain only the bootstrap audit figure here, because it directly illustrates the underpowered $n\approx k$ regime without reintroducing legacy stage-1 scan outputs whose raw scale is not the paper's main inferential quantity.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_bootstrap.pdf}
+\caption{Original fixed-width stage only. Parametric bootstrap null distributions (10,000 simulations under the size-only null model). The observed fixed-bin $\daic$ values fall well inside the broad null distributions, illustrating why the stage-1 configuration is retained only as preregistered context.}
+\label{fig:stage1_bootstrap}
+\end{figure*}
+
+\section{Frozen Cross-Application Within the Activation Family}
+\label{app:frozen_validation}
+As a lightweight downstream check motivated by the original train/validate split, we froze the best activation-family point from the sextile AIC scan in one catalogue and applied it to the other catalogue without re-optimizing. The main KiDS$\rightarrow$DR5 direction uses the KiDS-selected activation-family best point from the sextile scan underlying the family comparison, $(\Rseam,\eta)=(6.5\kpc,0.1)$. Applied unchanged to the DR5 sextile outputs, it reproduces the DR5 best activation score exactly and retains a 50.26-AIC improvement over the DR5 linear null. The symmetric DR5$\rightarrow$KiDS application is likewise identical at the same shared point, with a 31.02-AIC improvement over the KiDS linear null. We therefore treat the frozen cross-application as supportive evidence for a shared transition band within the activation family. Because the KiDS and DR5 analyses share the same source-shear catalogue and overlap substantially on the lens side, and because the broader family comparison still favours a one-break alternative in observed AIC, this should not be read as independent validation or as evidence that the $\fmw$ kernel is uniquely established.
+
+\begin{table*}
+\centering
+\caption{Frozen cross-application within the sextile activation family. The frozen point is taken from the activation-family AIC scan used in the downstream family comparison and applied to the target sample without re-optimizing.}
+\label{tab:frozen_validation}
+\begin{tabular}{lcccccc}
+\toprule
+Source$\rightarrow$target & Frozen point & Matches target best? & Frozen AIC & Frozen AICc & $\daic$ vs linear null & Interpretation\\
+\midrule
+KiDS-selected$\rightarrow$DR5-selected & $(6.5\kpc,0.1)$ & Yes & $-8.24$ & $14.26$ & $+50.26$ & supportive\\
+DR5-selected$\rightarrow$KiDS-selected & $(6.5\kpc,0.1)$ & Yes & $-35.37$ & $-12.87$ & $+31.02$ & supportive\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Downstream Family Comparison on Sextile Outputs}
+\label{app:family_compare}
+
+This appendix records the downstream model-family check referenced in Section~\ref{sec:family_compare}. The comparison is run only on the already-derived sextile stack-level outputs $(\Atheta,\sigma_{\Atheta},R_G)$ and uses the same WLS weights and pooled mass-bin structure as the main sextile analysis. No weak-lensing profiles, bootstrap stack amplitudes, or source-catalogue products are recomputed.
+
+The observed AIC ranking is piecewise $<$ activation $<$ quadratic in both catalogues. Search-aware bootstrap diagnostics indicate that the two transition-like families are not yet cleanly separable with the present data, whereas the quadratic family is not favoured as the main description of the signal. For KiDS-selected stacks, the activation/quadratic/piecewise family win rates are 0.238/0.042/0.720. For DR5-selected stacks, the corresponding win rates are 0.000/0.236/0.764. The downstream comparison therefore supports the existence of a special size-linked transition in the Milky-Way-scale band more strongly than it supports the uniqueness of the current $\fmw$ kernel.
+
+\begin{table}
+\centering
+\caption{Search-aware bootstrap family win rates for the downstream family comparison. Each bootstrap ensemble is generated from the observed winning family for that sample and then rescored across all three family definitions using the same search rules.}
+\label{tab:family_bootstrap}
+\begin{tabular}{lccc}
+\toprule
+Sample & Activation & Quadratic & Piecewise\\
+\midrule
+KiDS-selected & 0.238 & 0.042 & 0.720\\
+DR5-selected & 0.000 & 0.236 & 0.764\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.49\textwidth]{figures/fig_threshold_vs_smooth_kids.pdf}
+\includegraphics[width=0.49\textwidth]{figures/fig_threshold_vs_smooth_dr5.pdf}
+\caption{Downstream family-comparison fits on the same sextile stack-level outputs. Left: KiDS-selected lens catalogue. Right: DR5-selected lens catalogue. In both samples, a low-flexibility one-break piecewise model and the preregistered activation family both localize the signal to a Milky-Way-scale transition region, whereas a smooth quadratic alternative does not provide the strongest description.}
+\label{fig:family_compare}
+\end{figure*}
+
+
+\section{Stack-Level Redshift Confounding Check}
+\label{app:redshift_confounding}
+
+As a restrained downstream robustness check, we reconstructed the sextile stacks from the frozen lens-side exports and computed stack-level mean-redshift summaries for the same 18 stacks used in the main sextile analysis. The reconstructed $n_{\rm lenses}$ and $R_{G,{\rm mid}}$ values match the plateau tables exactly, so the redshift summaries are tied to the same stack geometry as the transition analysis.
+
+Overall size--redshift association is present in both catalogues, but it runs in opposite directions: the KiDS-selected stacks show a positive association between $R_G$ and mean lens redshift (overall Spearman $\rho=0.802$), whereas the DR5-selected stacks show a negative association (overall Spearman $\rho=-0.754$). The saved diagnostic figures also show smooth drifts rather than a clean redshift feature centered on the shared $5.5$--$6.5\kpc$ band.
+
+We then added a single shared nuisance term $c_z\,z_{\rm mean}$ to two stack-level model families. Relative to the plain linear size-only family, this nuisance term improves AIC strongly in both catalogues. Relative to the frozen activation family at $(\Rseam,\eta)=(6.5\kpc,0.1)$, however, the same one-term extension is much less compelling once the small-sample AICc penalty is included. Table~\ref{tab:redshift_confounding} summarizes the compact comparison.
+
+\begin{table*}
+\centering
+\caption{Compact summary of the stack-level redshift-confounding check. Negative $\Delta$AIC or $\Delta$AICc indicates improvement relative to the stated reference model. The overall size--redshift trends run in opposite directions across catalogues, and the activation-family nuisance extension is not strongly supported once AICc is used.}
+\label{tab:redshift_confounding}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Sample & Overall Spearman $\rho(R_G,z_{\rm mean})$ & Linear$+z$: $\Delta$AIC & Linear$+z$: $\Delta$AICc & Activation$+z$: $\Delta$AIC & Activation$+z$: $\Delta$AICc & Reading\\
+\midrule
+KiDS-selected & $+0.802$ & $-39.60$ & $-36.03$ & $-7.00$ & $+1.93$ & present but insufficient\\
+DR5-selected & $-0.754$ & $-19.04$ & $-15.48$ & $-2.39$ & $+6.54$ & present but insufficient\\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+The publication-safe interpretation is therefore narrow: redshift structure is present in the stack summaries, but it does not isolate a shared redshift feature at the Milky-Way-scale transition and does not overturn the size-linked pattern on its own.
+
+
+\section{Matched-Catalogue Mass Cross-Match Extension}
+\label{app:mass_crossmatch}
+
+To clarify whether the KiDS--DR5 sign difference is purely a size-threshold effect or also reflects stellar-mass reassignment, we extended the direct positional cross-match to the paper-side DR5 stellar-mass field \texttt{dr5\_LOG\_MSTAR\_BEST}. This uses the same 315,659 unique one-to-one matches as the size-calibration analysis and does not rerun any lensing measurement.
+
+The matched stellar masses are correlated but not identity-like (Pearson $r=0.728$, Spearman $\rho=0.746$). DR5 masses are systematically higher, with a median offset $\Delta\log M_\star = \log M_{\star,{\rm DR5}}-\log M_{\star,{\rm KiDS}} = 0.11$ dex and a mean offset of $0.12$ dex. Under the paper's three stellar-mass bins, 47.9 per cent of matched objects change mass bin and 6.3 per cent move out of the paper's $10.2\le\log M_\star<11.1$ range in DR5. At the primary 6.5-kpc seam, the joint switching fractions are 7.3 per cent size-only, 39.9 per cent mass-only, and 8.0 per cent both; thus just over half of the size switchers also change mass bin.
+
+The paper-safe interpretation is therefore mixed rather than size-only. Directional threshold switching in $R_G$ remains the seam-specific mechanism because it directly changes $\fmw$ and is overwhelmingly one-directional near the 6.5-kpc seam, but stellar-mass-bin reassignment is material enough that it should be treated as part of the catalogue-dependent fitted-sign explanation rather than as negligible background.
+
+\begin{table*}
+\centering
+\caption{Compact summary of the matched-catalogue mass-crossmatch extension on the same 315,659 unique KiDS--DR5 matches used in Section~\ref{sec:crossmatch}. Offsets are DR5 minus KiDS.}
+\label{tab:mass_crossmatch}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Matched sample & Median $\Delta R_G$ [kpc] & Median $\Delta\log M_\star$ [dex] & Size-switch fraction (6.5 kpc) & Mass-bin switch fraction & Size only & Mass only & Both\\
+\midrule
+KiDS--DR5 unique matches & $0.75$ & $0.11$ & 15.3\% & 47.9\% & 7.3\% & 39.9\% & 8.0\%\\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+\section{Deviations from Preregistration}
+\label{app:deviations}
+The main deviations are: (i) execution correction of the KiDS stage-1 pipeline bugs; (ii) use of pooled regression and AIC rather than a small-sample information criterion in the fixed-width stage because the pooled activation fit has $n-k_{\rm act}-1=0$, making AICc undefined there; (iii) the documented sextile rebinning, introduced only after the stage-1 saturation problem was identified, while keeping the frozen 231-point parameter grid and activation-vs-null model structure unchanged; and (iv) additional external follow-up attempts, such as DES~Y3, that were already allowed by the original protocol as fallback datasets.
+
+\label{lastpage}
+\end{document}

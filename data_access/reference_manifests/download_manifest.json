@@ -1,0 +1,87 @@
+{
+  "download_date": "2026-03-27T07:57:53.768246",
+  "source": "https://kids.strw.leidenuniv.nl/DR5/data_files",
+  "purpose": "KiDS-Legacy DR5 shear catalogue for T3B prediction paper",
+  "protocol_role": "MANDATORY primary upgrade (pre-registered)",
+  "files": {
+    "KiDS_Legacy_NS_unblind_final.fits.gz": {
+      "size_bytes": 7179531549,
+      "download_success": true
+    },
+    "KiDS_Legacy_NS_unblind_final.readme.txt": {
+      "size_bytes": 6245,
+      "download_success": true
+    },
+    "KiDZ_Legacy_unblind_final.fits": {
+      "size_bytes": 15108480,
+      "download_success": true
+    },
+    "KiDZ_Legacy_unblind_final.readme.txt": {
+      "size_bytes": 3124,
+      "download_success": true
+    }
+  },
+  "catalogue_info": {
+    "n_sources": 40894394,
+    "columns": [
+      "THELI_NAME",
+      "RAJ2000",
+      "DECJ2000",
+      "PATCH",
+      "Level",
+      "FLUX_RADIUS",
+      "Agaper",
+      "Bgaper",
+      "SG2DPHOT",
+      "MAG_AUTO",
+      "MAG_GAAP_u",
+      "MAG_GAAP_g",
+      "MAG_GAAP_r",
+      "MAG_GAAP_i1",
+      "MAG_GAAP_i2",
+      "MAG_GAAP_Z",
+      "MAG_GAAP_Y",
+      "MAG_GAAP_J",
+      "MAG_GAAP_H",
+      "MAG_GAAP_Ks",
+      "Z_B",
+      "T_B",
+      "TOMOBIN",
+      "PSF_e1",
+      "PSF_e2",
+      "PSF_Q11",
+      "PSF_Q22",
+      "PSF_Q12",
+      "bulge_fraction",
+      "pixel_SNratio",
+      "model_SNratio",
+      "autocal_scalelength_pixels",
+      "2D_measurement_variance",
+      "n_exposures_used",
+      "delta_SNR",
+      "PSF_e1_exp1",
+      "PSF_e2_exp1",
+      "PSF_e1_exp2",
+      "PSF_e2_exp2",
+      "PSF_e1_exp3",
+      "PSF_e2_exp3",
+      "PSF_e1_exp4",
+      "PSF_e2_exp4",
+      "PSF_e1_exp5",
+      "PSF_e2_exp5",
+      "shear_weight_only",
+      "gold_weight_only",
+      "e1",
+      "e2",
+      "weight"
+    ],
+    "has_shear": true,
+    "has_weight": true,
+    "has_photoz": true
+  },
+  "summary": {
+    "success": 4,
+    "failed": 0,
+    "total": 4
+  }
+}

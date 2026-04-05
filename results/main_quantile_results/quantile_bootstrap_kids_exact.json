@@ -1,0 +1,50 @@
+{
+  "dataset": "kids",
+  "analysis": "quantile_sextile",
+  "f_mw_method": "exact_per_galaxy",
+  "note": "Exact f_MW from regenerated quantile_stack_x__kids_legacy_kids.csv",
+  "n_stacks": 18,
+  "k_null": 6,
+  "k_act": 9,
+  "n_minus_k_minus_1": 8,
+  "R_seam": 7.0,
+  "eta": 0.0,
+  "n_bootstrap": 10000,
+  "random_seed": 42,
+  "observed_delta_aic": 30.2,
+  "observed_delta_aicc": 15.4,
+  "recomputed_delta_aic": 31.015364136532682,
+  "recomputed_delta_aicc": 16.15172777289632,
+  "p_value_aic_vs_observed": 0.0003,
+  "p_value_aicc_vs_observed": 0.0003,
+  "p_value_aic_vs_recomputed": 0.0003,
+  "p_value_aicc_vs_recomputed": 0.0003,
+  "percentiles_aic": {
+    "p50": -1.5662423771731193,
+    "p90": 5.686617662470878,
+    "p95": 8.607423690833667,
+    "p99": 15.376428484120662,
+    "p99.5": 17.439648486464932,
+    "p99.9": 23.766957270184985
+  },
+  "percentiles_aicc": {
+    "p50": -16.429878740809485,
+    "p90": -9.177018701165483,
+    "p95": -6.256212672802697,
+    "p99": 0.5127921204842992,
+    "p99.5": 2.5760121228285695,
+    "p99.9": 8.903320906548622
+  },
+  "bootstrap_mean_aic": -0.3991220683047225,
+  "bootstrap_std_aic": 4.599557293633016,
+  "bootstrap_mean_aicc": -15.262758431941085,
+  "bootstrap_std_aicc": 4.599557293633016,
+  "bootstrap_min_aic": -5.993195377363341,
+  "bootstrap_max_aic": 38.90897455892771,
+  "elapsed_seconds": 0.2883269786834717,
+  "date": "2026-03-29T17:03:54.769140",
+  "comparison_with_approximate": {
+    "approximate_p_aic": 0.0003,
+    "approximate_method": "bin_edge_uniform_approximation"
+  }
+}

@@ -1,0 +1,4 @@
+sample,generated_from_family,bootstrap_reps,activation_win_rate,quadratic_win_rate,piecewise_win_rate,median_delta_aic_to_runner_up,mean_delta_aic_to_runner_up
+dr5,activation,500,0.666,0.238,0.096,4.398808720180684,5.647669765455635
+dr5,quadratic,500,0.03,0.688,0.282,6.967635015766735,8.329120326609182
+dr5,piecewise,500,0.0,0.236,0.764,5.572037352282511,6.5705532530482795
