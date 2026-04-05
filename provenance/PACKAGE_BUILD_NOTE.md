@@ -29,3 +29,9 @@ Audit outputs:
 - `MANIFEST.csv` enumerates files in this public payload.
 - `SHA256SUMS.txt` records hashes for the public payload files.
 - The local `github_release_prep/` folder keeps a separate audit trail for the build process itself.
+
+Current payload summary:
+
+- File count: `205`
+- Total payload size: approximately `50.37 MB`
+- GitHub release tag: `mnras-submission-v1`
